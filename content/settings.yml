@@ -1,5 +1,6 @@
 title: "nuxt-gitpress"
 url: https://nuxt-gitpress.vercel.app
+shareImage: /uploads/2026/12/share.jpg
 tagline: "A demo blog about the software it runs on"
 icon: /images/icon.svg
 postsPerPage: 4
