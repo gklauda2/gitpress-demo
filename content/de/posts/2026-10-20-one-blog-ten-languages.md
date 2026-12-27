@@ -1,0 +1,33 @@
+---
+postId: 104
+title: "Ein Blog, zehn Sprachen"
+description: "Dieses Blog gibt es in zehn Sprachen. Jede hat ihren Ordner, ihre Adressen und ihr eigenes Menü."
+date: "2026-10-20"
+slug: ein-blog-zehn-sprachen
+image: /images/routes.svg
+featured: true
+featuredImage: /images/routes-wide.svg
+pinned: false
+categories: ["Grundlagen"]
+tags: ["Sprachen", "Adressen"]
+---
+
+Sie lesen die deutsche Fassung dieses Beitrags. Denselben Beitrag gibt es in neun weiteren Sprachen, und die Zeile unter dem Text führt zu jeder von ihnen.
+
+Die Hauptsprache eines Blogs steht direkt unter seiner Adresse. Jede weitere Sprache bekommt einen eigenen Pfad: `/fr/` für Französisch, `/de/` für Deutsch und so weiter.
+
+<!--more-->
+
+## Wie eine Übersetzung entsteht
+
+Eine Übersetzung ist eine Datei gleichen Namens im Ordner ihrer Sprache, `content/de/posts` für Deutsch. Beide gehören über Namen und Nummer zusammen, so weiß das Blog, welche Seiten es verknüpft.
+
+## Was übersetzt wird
+
+- Beiträge und Seiten, jede mit einer Adresse in eigenen Worten
+- der Titel des Blogs, sein Untertitel und seine Fußzeile
+- das Menü, die Kategorien und die Kästen der Seitenleiste
+
+Wer zum ersten Mal mit einem Browser in einer anderen Sprache kommt, erhält einen leisen Hinweis, dass es die Seite in dieser Sprache gibt. Er lässt sich schließen und kommt nicht wieder.
+
+> Seiten, die einander als Übersetzungen nennen, werden leichter gefunden, von Suchmaschinen wie von Menschen.

@@ -1,0 +1,122 @@
+title: "nuxt-gitpress"
+url: https://nuxt-gitpress.vercel.app
+tagline: "A demo blog about the software it runs on"
+icon: /images/icon.svg
+postsPerPage: 4
+theme: twenty-twenty-four
+menu:
+  - label: "Home"
+    to: /
+  - label: "About"
+    to: /about
+  - label: "Getting started"
+    to: /start
+footer: "nuxt-gitpress · A demo blog about the software it runs on"
+channels:
+  - label: GitHub
+    icon: i-simple-icons-github
+    to: https://github.com/gklauda2/nuxt-gitpress
+  - label: npm
+    icon: i-simple-icons-npm
+    to: https://www.npmjs.com/package/nuxt-gitpress
+languages: [en, de, fr, es, it, nl, pl, pt, cs, sv]
+translations:
+  de:
+    title: "nuxt-gitpress"
+    tagline: "Ein Demo-Blog über die Software, mit der es läuft"
+    footer: "nuxt-gitpress · Ein Demo-Blog über die Software, mit der es läuft"
+    menu:
+      - label: "Start"
+        to: /
+      - label: "Über dieses Blog"
+        to: /about
+      - label: "Erste Schritte"
+        to: /start
+  fr:
+    title: "nuxt-gitpress"
+    tagline: "Un blog de démonstration sur le logiciel qui le fait tourner"
+    footer: "nuxt-gitpress · Un blog de démonstration sur le logiciel qui le fait tourner"
+    menu:
+      - label: "Accueil"
+        to: /
+      - label: "À propos"
+        to: /about
+      - label: "Premiers pas"
+        to: /start
+  es:
+    title: "nuxt-gitpress"
+    tagline: "Un blog de demostración sobre el software con el que funciona"
+    footer: "nuxt-gitpress · Un blog de demostración sobre el software con el que funciona"
+    menu:
+      - label: "Inicio"
+        to: /
+      - label: "Acerca de"
+        to: /about
+      - label: "Primeros pasos"
+        to: /start
+  it:
+    title: "nuxt-gitpress"
+    tagline: "Un blog dimostrativo sul software che lo fa funzionare"
+    footer: "nuxt-gitpress · Un blog dimostrativo sul software che lo fa funzionare"
+    menu:
+      - label: "Home"
+        to: /
+      - label: "Informazioni"
+        to: /about
+      - label: "Primi passi"
+        to: /start
+  nl:
+    title: "nuxt-gitpress"
+    tagline: "Een demoblog over de software waarop het draait"
+    footer: "nuxt-gitpress · Een demoblog over de software waarop het draait"
+    menu:
+      - label: "Home"
+        to: /
+      - label: "Over dit blog"
+        to: /about
+      - label: "Aan de slag"
+        to: /start
+  pl:
+    title: "nuxt-gitpress"
+    tagline: "Blog demonstracyjny o oprogramowaniu, na którym działa"
+    footer: "nuxt-gitpress · Blog demonstracyjny o oprogramowaniu, na którym działa"
+    menu:
+      - label: "Strona główna"
+        to: /
+      - label: "O blogu"
+        to: /about
+      - label: "Pierwsze kroki"
+        to: /start
+  pt:
+    title: "nuxt-gitpress"
+    tagline: "Um blog de demonstração sobre o software que o faz funcionar"
+    footer: "nuxt-gitpress · Um blog de demonstração sobre o software que o faz funcionar"
+    menu:
+      - label: "Início"
+        to: /
+      - label: "Sobre"
+        to: /about
+      - label: "Primeiros passos"
+        to: /start
+  cs:
+    title: "nuxt-gitpress"
+    tagline: "Ukázkový blog o softwaru, na kterém běží"
+    footer: "nuxt-gitpress · Ukázkový blog o softwaru, na kterém běží"
+    menu:
+      - label: "Domů"
+        to: /
+      - label: "O blogu"
+        to: /about
+      - label: "Začínáme"
+        to: /start
+  sv:
+    title: "nuxt-gitpress"
+    tagline: "En demoblogg om programvaran den körs på"
+    footer: "nuxt-gitpress · En demoblogg om programvaran den körs på"
+    menu:
+      - label: "Start"
+        to: /
+      - label: "Om bloggen"
+        to: /about
+      - label: "Kom igång"
+        to: /start

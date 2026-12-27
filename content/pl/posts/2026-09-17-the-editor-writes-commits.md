@@ -1,0 +1,31 @@
+---
+postId: 102
+title: "Edytor tworzy commity"
+description: "Aby tu pisać, nie trzeba znać Gita: panel administracyjny ma edytor z podglądem, a każdy zapis to commit."
+date: "2026-09-17"
+slug: edytor-tworzy-commity
+image: /images/columns.svg
+featured: true
+featuredImage: /images/columns-wide.svg
+pinned: false
+categories: ["Pisanie"]
+tags: ["Edytor", "Git"]
+---
+
+Blog złożony z plików brzmi jak zajęcie dla miłośników terminala. Tak nie jest: obok publicznej witryny działa druga instancja, panel administracyjny, z edytorem w dwóch kolumnach.
+
+Po lewej stronie się pisze, a po prawej widać wpis w szacie graficznej bloga, w szerokości ekranu telefonu, tabletu lub komputera.
+
+<!--more-->
+
+![Edytor z podglądem na żywo](/uploads/2026/12/editor.avif)
+
+## Zapisywanie
+
+Logowanie odbywa się przez konto GitHub. **Zapisanie wpisu to commit** w repozytorium bloga, podpisany nazwiskiem autora, po czym publiczna witryna jest budowana od nowa. Historia bloga to historia repozytorium.
+
+## Biblioteka mediów
+
+Obrazki przesyła się w edytorze, a biblioteka porządkuje je według roku i miesiąca, tak jak robi to WordPress. W przeglądarce są konwertowane do formatu AVIF, a dla małych ekranów powstają węższe wersje. Przed usunięciem obrazka biblioteka informuje, gdzie jest on jeszcze używany.
+
+Panel administracyjny to osobna witryna z własnym adresem. Publiczne strony do niego nie odsyłają i nie potrzebują go do działania.

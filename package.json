@@ -1,0 +1,16 @@
+{
+  "name": "gitpress-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "gitpress dev --admin",
+    "dev:public": "gitpress dev",
+    "build": "gitpress generate",
+    "build:admin": "gitpress build --admin",
+    "typecheck": "gitpress typecheck --admin",
+    "import": "gitpress import"
+  },
+  "dependencies": {
+    "nuxt-gitpress": "^0.7.0"
+  }
+}

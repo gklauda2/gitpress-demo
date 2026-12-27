@@ -1,0 +1,23 @@
+---
+title: "Primi passi"
+description: "Da zero a un blog tutto tuo, in quattro passi."
+---
+
+Per avere un blog tutto tuo bastano quattro passi. Servono Node.js e, per pubblicare, un account GitHub.
+
+1. **Creare la cartella.** `npx nuxt-gitpress new my-blog` crea un blog con contenuti di esempio.
+2. **Installare e avviare.** `npm install`, poi `npm run dev`: l’amministrazione si apre sul tuo computer.
+3. **Scrivere.** Modifica le impostazioni, scegli un tema, scrivi un primo articolo.
+4. **Pubblicare.** Metti la cartella in un repository e fai compilare il sito da un servizio di hosting. `npm run build` genera il sito pubblico sotto forma di pagine statiche.
+
+Il pacchetto include una guida che accompagna in ogni passaggio, dall’account fino al sito online, in dieci lingue.
+
+## Hosting su Vercel
+
+I blog che gestiamo noi sono ospitati su Vercel, e il suo piano gratuito, pensato per siti privati e non commerciali, è sufficiente. Lì un blog è composto da due progetti, entrambi alimentati dallo stesso repository: il sito pubblico, fatto soltanto di file statici, e l’amministrazione, che ha bisogno di un piccolo server per l’accesso e per scrivere su GitHub. Ogni commit avvia una nuova compilazione, e pochi minuti dopo la modifica è online. `gitpress deploy` configura entrambi i progetti tramite la CLI di Vercel.
+
+Nulla vincola il sito pubblico a Vercel: va bene qualsiasi servizio di hosting in grado di distribuire una cartella di file. L’amministrazione ha bisogno di un servizio di hosting che esegua Node.js.
+
+## A essere sinceri
+
+Il software è ancora in versione beta. Configurare l’hosting, l’accesso e i due siti richiede al momento parecchi passaggi, e qualcosa può ancora cambiare. Stiamo lavorando a un’app di configurazione che se ne occuperà al posto tuo; a meno che non ti piaccia smanettare, conviene aspettarla.
