@@ -1,6 +1,6 @@
 # nuxt-gitpress demo
 
-A demo blog for [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress): six short posts about the software it is built with, in ten languages, in the look of the theme Twenty Twenty-Four. It is online at [nuxt-gitpress.vercel.app](https://nuxt-gitpress.vercel.app).
+A demo blog for [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress): eight short posts about the software it is built with, in ten languages, in the look of the theme Twenty Twenty-Four. It is online at [nuxt-gitpress.vercel.app](https://nuxt-gitpress.vercel.app).
 
 ```bash
 npm install

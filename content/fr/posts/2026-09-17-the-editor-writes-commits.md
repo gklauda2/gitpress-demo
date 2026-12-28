@@ -29,3 +29,9 @@ Vous vous connectez avec votre compte GitHub. **Enregistrer un article, c’est 
 Les images sont téléversées depuis l’éditeur et classées par année et par mois, comme le fait WordPress. Elles sont converties en AVIF dans le navigateur, avec des versions réduites pour les petits écrans. Avant la suppression d’une image, la médiathèque indique où elle est encore utilisée.
 
 L’administration est un site à part, avec sa propre adresse. Les pages publiques n’y renvoient pas et n’en ont pas besoin pour fonctionner.
+
+## Un historique sans lacunes
+
+Comme chaque modification est un commit, rien ne se perd : chaque version de chaque article peut être consultée et rétablie.
+
+Ce même historique montre aussi tous les brouillons à quiconque a accès au dépôt en lecture. Gardez donc privé le dépôt d’un blog, à moins que tout le monde ne puisse lire ses brouillons sans inconvénient. Il est possible de nettoyer un historique après coup, mais c’est un sujet à part entière.

@@ -29,3 +29,9 @@ Přihlašujete se svým účtem na GitHubu. **Uložení příspěvku je commit**
 Obrázky se nahrávají v editoru a třídí se podle roku a měsíce, stejně jako ve WordPressu. V prohlížeči se převádějí do formátu AVIF a vznikají k nim i užší verze pro malé obrazovky. Než obrázek smažete, knihovna vám ukáže, kde se ještě používá.
 
 Administrace je samostatný web s vlastní adresou. Veřejné stránky na ni neodkazují a ke svému fungování ji nepotřebují.
+
+## Historie bez mezer
+
+Protože každá změna je commit, nic se neztratí: každou verzi každého příspěvku si můžete prohlédnout a obnovit.
+
+Tatáž historie ale ukáže každý koncept komukoli, kdo má k repozitáři přístup pro čtení. Pokud koncepty nemá číst kdokoli, nechte repozitář blogu soukromý. Historii lze i zpětně pročistit, to je ale téma samo pro sebe.

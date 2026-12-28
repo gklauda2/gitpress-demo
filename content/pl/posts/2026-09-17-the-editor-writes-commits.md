@@ -29,3 +29,9 @@ Logowanie odbywa się przez konto GitHub. **Zapisanie wpisu to commit** w repozy
 Obrazki przesyła się w edytorze, a biblioteka porządkuje je według roku i miesiąca, tak jak robi to WordPress. W przeglądarce są konwertowane do formatu AVIF, a dla małych ekranów powstają węższe wersje. Przed usunięciem obrazka biblioteka informuje, gdzie jest on jeszcze używany.
 
 Panel administracyjny to osobna witryna z własnym adresem. Publiczne strony do niego nie odsyłają i nie potrzebują go do działania.
+
+## Historia bez luk
+
+Ponieważ każda zmiana to commit, nic nie ginie: każdą wersję każdego wpisu można odszukać i przywrócić.
+
+Ta sama historia pokazuje jednak wszystkie szkice każdemu, kto ma dostęp do repozytorium. Repozytorium bloga powinno więc być prywatne, chyba że szkice może czytać każdy. Historię da się później oczyścić, ale to już osobny temat.

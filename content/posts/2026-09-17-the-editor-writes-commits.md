@@ -28,3 +28,9 @@ You sign in with your GitHub account. **Saving a post is a commit** in the repos
 Pictures are uploaded in the editor and filed by year and month, as WordPress does it. They are converted to AVIF in the browser, with narrower versions for small screens. Before a picture is deleted, the library says where it is still used.
 
 The administration is a separate site with its own address. The public pages do not link to it and do not need it to work.
+
+## A history without gaps
+
+Because every change is a commit, nothing is ever lost: each version of each post can be looked up and brought back.
+
+The same history shows every draft to anyone who can read the repository. Keep the repository of a blog private, unless its drafts may be read by everybody. A history can be cleaned up afterwards, but that is a topic of its own.

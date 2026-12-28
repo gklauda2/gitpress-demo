@@ -29,3 +29,9 @@ Angemeldet wird mit dem GitHub-Konto. **Einen Beitrag zu speichern ist ein Commi
 Bilder werden im Editor hochgeladen und nach Jahr und Monat abgelegt, wie WordPress es tut. Sie werden im Browser nach AVIF umgewandelt, mit schmaleren Fassungen für kleine Bildschirme. Bevor ein Bild gelöscht wird, sagt die Mediathek, wo es noch verwendet wird.
 
 Die Verwaltung ist eine eigene Seite mit eigener Adresse. Die öffentlichen Seiten verlinken sie nicht und brauchen sie nicht, um zu funktionieren.
+
+## Eine lückenlose Geschichte
+
+Weil jede Änderung ein Commit ist, geht nichts verloren: Jede Fassung jedes Beitrags lässt sich nachschlagen und zurückholen.
+
+Dieselbe Geschichte zeigt allerdings auch jeden Entwurf, und zwar allen, die das Repository lesen können. Das Repository eines Blogs sollte deshalb privat bleiben, es sei denn, die Entwürfe dürfen von allen gelesen werden. Eine Geschichte lässt sich nachträglich bereinigen, aber das ist ein Thema für sich.

@@ -29,3 +29,9 @@ Du loggar in med ditt GitHub-konto. **När du sparar ett inlägg skapas en commi
 Bilder laddas upp i redigeraren och sorteras efter år och månad, precis som i WordPress. De omvandlas till AVIF i webbläsaren, med smalare versioner för små skärmar. Innan en bild tas bort visar mediabiblioteket var den fortfarande används.
 
 Administrationen är en separat webbplats med en egen adress. De publika sidorna länkar inte dit och behöver den inte för att fungera.
+
+## En historik utan luckor
+
+Eftersom varje ändring är en commit går ingenting förlorat: varje version av varje inlägg går att ta fram och återställa.
+
+Samma historik visar också alla utkast för den som kan läsa repot. Låt därför bloggens repo vara privat, om inte utkasten får läsas av vem som helst. Det går att rensa historiken i efterhand, men det är ett ämne för sig.

@@ -29,3 +29,9 @@ Je logt in met je GitHub-account. **Een bericht opslaan is een commit** in de re
 Afbeeldingen upload je in de editor; ze worden per jaar en maand opgeslagen, zoals WordPress dat doet. Ze worden in de browser omgezet naar AVIF, met smallere versies voor kleine schermen. Voordat een afbeelding wordt verwijderd, meldt de bibliotheek waar die nog wordt gebruikt.
 
 Het beheer is een aparte site met een eigen adres. De openbare pagina’s linken er niet naar en hebben het niet nodig om te werken.
+
+## Een geschiedenis zonder gaten
+
+Omdat elke wijziging een commit is, gaat er nooit iets verloren: elke versie van elk bericht kun je opzoeken en terughalen.
+
+Diezelfde geschiedenis toont ook elk concept aan iedereen die de repository kan lezen. Houd de repository van een blog dus privé, tenzij iedereen de concepten mag lezen. Een geschiedenis kan achteraf worden opgeschoond, maar dat is een onderwerp op zich.
