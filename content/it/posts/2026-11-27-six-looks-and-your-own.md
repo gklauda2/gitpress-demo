@@ -14,7 +14,7 @@ tags: ["Temi", "Design"]
 
 Quello che vedi qui è il tema Twenty Twenty-Four: una pagina color bianco sporco, titoli in un carattere con grazie, molto spazio e quasi nessun riquadro. Si ispira al tema WordPress omonimo ed è stato riscritto da zero per questo software.
 
-Altri cinque sono inclusi nel pacchetto, dal semplice tema predefinito a un aspetto da rivista a fondo scuro.
+Altri cinque sono inclusi nel pacchetto, dal semplice tema predefinito a un aspetto da rivista a fondo scuro. E su richiesta ampliamo questo elenco, oppure incaricate un agente IA di portare un tema WordPress in cinque minuti.
 
 <!--more-->
 

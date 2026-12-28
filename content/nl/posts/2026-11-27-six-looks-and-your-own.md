@@ -14,7 +14,7 @@ tags: ["Thema’s", "Vormgeving"]
 
 Wat je hier ziet, is het thema Twenty Twenty-Four: een gebroken witte pagina, koppen in een schreefletter, veel ruimte en nauwelijks een kader. Het volgt het gelijknamige WordPress-thema en is voor deze software opnieuw geschreven.
 
-Bij het pakket zitten er nog vijf, van het eenvoudige standaardthema tot een donkere magazinestijl.
+Bij het pakket zitten er nog vijf, van het eenvoudige standaardthema tot een donkere magazinestijl. En op verzoek breiden we deze lijst uit, of u laat een AI-agent in vijf minuten een WordPress-thema overzetten.
 
 <!--more-->
 

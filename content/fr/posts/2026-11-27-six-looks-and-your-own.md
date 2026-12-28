@@ -14,7 +14,7 @@ tags: ["Thèmes", "Design"]
 
 Ce que vous voyez ici est le thème Twenty Twenty-Four : une page blanc cassé, des titres en caractères à empattements, beaucoup d’espace et presque aucun cadre. Il s’inspire du thème WordPress du même nom et a été entièrement réécrit pour ce logiciel.
 
-Cinq autres sont fournis avec le paquet, du thème par défaut tout simple à un style de magazine sombre.
+Cinq autres sont fournis avec le paquet, du thème par défaut tout simple à un style de magazine sombre. Et sur demande, nous complétons cette liste, ou vous chargez un agent IA de porter un thème WordPress en cinq minutes.
 
 <!--more-->
 

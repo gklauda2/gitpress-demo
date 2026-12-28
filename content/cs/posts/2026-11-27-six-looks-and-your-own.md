@@ -14,7 +14,7 @@ tags: ["Motivy", "Design"]
 
 To, co tu vidíte, je motiv Twenty Twenty-Four: stránka v lomené bílé, nadpisy patkovým písmem, hodně místa a skoro žádné rámečky. Vychází ze stejnojmenného motivu pro WordPress, ale pro tento software byl napsán znovu.
 
-Součástí balíčku je dalších pět, od jednoduchého výchozího až po tmavý magazínový vzhled.
+Součástí balíčku je dalších pět, od jednoduchého výchozího až po tmavý magazínový vzhled. A na přání tento seznam rozšíříme, nebo pověříte agenta AI, aby šablonu WordPressu převedl za pět minut.
 
 <!--more-->
 

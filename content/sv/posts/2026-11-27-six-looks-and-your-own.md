@@ -14,7 +14,7 @@ tags: ["Teman", "Design"]
 
 Det du ser här är temat Twenty Twenty-Four: en benvit sida, rubriker med seriffer, gott om luft och knappt några rutor. Det följer WordPress-temat med samma namn och är skrivet på nytt för den här programvaran.
 
-Ytterligare fem följer med paketet, från det enkla standardtemat till ett mörkt utseende i magasinsstil.
+Ytterligare fem följer med paketet, från det enkla standardtemat till ett mörkt utseende i magasinsstil. Och på begäran utökar vi listan, eller så låter du en AI-agent portera ett WordPress-tema på fem minuter.
 
 <!--more-->
 

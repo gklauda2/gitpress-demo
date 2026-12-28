@@ -14,7 +14,7 @@ tags: ["Themes", "Gestaltung"]
 
 Was Sie hier sehen, ist das Theme Twenty Twenty-Four: eine gebrochen weiße Seite, Überschriften in einer Serifenschrift, viel Raum und kaum ein Kasten. Es folgt dem gleichnamigen WordPress-Theme und ist für diese Software neu geschrieben.
 
-Fünf weitere liegen dem Paket bei, vom schlichten Standard bis zum dunklen Magazin.
+Fünf weitere liegen dem Paket bei, vom schlichten Standard bis zum dunklen Magazin. Und auf Wunsch erweitern wir diese Liste, oder Sie beauftragen einen KI-Agenten damit, ein WordPress-Theme in fünf Minuten zu portieren.
 
 <!--more-->
 

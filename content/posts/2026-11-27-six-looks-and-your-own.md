@@ -13,7 +13,7 @@ tags: ["Themes", "Design"]
 
 What you see here is the theme Twenty Twenty-Four: an off-white page, headings in a serif, much room and hardly a box. It follows the WordPress theme of the same name and is written anew for this software.
 
-Five more come with the package, from the plain default to a dark magazine look.
+Five more come with the package, from the plain default to a dark magazine look. And on request we extend this list, or you ask an AI agent to port a WordPress theme in five minutes.
 
 <!--more-->
 

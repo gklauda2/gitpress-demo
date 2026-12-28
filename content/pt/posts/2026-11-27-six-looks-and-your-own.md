@@ -14,7 +14,7 @@ tags: ["Temas", "Design"]
 
 O que vê aqui é o tema Twenty Twenty-Four: uma página em tom quase branco, títulos com serifa, muito espaço e quase nenhuma caixa. Segue o tema do WordPress com o mesmo nome e foi escrito de raiz para este software.
 
-O pacote inclui mais cinco, desde o tema predefinido, muito simples, até um tema escuro ao estilo de uma revista.
+O pacote inclui mais cinco, desde o tema predefinido, muito simples, até um tema escuro ao estilo de uma revista. E a pedido alargamos esta lista, ou encarrega um agente de IA de portar um tema WordPress em cinco minutos.
 
 <!--more-->
 

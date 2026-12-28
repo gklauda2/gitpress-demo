@@ -14,7 +14,7 @@ tags: ["Temas", "Diseño"]
 
 Lo que ves aquí es el tema Twenty Twenty-Four: una página de color blanco roto, títulos en una tipografía con serifa, mucho espacio y apenas algún recuadro. Se inspira en el tema de WordPress del mismo nombre y se ha escrito desde cero para este software.
 
-El paquete trae otros cinco, desde el sencillo tema predeterminado hasta un aspecto oscuro de revista.
+El paquete trae otros cinco, desde el sencillo tema predeterminado hasta un aspecto oscuro de revista. Y si lo desea, ampliamos esta lista, o usted encarga a un agente de IA que porte un tema de WordPress en cinco minutos.
 
 <!--more-->
 

@@ -14,7 +14,7 @@ tags: ["Motywy", "Design"]
 
 To, co tu widać, to motyw Twenty Twenty-Four: strona w złamanej bieli, nagłówki pisane czcionką szeryfową, dużo przestrzeni i prawie żadnych ramek. Wzoruje się na motywie WordPressa o tej samej nazwie i został dla tego oprogramowania napisany od nowa.
 
-W pakiecie jest jeszcze pięć innych, od prostego domyślnego po ciemny motyw w stylu magazynu.
+W pakiecie jest jeszcze pięć innych, od prostego domyślnego po ciemny motyw w stylu magazynu. A na życzenie rozszerzamy tę listę, albo zlecasz agentowi AI przeniesienie motywu WordPressa w pięć minut.
 
 <!--more-->
 
