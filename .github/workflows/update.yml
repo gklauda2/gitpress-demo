@@ -8,10 +8,12 @@ name: Update
 # It looks every day, but acts at once only if the software has a new version
 # or the update closes a known security hole. Everything else waits for Monday.
 #
-# Three jobs, so that no package gets hold of the repository:
+# Separate jobs, so that no package gets hold of the repository:
 # - resolve picks the versions and runs no code of the packages,
 # - build runs that code, has read access only, and hands nothing on,
-# - commit may write, and takes the files of the first job by checksum.
+# - commit may write, and takes the files of the first job by checksum,
+# - report opens an issue if one of them fails, and closes it after the next
+#   update that succeeds.
 
 on:
   schedule:
@@ -160,8 +162,8 @@ jobs:
           case "$VERSION" in *[!0-9A-Za-z.-]*|'') echo "Unexpected version"; exit 1;; esac
           (cd "$RUNNER_TEMP/packages" && echo "$SUMS" | base64 -d | sha256sum --check --strict)
           if [ "$(git rev-parse HEAD:package.json HEAD:package-lock.json | tr '\n' ' ')" != "$BASE" ]; then
-            echo "The packages were changed in the meantime; the next run starts from there."
-            exit 1
+            echo "::notice::The packages were changed in the meantime; the next run starts from there."
+            exit 0
           fi
           cp "$RUNNER_TEMP/packages/package.json" "$RUNNER_TEMP/packages/package-lock.json" .
           git config user.name 'github-actions[bot]'
@@ -180,3 +182,30 @@ jobs:
             git rebase FETCH_HEAD
           done
           exit 1
+
+  report:
+    needs: [resolve, build, commit]
+    if: ${{ !cancelled() && (contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') || needs.commit.result == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Report
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          DONE: ${{ needs.commit.result == 'success' }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          TITLE: The blog could not update itself
+        run: |
+          open="$(gh issue list --state open --limit 200 --json number,title --jq '.[] | select(.title == env.TITLE) | .number')"
+          if [ "$DONE" = true ]; then
+            for number in $open; do
+              gh issue close "$number" --comment "An update has succeeded: $RUN"
+            done
+          elif [ -z "$open" ]; then
+            gh issue create --title "$TITLE" --body "The automatic update of the software behind this blog has failed. The blog is still online and unchanged, but it stays on its present version, without the latest security fixes.
+
+          Often this passes by itself: the update is tried again, and this issue closes once it succeeds. If it is still open after a week, something needs a look: $RUN shows which step failed."
+          fi
