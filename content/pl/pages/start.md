@@ -5,10 +5,27 @@ description: "Od zera do własnego bloga w czterech krokach."
 
 Założenie własnego bloga wymaga czterech kroków. Potrzebny jest Node.js, a do publikacji także konto GitHub.
 
-1. **Utworzenie folderu.** `npx nuxt-gitpress new my-blog` tworzy blog z przykładową treścią.
-2. **Instalacja i uruchomienie.** `npm install`, a następnie `npm run dev`: panel administracyjny otwiera się na własnym komputerze.
-3. **Pisanie.** Można zmienić ustawienia, wybrać motyw i napisać pierwszy wpis.
-4. **Publikacja.** Folder trafia do repozytorium, a usługa hostingowa buduje z niego witrynę. `npm run build` zapisuje publiczną witrynę w postaci statycznych stron.
+## Cztery kroki
+
+::steps
+
+### Utworzenie folderu
+
+`npx nuxt-gitpress new my-blog` tworzy blog z przykładową treścią.
+
+### Instalacja i uruchomienie
+
+`npm install`, a następnie `npm run dev`: panel administracyjny otwiera się na własnym komputerze.
+
+### Pisanie
+
+Można zmienić ustawienia, wybrać motyw i napisać pierwszy wpis.
+
+### Publikacja
+
+Folder trafia do repozytorium, a usługa hostingowa buduje z niego witrynę. `npm run build` zapisuje publiczną witrynę w postaci statycznych stron.
+
+::
 
 Do pakietu dołączony jest przewodnik w dziesięciu językach, który prowadzi przez każdy krok, od założenia konta po działającą witrynę.
 

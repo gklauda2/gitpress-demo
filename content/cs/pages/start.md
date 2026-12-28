@@ -5,10 +5,27 @@ description: "Od nuly k vlastnímu blogu ve čtyřech krocích."
 
 K vlastnímu blogu vedou čtyři kroky. Potřebujete Node.js a pro zveřejnění účet na GitHubu.
 
-1. **Vytvořte složku.** `npx nuxt-gitpress new my-blog` vytvoří blog s ukázkovým obsahem.
-2. **Nainstalujte a spusťte.** `npm install`, potom `npm run dev`: na vašem počítači se otevře administrace.
-3. **Pište.** Upravte nastavení, vyberte motiv a napište první příspěvek.
-4. **Zveřejněte.** Uložte složku do repozitáře a nechte ji sestavit u poskytovatele hostingu. `npm run build` vytvoří veřejný web v podobě statických stránek.
+## Čtyři kroky
+
+::steps
+
+### Vytvořte složku
+
+`npx nuxt-gitpress new my-blog` vytvoří blog s ukázkovým obsahem.
+
+### Nainstalujte a spusťte
+
+`npm install`, potom `npm run dev`: na vašem počítači se otevře administrace.
+
+### Pište
+
+Upravte nastavení, vyberte motiv a napište první příspěvek.
+
+### Zveřejněte
+
+Uložte složku do repozitáře a nechte ji sestavit u poskytovatele hostingu. `npm run build` vytvoří veřejný web v podobě statických stránek.
+
+::
 
 Součástí balíčku je průvodce, který vás provede každým krokem od založení účtu až po běžící web, a to v deseti jazycích.
 

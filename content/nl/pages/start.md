@@ -5,10 +5,27 @@ description: "Van niets naar een eigen blog, in vier stappen."
 
 Een eigen blog opzetten gaat in vier stappen. Je hebt Node.js nodig en, om te publiceren, een GitHub-account.
 
-1. **Maak de map aan.** `npx nuxt-gitpress new my-blog` maakt een blog met voorbeeldinhoud aan.
-2. **Installeer en start.** `npm install`, daarna `npm run dev`: het beheer wordt geopend op je eigen computer.
-3. **Schrijf.** Pas de instellingen aan, kies een thema, schrijf een eerste bericht.
-4. **Publiceer.** Zet de map in een repository en laat een hostingdienst het blog bouwen. `npm run build` schrijft de openbare site weg als statische pagina’s.
+## De vier stappen
+
+::steps
+
+### Maak de map aan
+
+`npx nuxt-gitpress new my-blog` maakt een blog met voorbeeldinhoud aan.
+
+### Installeer en start
+
+`npm install`, daarna `npm run dev`: het beheer wordt geopend op je eigen computer.
+
+### Schrijf
+
+Pas de instellingen aan, kies een thema, schrijf een eerste bericht.
+
+### Publiceer
+
+Zet de map in een repository en laat een hostingdienst het blog bouwen. `npm run build` schrijft de openbare site weg als statische pagina’s.
+
+::
 
 Bij het pakket zit een gids die je door elke stap leidt, van het account tot de draaiende site, in tien talen.
 

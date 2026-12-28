@@ -5,10 +5,27 @@ description: "Da zero a un blog tutto tuo, in quattro passi."
 
 Per avere un blog tutto tuo bastano quattro passi. Servono Node.js e, per pubblicare, un account GitHub.
 
-1. **Creare la cartella.** `npx nuxt-gitpress new my-blog` crea un blog con contenuti di esempio.
-2. **Installare e avviare.** `npm install`, poi `npm run dev`: l’amministrazione si apre sul tuo computer.
-3. **Scrivere.** Modifica le impostazioni, scegli un tema, scrivi un primo articolo.
-4. **Pubblicare.** Metti la cartella in un repository e fai compilare il sito da un servizio di hosting. `npm run build` genera il sito pubblico sotto forma di pagine statiche.
+## I quattro passaggi
+
+::steps
+
+### Creare la cartella
+
+`npx nuxt-gitpress new my-blog` crea un blog con contenuti di esempio.
+
+### Installare e avviare
+
+`npm install`, poi `npm run dev`: l’amministrazione si apre sul tuo computer.
+
+### Scrivere
+
+Modifica le impostazioni, scegli un tema, scrivi un primo articolo.
+
+### Pubblicare
+
+Metti la cartella in un repository e fai compilare il sito da un servizio di hosting. `npm run build` genera il sito pubblico sotto forma di pagine statiche.
+
+::
 
 Il pacchetto include una guida che accompagna in ogni passaggio, dall’account fino al sito online, in dieci lingue.
 
