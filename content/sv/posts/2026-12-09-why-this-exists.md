@@ -7,7 +7,7 @@ slug: varfor-det-har-finns
 image: /images/pillars.svg
 featured: true
 featuredImage: /images/pillars-wide.svg
-pinned: false
+pinned: true
 categories: ["Grunder"]
 tags: ["Motiv", "WordPress"]
 ---

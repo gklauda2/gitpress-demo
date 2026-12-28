@@ -6,7 +6,7 @@ date: "2026-12-09"
 image: /images/pillars.svg
 featured: true
 featuredImage: /images/pillars-wide.svg
-pinned: false
+pinned: true
 categories: ["Basics"]
 tags: ["Motive", "WordPress"]
 ---

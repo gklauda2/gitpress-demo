@@ -7,7 +7,7 @@ slug: dlaczego-powstalo-to-oprogramowanie
 image: /images/pillars.svg
 featured: true
 featuredImage: /images/pillars-wide.svg
-pinned: false
+pinned: true
 categories: ["Podstawy"]
 tags: ["Motywacja", "WordPress"]
 ---

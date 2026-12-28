@@ -7,7 +7,7 @@ slug: waarom-dit-bestaat
 image: /images/pillars.svg
 featured: true
 featuredImage: /images/pillars-wide.svg
-pinned: false
+pinned: true
 categories: ["Basis"]
 tags: ["Motief", "WordPress"]
 ---

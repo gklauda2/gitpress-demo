@@ -7,7 +7,7 @@ slug: por-que-existe-este-software
 image: /images/pillars.svg
 featured: true
 featuredImage: /images/pillars-wide.svg
-pinned: false
+pinned: true
 categories: ["Conceptos básicos"]
 tags: ["Motivo", "WordPress"]
 ---

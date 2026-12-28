@@ -7,7 +7,7 @@ slug: warum-es-diese-software-gibt
 image: /images/pillars.svg
 featured: true
 featuredImage: /images/pillars-wide.svg
-pinned: false
+pinned: true
 categories: ["Grundlagen"]
 tags: ["Motiv", "WordPress"]
 ---

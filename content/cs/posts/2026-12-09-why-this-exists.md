@@ -7,7 +7,7 @@ slug: proc-tento-software-existuje
 image: /images/pillars.svg
 featured: true
 featuredImage: /images/pillars-wide.svg
-pinned: false
+pinned: true
 categories: ["Základy"]
 tags: ["Motivace", "WordPress"]
 ---
