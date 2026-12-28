@@ -12,12 +12,14 @@ K vlastnímu blogu vedou čtyři kroky. Potřebujete Node.js a pro zveřejnění
 
 Součástí balíčku je průvodce, který vás provede každým krokem od založení účtu až po běžící web, a to v deseti jazycích.
 
+[Administraci si můžete vyzkoušet](https://nuxt-gitpress.vercel.app/admin/) rovnou tady, bez účtu. Nic se přitom neukládá.
+
 ## Hosting na Vercelu
 
-Blogy, které sami provozujeme, běží na Vercelu a stačí jim jeho bezplatný tarif určený pro soukromé, nekomerční weby. Jeden blog tam tvoří dva projekty napojené na stejný repozitář: veřejný web, což jsou jen statické soubory, a administrace, která potřebuje malý server pro přihlašování a pro zápis na GitHub. Každý commit spustí nové sestavení a za pár minut je změna online. `gitpress deploy` nastaví oba projekty pomocí Vercel CLI.
+Blogy, které sami provozujeme, běží na Vercelu a stačí jim jeho bezplatný tarif určený pro soukromé, nekomerční weby. Blog tam tvoří jediný projekt napojený na svůj repozitář. Obsahuje veřejný web, což jsou jen statické soubory, a pod `/admin/` administraci, která potřebuje malý server pro přihlašování a pro zápis na GitHub. Každý commit spustí nové sestavení a za pár minut je změna online. `gitpress deploy` nastaví projekt pomocí Vercel CLI.
 
 Veřejný web není na Vercel nijak vázaný: poslouží jakýkoli hosting, který umí doručovat složku se soubory. Administrace potřebuje hosting, na kterém běží Node.js.
 
 ## Upřímně řečeno
 
-Software je stále v betaverzi. Nastavení hostingu, přihlašování a obou webů v tuto chvíli vyžaduje poměrně dost kroků a leccos se ještě může změnit. Pracujeme na instalační aplikaci, která tyto kroky udělá za vás; pokud vás nebaví hrát si s technikou, bude nejlepší na ni počkat.
+Software je stále v betaverzi. Nastavení hostingu a přihlašování v tuto chvíli vyžaduje poměrně dost kroků a leccos se ještě může změnit. Pracujeme na instalační aplikaci, která tyto kroky udělá za vás; pokud vás nebaví hrát si s technikou, bude nejlepší na ni počkat.

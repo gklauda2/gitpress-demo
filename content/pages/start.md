@@ -12,12 +12,14 @@ A blog of your own takes four steps. You need Node.js and, for publishing, a Git
 
 The package brings a guide that leads through every step, from the account to the running site, in ten languages.
 
+You can [try the administration](https://nuxt-gitpress.vercel.app/admin/) right here, without an account. It saves nothing.
+
 ## Hosting at Vercel
 
-The blogs we run ourselves are hosted at Vercel, and its free plan, meant for private, non-commercial sites, is enough for them. A blog is two projects there, both fed from the same repository: the public site, which is nothing but static files, and the administration, which needs a small server for the sign-in and for writing to GitHub. Every commit starts a new build, and a few minutes later the change is online. `gitpress deploy` sets up both projects through the Vercel CLI.
+The blogs we run ourselves are hosted at Vercel, and its free plan, meant for private, non-commercial sites, is enough for them. A blog is one project there, fed from its repository. It holds the public site, which is nothing but static files, and under `/admin/` the administration, which needs a small server for the sign-in and for writing to GitHub. Every commit starts a new build, and a few minutes later the change is online. `gitpress deploy` sets up the project through the Vercel CLI.
 
 Nothing ties the public site to Vercel: any host that delivers a folder of files will do. The administration needs a host that runs Node.js.
 
 ## To be honest
 
-The software is still in beta. Setting up the hosting, the sign-in and the two sites takes quite a few steps at the moment, and things may still change. We are working on a setup app that will do those steps for you; unless you like to tinker, it is best to wait for it.
+The software is still in beta. Setting up the hosting and the sign-in takes quite a few steps at the moment, and things may still change. We are working on a setup app that will do those steps for you; unless you like to tinker, it is best to wait for it.

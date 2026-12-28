@@ -1,9 +1,6 @@
-// Decides for Vercel whether the public site has to be built again. Entered
-// in the settings of the project as "Ignored Build Step":
-//
-//   node ignore-build.mjs
-//
-// and for the project of the administration:
+// Decides for Vercel whether the blog has to be built again; `vercel.json`
+// names it as `ignoreCommand`. A blog that is still two projects enters it in
+// the settings of each as "Ignored Build Step", for the administration as
 //
 //   node ignore-build.mjs --admin
 //
@@ -21,7 +18,7 @@
 // change that does not appear.
 import { execFileSync } from 'node:child_process'
 
-const DRAFTABLE = /^content\/(posts|pages)\/[^/]+\.md$/
+const DRAFTABLE = /^content\/(?:[a-z]{2}\/)?(posts|pages)\/[^/]+\.md$/
 const UPLOAD = /^public\/uploads\//
 const ADMIN = /^(?:(?:nuxt|content)\.config\.ts|package(?:-lock)?\.json|vercel\.json|content\/settings\.yml|themes?\/.+)$/
 const forAdmin = process.argv.includes('--admin')

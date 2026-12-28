@@ -5,12 +5,12 @@
   "scripts": {
     "dev": "gitpress dev --admin",
     "dev:public": "gitpress dev",
-    "build": "gitpress generate",
+    "build": "gitpress build --one-project --demo",
     "build:admin": "gitpress build --admin",
     "typecheck": "gitpress typecheck --admin",
     "import": "gitpress import"
   },
   "dependencies": {
-    "nuxt-gitpress": "^0.7.4"
+    "nuxt-gitpress": "^0.8.0"
   }
 }
