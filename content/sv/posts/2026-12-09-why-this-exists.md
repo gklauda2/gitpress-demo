@@ -1,6 +1,6 @@
 ---
 postId: 107
-title: "Varför det här finns"
+title: "Varför den här programvaran finns"
 description: "WordPress behöver en server, en databas och någon som håller allt uppdaterat. Den här programvaran är till för webbplatser som ska finnas kvar på nätet utan allt det."
 date: "2026-12-09"
 slug: varfor-det-har-finns

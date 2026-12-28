@@ -1,6 +1,6 @@
 ---
 postId: 107
-title: "Why this exists"
+title: "Why this software exists"
 description: "WordPress needs a server, a database and somebody who keeps it up to date. This software is for sites that should stay online without any of that."
 date: "2026-12-09"
 image: /images/pillars.svg

@@ -1,6 +1,6 @@
 ---
 postId: 107
-title: "Waarom dit bestaat"
+title: "Waarom deze software bestaat"
 description: "WordPress vraagt om een server, een database en iemand die alles up-to-date houdt. Deze software is voor sites die ook zonder dat alles online moeten blijven."
 date: "2026-12-09"
 slug: waarom-dit-bestaat
