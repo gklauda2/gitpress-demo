@@ -15,6 +15,5 @@ nuxt-gitpress is een privéproject, gepubliceerd als vrije software onder de GNU
 
 ## Wat er nog komt
 
-- **Een installatie-app.** Een blog opzetten kost nog heel wat stappen; een app moet die voor je gaan uitvoeren.
 - **Meer dan blogs.** Er zijn uitgebreidere soorten pagina’s gepland, die meer componenten van Nuxt UI naar de editor brengen, zodat je een homepage of een portfolio op dezelfde manier kunt bouwen als een blog.
 - **Vertalen met één klik.** Een optionele koppeling met een AI-agent moet berichten vanuit het beheer gaan vertalen naar de andere talen van een blog.

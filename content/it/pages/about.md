@@ -15,6 +15,5 @@ nuxt-gitpress è un progetto privato, pubblicato come software libero con licenz
 
 ## I prossimi sviluppi
 
-- **Un’app di configurazione.** Mettere in piedi un blog richiede ancora parecchi passaggi; in futuro se ne occuperà un’app al posto tuo.
 - **Non solo blog.** Sono previsti tipi di pagina più ricchi, che porteranno nell’editor altri componenti di Nuxt UI, così che un sito personale o un portfolio si possano costruire allo stesso modo di un blog.
 - **Traduzioni con un clic.** Un collegamento facoltativo a un agente IA permetterà di tradurre gli articoli nelle altre lingue del blog, direttamente dall’amministrazione.

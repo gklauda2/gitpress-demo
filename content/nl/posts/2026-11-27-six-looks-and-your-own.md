@@ -1,7 +1,7 @@
 ---
 postId: 106
-title: "Zes stijlen, en je eigen stijl"
-description: "De software wordt geleverd met zes thema’s. Dit blog gebruikt Twenty Twenty-Four; van thema wisselen is één keuze in het beheer."
+title: "Vijf stijlen, en je eigen stijl"
+description: "De software wordt geleverd met vijf thema’s. Dit blog gebruikt Twenty Twenty-Four; van thema wisselen is één keuze in het beheer."
 date: "2026-11-27"
 slug: zes-stijlen-en-je-eigen-stijl
 image: /images/sky.svg
@@ -14,7 +14,7 @@ tags: ["Thema’s", "Vormgeving"]
 
 Wat je hier ziet, is het thema Twenty Twenty-Four: een gebroken witte pagina, koppen in een schreefletter, veel ruimte en nauwelijks een kader. Het volgt het gelijknamige WordPress-thema en is voor deze software opnieuw geschreven.
 
-Bij het pakket zitten er nog vijf, van het eenvoudige standaardthema tot een donkere magazinestijl. En op verzoek breiden we deze lijst uit, of u laat een AI-agent in vijf minuten een WordPress-thema overzetten.
+Bij het pakket zitten er nog vier, van een rustig wit vel tot een donkere magazinestijl. En op verzoek breiden we deze lijst uit, of je laat een AI-agent in vijf minuten een WordPress-thema overzetten.
 
 <!--more-->
 
@@ -22,9 +22,8 @@ Bij het pakket zitten er nog vijf, van het eenvoudige standaardthema tot een don
 
 ## De thema’s
 
-- **Default:** eenvoudig en neutraal, het sjabloon voor een eigen thema
 - **Twenty Twelve:** een wit vel met een rustig menu
-- **Twenty Twenty-Four:** dit thema
+- **Twenty Twenty-Four:** dit thema, tegelijk het sjabloon voor een eigen thema
 - **Graphene:** een donkere menubalk, berichten als kaarten
 - **Hiero:** grote smalle koppen in hoofdletters
 - **MH Magazine:** lichte tekst op een donkere pagina

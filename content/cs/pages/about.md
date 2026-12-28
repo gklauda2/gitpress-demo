@@ -15,6 +15,5 @@ nuxt-gitpress je soukromý projekt vydaný jako svobodný software pod licencí 
 
 ## Co bude dál
 
-- **Instalační aplikace.** Založení blogu zatím vyžaduje poměrně dost kroků; aplikace je má udělat za vás.
 - **Víc než jen blogy.** Plánujeme bohatší typy stránek, které do editoru přinesou další komponenty z Nuxt UI, aby se webová prezentace nebo portfolio daly vytvořit stejně jako blog.
 - **Překlady na jedno kliknutí.** Volitelné propojení s AI agentem má přímo z administrace překládat příspěvky do dalších jazyků blogu.

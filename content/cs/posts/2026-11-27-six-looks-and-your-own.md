@@ -1,7 +1,7 @@
 ---
 postId: 106
-title: "Šest vzhledů a váš vlastní"
-description: "Software obsahuje šest motivů. Tento blog používá Twenty Twenty-Four; ke změně stačí jediná volba v administraci."
+title: "Pět vzhledů a váš vlastní"
+description: "Software obsahuje pět motivů. Tento blog používá Twenty Twenty-Four; ke změně stačí jediná volba v administraci."
 date: "2026-11-27"
 slug: sest-vzhledu-a-vas-vlastni
 image: /images/sky.svg
@@ -14,7 +14,7 @@ tags: ["Motivy", "Design"]
 
 To, co tu vidíte, je motiv Twenty Twenty-Four: stránka v lomené bílé, nadpisy patkovým písmem, hodně místa a skoro žádné rámečky. Vychází ze stejnojmenného motivu pro WordPress, ale pro tento software byl napsán znovu.
 
-Součástí balíčku je dalších pět, od jednoduchého výchozího až po tmavý magazínový vzhled. A na přání tento seznam rozšíříme, nebo pověříte agenta AI, aby šablonu WordPressu převedl za pět minut.
+Součástí balíčku jsou další čtyři, od střídmého bílého listu až po tmavý magazínový vzhled. A na přání tento seznam rozšíříme, nebo pověříte agenta AI, aby motiv z WordPressu převedl za pět minut.
 
 <!--more-->
 
@@ -22,9 +22,8 @@ Součástí balíčku je dalších pět, od jednoduchého výchozího až po tma
 
 ## Motivy
 
-- **Default:** jednoduchý a neutrální, předloha pro vlastní motiv
 - **Twenty Twelve:** bílý list s nevtíravou nabídkou
-- **Twenty Twenty-Four:** tento
+- **Twenty Twenty-Four:** tento, zároveň předloha pro vlastní motiv
 - **Graphene:** tmavá lišta s nabídkou, příspěvky jako karty
 - **Hiero:** velké zúžené nadpisy verzálkami
 - **MH Magazine:** světlý text na tmavé stránce

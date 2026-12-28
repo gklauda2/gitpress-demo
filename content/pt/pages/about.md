@@ -15,6 +15,5 @@ O nuxt-gitpress é um projeto pessoal, publicado como software livre sob a GNU G
 
 ## O que vem a seguir
 
-- **Uma aplicação de instalação.** Montar um blog ainda exige bastantes passos; uma aplicação deverá tratar deles por si.
 - **Mais do que blogs.** Estão previstos tipos de página mais ricos, que trarão outros componentes do Nuxt UI para o editor, de modo que uma página pessoal ou um portefólio se possam construir da mesma forma que um blog.
 - **Traduções com um clique.** Uma ligação opcional a um agente de IA deverá traduzir os artigos para as outras línguas do blog, diretamente a partir da administração.

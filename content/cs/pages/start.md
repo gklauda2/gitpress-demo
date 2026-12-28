@@ -1,42 +1,57 @@
 ---
 title: "Začínáme"
-description: "Od nuly k vlastnímu blogu ve čtyřech krocích."
+description: "Vlastní blog ve třech krocích, bez jakékoli instalace."
 ---
 
-K vlastnímu blogu vedou čtyři kroky. Potřebujete Node.js a pro zveřejnění účet na GitHubu.
+K vlastnímu blogu stačí dva bezplatné účty a jedno stisknutí tlačítka. Nic se neinstaluje a programovat umět nemusíš.
 
-## Čtyři kroky
+## Ve třech krocích
 
 ::steps
 
-### Vytvořte složku
+### Účet na GitHubu
 
-`npx nuxt-gitpress new my-blog` vytvoří blog s ukázkovým obsahem.
+Na GitHubu budou uložené tvoje texty a obrázky. Pokud ještě účet nemáš, [vytvoř si ho](https://github.com/signup) a potvrď svou e-mailovou adresu.
 
-### Nainstalujte a spusťte
+### Účet na Vercelu
 
-`npm install`, potom `npm run dev`: na vašem počítači se otevře administrace.
+Vercel dá tvůj blog na internet. [Vytvoř si účet](https://vercel.com/signup) s tarifem „Hobby“, který je pro osobní blogy zdarma, a zvol „Continue with GitHub“. Uvidíš tam i GitLab a Bitbucket, ale administrace blogu funguje jen s GitHubem.
 
-### Pište
+### Tvůj blog
 
-Upravte nastavení, vyberte motiv a napište první příspěvek.
+Tlačítko stiskni teprve, až budeš mít oba účty. Blog vznikne v účtech, ke kterým je v tu chvíli přihlášený tvůj prohlížeč.
 
-### Zveřejněte
+:create-blog{label="Vytvořit blog"}
 
-Uložte složku do repozitáře a nechte ji sestavit u poskytovatele hostingu. `npm run build` vytvoří veřejný web v podobě statických stránek.
+- Místo `my-blog` zadej vlastní název. Stane se součástí adresy.
+- Repozitář nech soukromý.
+- Počkej, až bude blog hotový. Trvá to pár minut a žlutá varování nic neznamenají.
 
 ::
 
-Součástí balíčku je průvodce, který vás provede každým krokem od založení účtu až po běžící web, a to v deseti jazycích.
+Když se Vercel ptá, který repozitář chceš importovat, znamená to, že při zakládání účtu na tlačítko zapomněl. Vrať se sem a stiskni ho ještě jednou.
 
-[Administraci si můžete vyzkoušet](https://nuxt-gitpress.vercel.app/admin/) rovnou tady, bez účtu. Nic se přitom neukládá.
+## Potom: psaní
 
-## Hosting na Vercelu
+Otevři adresu svého blogu s `/admin/` na konci. To je administrace. Poprvé tě provede vytvořením svého přístupu ke GitHubu, potom se už jen přihlašuješ.
 
-Blogy, které sami provozujeme, běží na Vercelu a stačí jim jeho bezplatný tarif určený pro soukromé, nekomerční weby. Blog tam tvoří jediný projekt napojený na svůj repozitář. Obsahuje veřejný web, což jsou jen statické soubory, a pod `/admin/` administraci, která potřebuje malý server pro přihlašování a pro zápis na GitHub. Každý commit spustí nové sestavení a za pár minut je změna online. `gitpress deploy` nastaví projekt pomocí Vercel CLI.
+![První obrazovka administrace, kterou začíná nastavení](/uploads/2026/12/setup-cs.avif)
 
-Veřejný web není na Vercel nijak vázaný: poslouží jakýkoli hosting, který umí doručovat složku se soubory. Administrace potřebuje hosting, na kterém běží Node.js.
+Teď si můžeš vybrat vzhled, dát blogu název a napsat první příspěvek. To všechno si můžeš předem [vyzkoušet](https://nuxt-gitpress.vercel.app/admin/), bez účtu. Nic se tam neukládá.
+
+## Dobré vědět
+
+- **Adresa:** je-li zvolený název obsazený, Vercel k němu přidá slovo. Adresu můžeš změnit v projektu na Vercelu v „Settings“ → „Domains“, nejlépe dřív, než poprvé otevřeš administraci.
+- **Soukromí:** repozitář musí zůstat soukromý, protože jsou v něm tvoje koncepty a klíč tvého přístupu. Samotný blog je přesto viditelný pro všechny.
+- **Aktualizace:** nové verze softwaru si blog stahuje sám.
+- **Záloha:** všechny texty a obrázky si můžeš stáhnout v nastavení administrace.
+
+[Podrobný průvodce](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.cs.md) popisuje také, jak používat vlastní doménu, převést blog z WordPressu a psát ve více lidech.
+
+## Pro vývojáře
+
+`npx nuxt-gitpress new my-blog` vytvoří blog na tvém počítači a `npm run dev` ho spustí. Veřejný web tvoří statické soubory a poběží na jakémkoli hostingu; administrace potřebuje hosting s Node.js. Podrobnosti najdeš v [readme](https://github.com/gklauda2/nuxt-gitpress#readme).
 
 ## Upřímně řečeno
 
-Software je stále v betaverzi. Nastavení hostingu a přihlašování v tuto chvíli vyžaduje poměrně dost kroků a leccos se ještě může změnit. Pracujeme na instalační aplikaci, která tyto kroky udělá za vás; pokud vás nebaví hrát si s technikou, bude nejlepší na ni počkat.
+Software je ještě mladý a v betaverzi. Ledacos se může změnit a občas něco nebude fungovat. Naše vlastní blogy na něm běží.

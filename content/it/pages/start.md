@@ -1,42 +1,57 @@
 ---
 title: "Primi passi"
-description: "Da zero a un blog tutto tuo, in quattro passi."
+description: "Un blog tutto tuo in tre passi, senza installare nulla."
 ---
 
-Per avere un blog tutto tuo bastano quattro passi. Servono Node.js e, per pubblicare, un account GitHub.
+Per avere un blog tutto tuo ti bastano due account gratuiti e un clic su un pulsante. Non c’è nulla da installare, e non serve saper programmare.
 
-## I quattro passaggi
+## In tre passi
 
 ::steps
 
-### Creare la cartella
+### Un account su GitHub
 
-`npx nuxt-gitpress new my-blog` crea un blog con contenuti di esempio.
+Su GitHub stanno i tuoi testi e le tue immagini. Se non hai ancora un account, [creane uno](https://github.com/signup) e conferma il tuo indirizzo e-mail.
 
-### Installare e avviare
+### Un account su Vercel
 
-`npm install`, poi `npm run dev`: l’amministrazione si apre sul tuo computer.
+Vercel mette online il tuo blog. [Crea l’account](https://vercel.com/signup) con il piano «Hobby», gratuito per i blog personali, e scegli «Continue with GitHub». Lì trovi anche GitLab e Bitbucket, ma l’amministrazione del blog funziona solo con GitHub.
 
-### Scrivere
+### Il tuo blog
 
-Modifica le impostazioni, scegli un tema, scrivi un primo articolo.
+Premi il pulsante solo quando hai entrambi gli account. Il blog viene creato negli account con cui hai fatto l’accesso in quel momento.
 
-### Pubblicare
+:create-blog{label="Crea un blog"}
 
-Metti la cartella in un repository e fai compilare il sito da un servizio di hosting. `npm run build` genera il sito pubblico sotto forma di pagine statiche.
+- Al posto di `my-blog` metti un nome tuo. Diventa parte dell’indirizzo.
+- Lascia il repository privato.
+- Aspetta che il blog sia pronto. Ci vogliono alcuni minuti, e gli avvisi gialli puoi ignorarli.
 
 ::
 
-Il pacchetto include una guida che accompagna in ogni passaggio, dall’account fino al sito online, in dieci lingue.
+Se Vercel chiede quale repository vuoi importare, significa che ha perso di vista il pulsante mentre creavi l’account. Torna qui e premilo ancora una volta.
 
-Puoi [provare l’amministrazione](https://nuxt-gitpress.vercel.app/admin/) direttamente qui, senza account. Non salva nulla.
+## Poi: scrivere
 
-## Hosting su Vercel
+Apri l’indirizzo del tuo blog con `/admin/` in fondo. Quella è l’amministrazione. La prima volta ti guida nella creazione del suo accesso a GitHub; dopo ti basta accedere.
 
-I blog che gestiamo noi sono ospitati su Vercel, e il suo piano gratuito, pensato per siti privati e non commerciali, è sufficiente. Lì un blog è un unico progetto, alimentato dal suo repository. Contiene il sito pubblico, fatto soltanto di file statici, e, sotto `/admin/`, l’amministrazione, che ha bisogno di un piccolo server per l’accesso e per scrivere su GitHub. Ogni commit avvia una nuova compilazione, e pochi minuti dopo la modifica è online. `gitpress deploy` configura il progetto tramite la CLI di Vercel.
+![La prima schermata dell’amministrazione, da cui parte la configurazione](/uploads/2026/12/setup-it.avif)
 
-Nulla vincola il sito pubblico a Vercel: va bene qualsiasi servizio di hosting in grado di distribuire una cartella di file. L’amministrazione ha bisogno di un servizio di hosting che esegua Node.js.
+Ora puoi scegliere un aspetto, dare un nome al blog e scrivere il tuo primo articolo. Puoi [provare tutto questo](https://nuxt-gitpress.vercel.app/admin/) prima, senza account. Lì non viene salvato nulla.
+
+## Buono a sapersi
+
+- **L’indirizzo:** se il nome scelto è già preso, Vercel aggiunge una parola. Puoi cambiare l’indirizzo nel progetto su Vercel in «Settings» → «Domains», meglio se prima di aprire l’amministrazione per la prima volta.
+- **Privato:** il repository deve restare privato, perché contiene le tue bozze e la chiave del tuo accesso. Il blog, invece, è comunque visibile a tutti.
+- **Aggiornamenti:** il tuo blog scarica da solo le nuove versioni del software.
+- **Backup:** puoi scaricare tutti i testi e le immagini nelle impostazioni dell’amministrazione.
+
+La [guida dettagliata](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.it.md) spiega anche come usare un tuo dominio, trasferire un blog WordPress e scrivere in più persone.
+
+## Per chi sviluppa
+
+`npx nuxt-gitpress new my-blog` crea un blog sul tuo computer, e `npm run dev` lo avvia. Il sito pubblico è fatto di file statici e funziona su qualsiasi hosting; l’amministrazione ne richiede uno con Node.js. I dettagli sono nel [readme](https://github.com/gklauda2/nuxt-gitpress#readme).
 
 ## A essere sinceri
 
-Il software è ancora in versione beta. Configurare l’hosting e l’accesso richiede al momento parecchi passaggi, e qualcosa può ancora cambiare. Stiamo lavorando a un’app di configurazione che se ne occuperà al posto tuo; a meno che non ti piaccia smanettare, conviene aspettarla.
+Il software è ancora giovane e in versione beta. Qualcosa può cambiare, e ogni tanto qualcosa non funzionerà. Noi lo usiamo per i nostri blog.

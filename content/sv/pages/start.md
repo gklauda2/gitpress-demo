@@ -1,42 +1,57 @@
 ---
 title: "Kom igång"
-description: "Från ingenting till en egen blogg, i fyra steg."
+description: "En egen blogg i tre steg, utan att installera något."
 ---
 
-En egen blogg kräver fyra steg. Du behöver Node.js och, för att publicera, ett GitHub-konto.
+För en egen blogg behöver du två gratiskonton och en knapptryckning. Det finns inget att installera, och du behöver inte kunna programmera.
 
-## De fyra stegen
+## I tre steg
 
 ::steps
 
-### Skapa mappen
+### Ett konto hos GitHub
 
-`npx nuxt-gitpress new my-blog` skapar en blogg med exempelinnehåll.
+Hos GitHub sparas dina texter och bilder. Har du inget konto än, [skapa ett](https://github.com/signup) och bekräfta din e-postadress.
 
-### Installera och starta
+### Ett konto hos Vercel
 
-`npm install`, sedan `npm run dev`: administrationen öppnas på din egen dator.
+Vercel lägger ut din blogg på nätet. [Skapa kontot](https://vercel.com/signup) med nivån ”Hobby”, som är gratis för personliga bloggar, och välj ”Continue with GitHub”. Där finns även GitLab och Bitbucket, men bloggens administration fungerar bara med GitHub.
 
-### Skriv
+### Din blogg
 
-Ändra inställningarna, välj ett tema, skriv ett första inlägg.
+Tryck på knappen först när du har båda kontona. Bloggen skapas i de konton du är inloggad på just då.
 
-### Publicera
+:create-blog{label="Skapa blogg"}
 
-Lägg mappen i ett repo och låt en värdtjänst bygga den. `npm run build` genererar den publika webbplatsen som statiska sidor.
+- Byt ut `my-blog` mot ett eget namn. Det blir en del av adressen.
+- Låt repot vara privat.
+- Vänta tills bloggen är klar. Det tar några minuter, och gula varningar gör ingenting.
 
 ::
 
-Paketet innehåller en guide på tio språk som leder dig genom varje steg, från kontot till den färdiga webbplatsen.
+Om Vercel frågar vilket repo du vill importera har det tappat bort knappen medan ditt konto skapades. Kom tillbaka hit och tryck på den en gång till.
 
-Du kan [prova administrationen](https://nuxt-gitpress.vercel.app/admin/) direkt här, utan konto. Den sparar ingenting.
+## Sedan: skriva
 
-## Hosting hos Vercel
+Öppna din bloggs adress med `/admin/` på slutet. Det är administrationen. Första gången guidar den dig när dess åtkomst till GitHub ska skapas; därefter behöver du bara logga in.
 
-Bloggarna vi själva driver ligger hos Vercel, och för dem räcker gratisplanen, som är avsedd för privata, icke-kommersiella webbplatser. En blogg är där ett enda projekt som hämtar sitt innehåll från sitt repo. Det innehåller den publika webbplatsen, som bara är statiska filer, och under `/admin/` administrationen, som behöver en liten server för inloggningen och för att skriva till GitHub. Varje commit startar ett nytt bygge, och några minuter senare är ändringen publicerad. `gitpress deploy` sätter upp projektet via Vercels CLI.
+![Administrationens första skärm, där konfigurationen börjar](/uploads/2026/12/setup-sv.avif)
 
-Den publika webbplatsen är inte bunden till Vercel: det räcker med en värdtjänst som kan leverera en mapp med filer. Administrationen behöver en värdtjänst som kör Node.js.
+Nu kan du välja utseende, ge bloggen ett namn och skriva ditt första inlägg. Du kan [prova allt detta](https://nuxt-gitpress.vercel.app/admin/) i förväg, utan konto. Ingenting sparas där.
+
+## Bra att veta
+
+- **Adressen:** om namnet du har valt är upptaget lägger Vercel till ett ord. Du kan ändra adressen i projektet hos Vercel under ”Settings” → ”Domains”, helst innan du öppnar administrationen för första gången.
+- **Privat:** repot måste förbli privat, för det innehåller dina utkast och nyckeln till din åtkomst. Själva bloggen syns ändå för alla.
+- **Uppdateringar:** din blogg hämtar nya versioner av programvaran av sig själv.
+- **Säkerhetskopia:** du kan ladda ner alla texter och bilder i administrationens inställningar.
+
+Den [utförliga guiden](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.sv.md) tar också upp hur du använder en egen domän, flyttar över en WordPress-blogg och skriver tillsammans med andra.
+
+## För utvecklare
+
+`npx nuxt-gitpress new my-blog` skapar en blogg på din egen dator, och `npm run dev` startar den. Den publika webbplatsen består av statiska filer och fungerar hos vilken värdtjänst som helst; administrationen behöver en med Node.js. Mer finns att läsa i [readme](https://github.com/gklauda2/nuxt-gitpress#readme).
 
 ## Ärligt talat
 
-Programvaran är fortfarande en betaversion. Just nu krävs det en hel del steg för att sätta upp värdtjänsten och inloggningen, och saker kan fortfarande komma att ändras. Vi arbetar på en installationsapp som ska göra de stegen åt dig; om du inte gillar att mecka är det bäst att vänta på den.
+Programvaran är fortfarande ung och i betastadiet. Saker kan ändras, och ibland kommer något inte att fungera. Våra egna bloggar körs med den.

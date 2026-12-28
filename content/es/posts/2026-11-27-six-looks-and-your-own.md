@@ -1,7 +1,7 @@
 ---
 postId: 106
-title: "Seis diseños, y el tuyo propio"
-description: "El software incluye seis temas. Este blog usa Twenty Twenty-Four; para cambiarlo, basta con elegir otro en la administración."
+title: "Cinco diseños, y el tuyo propio"
+description: "El software incluye cinco temas. Este blog usa Twenty Twenty-Four; para cambiarlo, basta con elegir otro en la administración."
 date: "2026-11-27"
 slug: seis-disenos-y-el-tuyo-propio
 image: /images/sky.svg
@@ -14,7 +14,7 @@ tags: ["Temas", "Diseño"]
 
 Lo que ves aquí es el tema Twenty Twenty-Four: una página de color blanco roto, títulos en una tipografía con serifa, mucho espacio y apenas algún recuadro. Se inspira en el tema de WordPress del mismo nombre y se ha escrito desde cero para este software.
 
-El paquete trae otros cinco, desde el sencillo tema predeterminado hasta un aspecto oscuro de revista. Y si lo desea, ampliamos esta lista, o usted encarga a un agente de IA que porte un tema de WordPress en cinco minutos.
+El paquete trae otros cuatro, desde una discreta hoja blanca hasta un aspecto oscuro de revista. Y si lo deseas, ampliamos esta lista, o encargas a un agente de IA que adapte un tema de WordPress en cinco minutos.
 
 <!--more-->
 
@@ -22,9 +22,8 @@ El paquete trae otros cinco, desde el sencillo tema predeterminado hasta un aspe
 
 ## Los temas
 
-- **Default:** sencillo y neutro, la plantilla para un tema propio
 - **Twenty Twelve:** una hoja blanca con un menú discreto
-- **Twenty Twenty-Four:** este
+- **Twenty Twenty-Four:** este, que también sirve de plantilla para un tema propio
 - **Graphene:** una barra de menú oscura y las entradas como tarjetas
 - **Hiero:** títulos grandes en letra condensada y en mayúsculas
 - **MH Magazine:** texto claro sobre una página oscura

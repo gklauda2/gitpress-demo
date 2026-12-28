@@ -1,42 +1,57 @@
 ---
 title: "Aan de slag"
-description: "Van niets naar een eigen blog, in vier stappen."
+description: "In drie stappen een eigen blog, zonder iets te installeren."
 ---
 
-Een eigen blog opzetten gaat in vier stappen. Je hebt Node.js nodig en, om te publiceren, een GitHub-account.
+Voor een eigen blog heb je twee gratis accounts en een druk op de knop nodig. Je hoeft niets te installeren en je hoeft ook niet te kunnen programmeren.
 
-## De vier stappen
+## In drie stappen
 
 ::steps
 
-### Maak de map aan
+### Een account bij GitHub
 
-`npx nuxt-gitpress new my-blog` maakt een blog met voorbeeldinhoud aan.
+Bij GitHub worden je teksten en afbeeldingen bewaard. Heb je nog geen account, [maak er dan een aan](https://github.com/signup) en bevestig je e-mailadres.
 
-### Installeer en start
+### Een account bij Vercel
 
-`npm install`, daarna `npm run dev`: het beheer wordt geopend op je eigen computer.
+Vercel zet je blog online. [Maak het account aan](https://vercel.com/signup) met het abonnement “Hobby”, dat gratis is voor persoonlijke blogs, en kies “Continue with GitHub”. Je ziet daar ook GitLab en Bitbucket, maar de beheeromgeving van het blog werkt alleen met GitHub.
 
-### Schrijf
+### Je blog
 
-Pas de instellingen aan, kies een thema, schrijf een eerste bericht.
+Druk pas op de knop als je allebei de accounts hebt. Het blog wordt aangemaakt in de accounts waarbij je op dat moment bent aangemeld.
 
-### Publiceer
+:create-blog{label="Blog aanmaken"}
 
-Zet de map in een repository en laat een hostingdienst het blog bouwen. `npm run build` schrijft de openbare site weg als statische pagina’s.
+- Vervang `my-blog` door een eigen naam. Die wordt deel van het adres.
+- Laat de repository privé.
+- Wacht tot het blog klaar is. Dat duurt een paar minuten, en gele waarschuwingen maken niet uit.
 
 ::
 
-Bij het pakket zit een gids die je door elke stap leidt, van het account tot de draaiende site, in tien talen.
+Vraagt Vercel welke repository je wilt importeren, dan is het de knop uit het oog verloren terwijl je account werd aangemaakt. Kom hier terug en druk er nog een keer op.
 
-Je kunt [het beheer hier meteen uitproberen](https://nuxt-gitpress.vercel.app/admin/), zonder account. Er wordt niets opgeslagen.
+## Daarna: schrijven
 
-## Hosting bij Vercel
+Open het adres van je blog met `/admin/` erachter. Dat is de beheeromgeving. De eerste keer leidt ze je door het aanmaken van haar toegang tot GitHub; daarna hoef je je alleen nog aan te melden.
 
-De blogs die we zelf beheren, worden gehost bij Vercel, en het gratis abonnement, bedoeld voor privésites zonder commercieel doel, is daarvoor genoeg. Een blog is daar één project, dat uit zijn repository wordt gevoed. Het bevat de openbare site, die uit niets dan statische bestanden bestaat, en onder `/admin/` het beheer, dat een kleine server nodig heeft voor het inloggen en om naar GitHub te schrijven. Elke commit start een nieuwe build, en een paar minuten later staat de wijziging online. `gitpress deploy` richt het project in via de Vercel CLI.
+![Het eerste scherm van de beheeromgeving, waarmee het instellen begint](/uploads/2026/12/setup-nl.avif)
 
-Niets bindt de openbare site aan Vercel: elke hostingdienst die een map met bestanden kan uitleveren, voldoet. Het beheer heeft een hostingdienst nodig die Node.js draait.
+Nu kun je een uiterlijk kiezen, het blog een naam geven en je eerste bericht schrijven. Je kunt dit allemaal vooraf [uitproberen](https://nuxt-gitpress.vercel.app/admin/), zonder account. Daar wordt niets opgeslagen.
+
+## Goed om te weten
+
+- **Het adres:** is de gekozen naam al bezet, dan plakt Vercel er een woord aan. Je kunt het adres in het project bij Vercel wijzigen onder “Settings” → “Domains”, het liefst voordat je de beheeromgeving voor het eerst opent.
+- **Privé:** de repository moet privé blijven, want er staan je concepten in en de sleutel van je toegang. Het blog zelf is wel gewoon voor iedereen zichtbaar.
+- **Updates:** nieuwe versies van de software haalt je blog vanzelf op.
+- **Back-up:** alle teksten en afbeeldingen kun je downloaden in de instellingen van de beheeromgeving.
+
+In de [uitgebreide handleiding](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.nl.md) lees je ook hoe je een eigen domein gebruikt, een WordPress-blog overneemt en met meerdere mensen schrijft.
+
+## Voor ontwikkelaars
+
+`npx nuxt-gitpress new my-blog` maakt een blog aan op je eigen computer, en `npm run dev` start het. De openbare site bestaat uit statische bestanden en draait bij elke hostingdienst; de beheeromgeving heeft er een met Node.js nodig. De details staan in de [readme](https://github.com/gklauda2/nuxt-gitpress#readme).
 
 ## Eerlijk gezegd
 
-De software is nog in de bètafase. De hosting en het inloggen instellen kost op dit moment heel wat stappen, en er kan nog van alles veranderen. We werken aan een installatie-app die deze stappen voor je gaat uitvoeren; tenzij je graag knutselt, kun je daar het beste op wachten.
+De software is nog jong en in de bètafase. Er kan van alles veranderen, en af en toe zal iets niet werken. Onze eigen blogs draaien ermee.

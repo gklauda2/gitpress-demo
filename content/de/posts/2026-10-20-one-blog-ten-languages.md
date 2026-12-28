@@ -12,7 +12,7 @@ categories: ["Grundlagen"]
 tags: ["Sprachen", "Adressen"]
 ---
 
-Sie lesen die deutsche Fassung dieses Beitrags. Denselben Beitrag gibt es in neun weiteren Sprachen, und die Zeile unter dem Text führt zu jeder von ihnen.
+Du liest die deutsche Fassung dieses Beitrags. Denselben Beitrag gibt es in neun weiteren Sprachen, und die Zeile unter dem Text führt zu jeder von ihnen.
 
 Die Hauptsprache eines Blogs steht direkt unter seiner Adresse. Jede weitere Sprache bekommt einen eigenen Pfad: `/fr/` für Französisch, `/de/` für Deutsch und so weiter.
 

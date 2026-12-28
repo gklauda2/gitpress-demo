@@ -15,6 +15,5 @@ nuxt-gitpress is a private project, published as free software under the GNU Gen
 
 ## What comes next
 
-- **A setup app.** Setting a blog up still takes quite a few steps; an app is to do them for you.
 - **More than blogs.** Richer kinds of pages are planned, which bring further components of Nuxt UI into the editor, so that a homepage or a portfolio can be built the same way as a blog.
 - **Translations at a click.** An optional link to an AI agent is to translate posts into the other languages of a blog, from within the administration.
