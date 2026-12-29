@@ -22,7 +22,7 @@ Pro blog to znamená, že stránky jsou komponenty Vue a Nuxt z nich při sestav
 - **Nuxt** sestavuje stránky, pro každou adresu jednou, a zapisuje je na disk.
 - **Nuxt Content** čte soubory Markdown a předává je stránkám jako data.
 - **Nuxt UI** dodává komponenty od záhlaví až po editor a s nimi i jejich přístupnost.
-- **Nuxt I18n** zajišťuje deset jazyků rozhraní.
+- **Nuxt I18n** zajišťuje jedenáct jazyků rozhraní.
 
 ## Vrstvy
 

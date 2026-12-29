@@ -22,7 +22,7 @@ W przypadku bloga oznacza to, że strony są komponentami Vue, a Nuxt podczas bu
 - **Nuxt** buduje strony, po jednym razie dla każdego adresu, i zapisuje je na dysku.
 - **Nuxt Content** odczytuje pliki Markdown i przekazuje je stronom jako dane.
 - **Nuxt UI** dostarcza komponenty, od nagłówka strony po edytor, a wraz z nimi ich dostępność dla osób z niepełnosprawnościami.
-- **Nuxt I18n** odpowiada za dziesięć języków interfejsu.
+- **Nuxt I18n** odpowiada za jedenaście języków interfejsu.
 
 ## Warstwy
 

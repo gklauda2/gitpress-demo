@@ -20,7 +20,7 @@ channels:
   - label: npm
     icon: i-simple-icons-npm
     to: https://www.npmjs.com/package/nuxt-gitpress
-languages: [en, de, fr, es, it, nl, pl, pt, cs, sv]
+languages: [en, de, fr, es, it, nl, pl, pt, cs, sv, ar]
 translations:
   de:
     title: "nuxt-gitpress"
@@ -120,4 +120,15 @@ translations:
       - label: "Om bloggen"
         to: /about
       - label: "Kom igång"
+        to: /start
+  ar:
+    title: "nuxt-gitpress"
+    tagline: "مدونة توضيحية عن البرنامج الذي تعمل به"
+    footer: "nuxt-gitpress · مدونة توضيحية عن البرنامج الذي تعمل به"
+    menu:
+      - label: "الرئيسية"
+        to: /
+      - label: "حول المدونة"
+        to: /about
+      - label: "الخطوات الأولى"
         to: /start
