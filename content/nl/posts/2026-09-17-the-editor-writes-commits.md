@@ -28,7 +28,7 @@ Je logt in met je GitHub-account. **Een bericht opslaan is een commit** in de re
 
 Afbeeldingen upload je in de editor; ze worden per jaar en maand opgeslagen, zoals WordPress dat doet. Ze worden in de browser omgezet naar AVIF, met smallere versies voor kleine schermen. Voordat een afbeelding wordt verwijderd, meldt de bibliotheek waar die nog wordt gebruikt.
 
-Het beheer is een aparte site met een eigen adres. De openbare pagina’s linken er niet naar en hebben het niet nodig om te werken.
+Het beheer staat onder `/admin/` op het adres van het blog. De openbare pagina’s linken er niet naar en hebben het niet nodig om te werken.
 
 ## Een geschiedenis zonder gaten
 

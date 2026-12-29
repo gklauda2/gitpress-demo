@@ -20,7 +20,7 @@ channels:
   - label: npm
     icon: i-simple-icons-npm
     to: https://www.npmjs.com/package/nuxt-gitpress
-languages: [en, de, fr, es, it, nl, pl, pt, cs, sv, ar]
+languages: [en, de, fr, es, it, nl, pl, pt, cs, sv, tr, ro, ar, he, ja]
 translations:
   de:
     title: "nuxt-gitpress"
@@ -131,4 +131,48 @@ translations:
       - label: "حول المدونة"
         to: /about
       - label: "الخطوات الأولى"
+        to: /start
+  tr:
+    title: "nuxt-gitpress"
+    tagline: "Kendisini çalıştıran yazılımı anlatan bir demo blog"
+    footer: "nuxt-gitpress · Kendisini çalıştıran yazılımı anlatan bir demo blog"
+    menu:
+      - label: "Ana sayfa"
+        to: /
+      - label: "Blog hakkında"
+        to: /about
+      - label: "İlk adımlar"
+        to: /start
+  ro:
+    title: "nuxt-gitpress"
+    tagline: "Un blog demonstrativ despre software-ul pe care rulează"
+    footer: "nuxt-gitpress · Un blog demonstrativ despre software-ul pe care rulează"
+    menu:
+      - label: "Acasă"
+        to: /
+      - label: "Despre"
+        to: /about
+      - label: "Primii pași"
+        to: /start
+  he:
+    title: "nuxt-gitpress"
+    tagline: "בלוג הדגמה על התוכנה שמריצה אותו"
+    footer: "nuxt-gitpress · בלוג הדגמה על התוכנה שמריצה אותו"
+    menu:
+      - label: "עמוד הבית"
+        to: /
+      - label: "על הבלוג"
+        to: /about
+      - label: "צעדים ראשונים"
+        to: /start
+  ja:
+    title: "nuxt-gitpress"
+    tagline: "このブログを動かしているソフトウェアについてのデモブログ"
+    footer: "nuxt-gitpress · このブログを動かしているソフトウェアについてのデモブログ"
+    menu:
+      - label: "ホーム"
+        to: /
+      - label: "このブログについて"
+        to: /about
+      - label: "はじめに"
         to: /start

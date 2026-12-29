@@ -1,7 +1,7 @@
 ---
 postId: 104
-title: "En blogg, elva språk"
-description: "Den här bloggen finns på elva språk. Vart och ett har sin mapp, sina adresser och sin egen meny."
+title: "En blogg, femton språk"
+description: "Den här bloggen finns på femton språk. Vart och ett har sin mapp, sina adresser och sin egen meny."
 date: "2026-10-20"
 slug: en-blogg-tio-sprak
 image: /images/routes.svg
@@ -12,9 +12,9 @@ categories: ["Grunder"]
 tags: ["Språk", "Adresser"]
 ---
 
-Du läser den svenska versionen av det här inlägget. Samma inlägg finns på tio andra språk, och raden under texten leder till vart och ett av dem.
+Du läser den svenska versionen av det här inlägget. Samma inlägg finns på fjorton andra språk, och raden under texten leder till vart och ett av dem.
 
-En bloggs huvudspråk ligger direkt under dess adress. Varje ytterligare språk får en egen sökväg: `/fr/` för franska, `/de/` för tyska och så vidare. Arabiska skrivs från höger till vänster, och hela sidan vänds med den: sidofältet och menyn byter sida.
+En bloggs huvudspråk ligger direkt under dess adress. Varje ytterligare språk får en egen sökväg: `/fr/` för franska, `/de/` för tyska och så vidare. Arabiska och hebreiska skrivs från höger till vänster, och hela sidan vänds med dem: sidofältet och menyn byter sida.
 
 <!--more-->
 

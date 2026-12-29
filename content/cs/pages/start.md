@@ -44,7 +44,7 @@ Teď si můžeš vybrat vzhled, dát blogu název a napsat první příspěvek. 
 - **Adresa:** je-li zvolený název obsazený, Vercel k němu přidá slovo. Adresu můžeš změnit v projektu na Vercelu v „Settings“ → „Domains“, nejlépe dřív, než poprvé otevřeš administraci.
 - **Soukromí:** repozitář musí zůstat soukromý, protože jsou v něm tvoje koncepty a klíč tvého přístupu. Samotný blog je přesto viditelný pro všechny.
 - **Aktualizace:** nové verze softwaru si blog stahuje sám.
-- **Záloha:** všechny texty a obrázky si můžeš stáhnout v nastavení administrace.
+- **Záloha:** všechny texty a obrázky si můžeš stáhnout v administraci pod položkou „Nástroje“.
 
 [Podrobný průvodce](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.cs.md) popisuje také, jak používat vlastní doménu, převést blog z WordPressu a psát ve více lidech.
 

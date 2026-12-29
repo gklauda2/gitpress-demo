@@ -44,7 +44,7 @@ Teraz możesz wybrać wygląd, nadać blogowi nazwę i napisać pierwszy wpis. W
 - **Adres:** jeśli wybrana nazwa jest zajęta, Vercel dodaje do niej słowo. Adres możesz zmienić w projekcie na Vercelu w „Settings” → „Domains”, najlepiej zanim pierwszy raz otworzysz panel administracyjny.
 - **Prywatność:** repozytorium musi pozostać prywatne, bo zawiera twoje szkice i klucz twojego dostępu. Sam blog i tak jest widoczny dla wszystkich.
 - **Aktualizacje:** nowe wersje oprogramowania blog pobiera sam.
-- **Kopia zapasowa:** wszystkie teksty i obrazy możesz pobrać w ustawieniach panelu administracyjnego.
+- **Kopia zapasowa:** wszystkie teksty i obrazy możesz pobrać w panelu administracyjnym, w sekcji „Narzędzia”.
 
 [Szczegółowy przewodnik](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.pl.md) opisuje też, jak używać własnej domeny, przenieść blog z WordPressa i pisać w kilka osób.
 

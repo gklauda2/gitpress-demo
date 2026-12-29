@@ -44,7 +44,7 @@ Nu kun je een uiterlijk kiezen, het blog een naam geven en je eerste bericht sch
 - **Het adres:** is de gekozen naam al bezet, dan plakt Vercel er een woord aan. Je kunt het adres in het project bij Vercel wijzigen onder “Settings” → “Domains”, het liefst voordat je de beheeromgeving voor het eerst opent.
 - **Privé:** de repository moet privé blijven, want er staan je concepten in en de sleutel van je toegang. Het blog zelf is wel gewoon voor iedereen zichtbaar.
 - **Updates:** nieuwe versies van de software haalt je blog vanzelf op.
-- **Back-up:** alle teksten en afbeeldingen kun je downloaden in de instellingen van de beheeromgeving.
+- **Back-up:** alle teksten en afbeeldingen kun je downloaden in de beheeromgeving onder ‘Gereedschap’.
 
 In de [uitgebreide handleiding](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.nl.md) lees je ook hoe je een eigen domein gebruikt, een WordPress-blog overneemt en met meerdere mensen schrijft.
 

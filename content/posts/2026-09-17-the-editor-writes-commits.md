@@ -27,7 +27,7 @@ You sign in with your GitHub account. **Saving a post is a commit** in the repos
 
 Pictures are uploaded in the editor and filed by year and month, as WordPress does it. They are converted to AVIF in the browser, with narrower versions for small screens. Before a picture is deleted, the library says where it is still used.
 
-The administration is a separate site with its own address. The public pages do not link to it and do not need it to work.
+The administration lives under `/admin/` at the address of the blog. The public pages do not link to it and do not need it to work.
 
 ## A history without gaps
 

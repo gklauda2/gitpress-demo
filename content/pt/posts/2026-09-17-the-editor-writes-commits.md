@@ -28,7 +28,7 @@ O início de sessão faz-se com a conta do GitHub. **Guardar um artigo é fazer 
 
 As imagens são carregadas no editor e arquivadas por ano e mês, tal como faz o WordPress. São convertidas para AVIF no navegador, com versões mais estreitas para ecrãs pequenos. Antes de uma imagem ser eliminada, a biblioteca indica onde ainda está a ser usada.
 
-A administração é um site à parte, com o seu próprio endereço. As páginas públicas não têm ligações para ela e não precisam dela para funcionar.
+A administração encontra-se em `/admin/`, no endereço do blog. As páginas públicas não têm ligações para ela e não precisam dela para funcionar.
 
 ## Um histórico sem lacunas
 

@@ -28,7 +28,7 @@ Inicias sesión con tu cuenta de GitHub. **Guardar una entrada es hacer un commi
 
 Las imágenes se suben en el editor y se archivan por año y mes, como hace WordPress. Se convierten a AVIF en el navegador, con versiones más estrechas para las pantallas pequeñas. Antes de borrar una imagen, la biblioteca indica dónde se sigue utilizando.
 
-La administración es un sitio aparte, con su propia dirección. Las páginas públicas no enlazan con ella ni la necesitan para funcionar.
+La administración está en `/admin/`, dentro de la dirección del blog. Las páginas públicas no enlazan con ella ni la necesitan para funcionar.
 
 ## Un historial sin lagunas
 

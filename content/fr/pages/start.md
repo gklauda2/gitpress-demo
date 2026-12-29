@@ -44,7 +44,7 @@ Vous pouvez maintenant choisir une apparence, donner un nom à votre blog et éc
 - **L’adresse :** si le nom choisi est déjà pris, Vercel y ajoute un mot. Vous pouvez changer l’adresse dans le projet chez Vercel, sous « Settings » → « Domains », de préférence avant d’ouvrir l’administration pour la première fois.
 - **Privé :** le dépôt doit rester privé, car il contient vos brouillons et la clé de votre accès. Le blog lui-même reste visible par tous.
 - **Mises à jour :** votre blog récupère tout seul les nouvelles versions du logiciel.
-- **Sauvegarde :** vous pouvez télécharger tous les textes et toutes les images dans les réglages de l’administration.
+- **Sauvegarde :** vous pouvez télécharger tous les textes et toutes les images dans l’administration, sous « Outils ».
 
 Le [guide détaillé](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.fr.md) explique aussi comment utiliser votre propre domaine, reprendre un blog WordPress et écrire à plusieurs.
 

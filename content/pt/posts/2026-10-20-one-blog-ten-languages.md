@@ -1,7 +1,7 @@
 ---
 postId: 104
-title: "Um blog, onze línguas"
-description: "Este blog existe em onze línguas. Cada uma tem a sua pasta, os seus endereços e o seu próprio menu."
+title: "Um blog, quinze línguas"
+description: "Este blog existe em quinze línguas. Cada uma tem a sua pasta, os seus endereços e o seu próprio menu."
 date: "2026-10-20"
 slug: um-blog-dez-linguas
 image: /images/routes.svg
@@ -12,9 +12,9 @@ categories: ["Noções básicas"]
 tags: ["Línguas", "Endereços"]
 ---
 
-Está a ler a versão portuguesa deste artigo. O mesmo artigo existe em mais dez línguas, e a linha por baixo do texto leva a cada uma delas.
+Está a ler a versão portuguesa deste artigo. O mesmo artigo existe em mais catorze línguas, e a linha por baixo do texto leva a cada uma delas.
 
-A língua principal fica diretamente no endereço do blog. Cada uma das outras línguas recebe um caminho próprio: `/fr/` para o francês, `/de/` para o alemão, e assim por diante. O árabe escreve-se da direita para a esquerda, e toda a página acompanha: a barra lateral e o menu trocam de lado.
+A língua principal fica diretamente no endereço do blog. Cada uma das outras línguas recebe um caminho próprio: `/fr/` para o francês, `/de/` para o alemão, e assim por diante. O árabe e o hebraico escrevem-se da direita para a esquerda, e toda a página acompanha: a barra lateral e o menu trocam de lado.
 
 <!--more-->
 

@@ -3,7 +3,7 @@ title: "O blogu"
 description: "K čemu tento blog slouží."
 ---
 
-Tento blog ukazuje [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) v praxi. Je postavený na softwaru, který popisuje, používá jeden z jeho motivů a existuje v jedenácti jazycích.
+Tento blog ukazuje [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) v praxi. Je postavený na softwaru, který popisuje, používá jeden z jeho motivů a existuje v patnácti jazycích.
 
 ## Čím není
 

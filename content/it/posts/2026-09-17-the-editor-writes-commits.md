@@ -28,7 +28,7 @@ Si accede con il proprio account GitHub. **Salvare un articolo significa fare un
 
 Le immagini si caricano nell’editor e vengono archiviate per anno e mese, come fa WordPress. Vengono convertite in AVIF nel browser, con versioni ridotte per gli schermi piccoli. Prima che un’immagine venga eliminata, la libreria indica dove è ancora usata.
 
-L’amministrazione è un sito separato, con un proprio indirizzo. Le pagine pubbliche non vi rimandano e non ne hanno bisogno per funzionare.
+L’amministrazione si trova sotto `/admin/`, all’indirizzo del blog. Le pagine pubbliche non vi rimandano e non ne hanno bisogno per funzionare.
 
 ## Una cronologia senza lacune
 

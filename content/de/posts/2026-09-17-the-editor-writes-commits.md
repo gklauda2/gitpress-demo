@@ -28,7 +28,7 @@ Angemeldet wird mit dem GitHub-Konto. **Einen Beitrag zu speichern ist ein Commi
 
 Bilder werden im Editor hochgeladen und nach Jahr und Monat abgelegt, wie WordPress es tut. Sie werden im Browser nach AVIF umgewandelt, mit schmaleren Fassungen für kleine Bildschirme. Bevor ein Bild gelöscht wird, sagt die Mediathek, wo es noch verwendet wird.
 
-Die Verwaltung ist eine eigene Seite mit eigener Adresse. Die öffentlichen Seiten verlinken sie nicht und brauchen sie nicht, um zu funktionieren.
+Die Verwaltung liegt unter `/admin/` an der Adresse des Blogs. Die öffentlichen Seiten verlinken sie nicht und brauchen sie nicht, um zu funktionieren.
 
 ## Eine lückenlose Geschichte
 

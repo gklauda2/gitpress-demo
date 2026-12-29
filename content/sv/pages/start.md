@@ -44,7 +44,7 @@ Nu kan du välja utseende, ge bloggen ett namn och skriva ditt första inlägg. 
 - **Adressen:** om namnet du har valt är upptaget lägger Vercel till ett ord. Du kan ändra adressen i projektet hos Vercel under ”Settings” → ”Domains”, helst innan du öppnar administrationen för första gången.
 - **Privat:** repot måste förbli privat, för det innehåller dina utkast och nyckeln till din åtkomst. Själva bloggen syns ändå för alla.
 - **Uppdateringar:** din blogg hämtar nya versioner av programvaran av sig själv.
-- **Säkerhetskopia:** du kan ladda ner alla texter och bilder i administrationens inställningar.
+- **Säkerhetskopia:** du kan ladda ner alla texter och bilder i administrationen under ”Verktyg”.
 
 Den [utförliga guiden](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.sv.md) tar också upp hur du använder en egen domän, flyttar över en WordPress-blogg och skriver tillsammans med andra.
 

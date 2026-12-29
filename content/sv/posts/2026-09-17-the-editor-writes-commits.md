@@ -28,7 +28,7 @@ Du loggar in med ditt GitHub-konto. **När du sparar ett inlägg skapas en commi
 
 Bilder laddas upp i redigeraren och sorteras efter år och månad, precis som i WordPress. De omvandlas till AVIF i webbläsaren, med smalare versioner för små skärmar. Innan en bild tas bort visar mediabiblioteket var den fortfarande används.
 
-Administrationen är en separat webbplats med en egen adress. De publika sidorna länkar inte dit och behöver den inte för att fungera.
+Administrationen finns under `/admin/` på bloggens adress. De publika sidorna länkar inte dit och behöver den inte för att fungera.
 
 ## En historik utan luckor
 

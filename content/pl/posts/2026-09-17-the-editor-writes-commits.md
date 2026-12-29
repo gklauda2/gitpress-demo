@@ -28,7 +28,7 @@ Logowanie odbywa się przez konto GitHub. **Zapisanie wpisu to commit** w repozy
 
 Obrazki przesyła się w edytorze, a biblioteka porządkuje je według roku i miesiąca, tak jak robi to WordPress. W przeglądarce są konwertowane do formatu AVIF, a dla małych ekranów powstają węższe wersje. Przed usunięciem obrazka biblioteka informuje, gdzie jest on jeszcze używany.
 
-Panel administracyjny to osobna witryna z własnym adresem. Publiczne strony do niego nie odsyłają i nie potrzebują go do działania.
+Panel administracyjny znajduje się pod `/admin/` w adresie bloga. Publiczne strony do niego nie odsyłają i nie potrzebują go do działania.
 
 ## Historia bez luk
 

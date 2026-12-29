@@ -1,7 +1,7 @@
 ---
 postId: 104
-title: "One blog, eleven languages"
-description: "This blog exists in eleven languages. Each of them has its folder, its addresses and its own menu."
+title: "One blog, fifteen languages"
+description: "This blog exists in fifteen languages. Each of them has its folder, its addresses and its own menu."
 date: "2026-10-20"
 image: /images/routes.svg
 featured: true
@@ -11,9 +11,9 @@ categories: ["Basics"]
 tags: ["Languages", "Addresses"]
 ---
 
-You are reading the English version of this post. The same post exists in ten more languages, and the line below the text leads to each of them.
+You are reading the English version of this post. The same post exists in fourteen more languages, and the line below the text leads to each of them.
 
-The main language of a blog stands directly under its address. Every further language gets a path of its own: `/fr/` for French, `/de/` for German, and so on. Arabic is written from right to left, and the whole page turns around with it: sidebar and menu change sides.
+The main language of a blog stands directly under its address. Every further language gets a path of its own: `/fr/` for French, `/de/` for German, and so on. Arabic and Hebrew are written from right to left, and the whole page turns around with them: sidebar and menu change sides.
 
 <!--more-->
 

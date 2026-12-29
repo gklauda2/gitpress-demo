@@ -1,7 +1,7 @@
 ---
 postId: 104
-title: "Jeden blog, jedenáct jazyků"
-description: "Tento blog existuje v jedenácti jazycích. Každý z nich má svou složku, své adresy a vlastní nabídku."
+title: "Jeden blog, patnáct jazyků"
+description: "Tento blog existuje v patnácti jazycích. Každý z nich má svou složku, své adresy a vlastní nabídku."
 date: "2026-10-20"
 slug: jeden-blog-deset-jazyku
 image: /images/routes.svg
@@ -12,9 +12,9 @@ categories: ["Základy"]
 tags: ["Jazyky", "Adresy"]
 ---
 
-Čtete českou verzi tohoto příspěvku. Stejný příspěvek existuje v deseti dalších jazycích a na řádku pod textem najdete odkazy na všechny.
+Čtete českou verzi tohoto příspěvku. Stejný příspěvek existuje ve čtrnácti dalších jazycích a na řádku pod textem najdete odkazy na všechny.
 
-Hlavní jazyk blogu je přímo na jeho adrese. Každý další jazyk dostane vlastní cestu: `/fr/` pro francouzštinu, `/de/` pro němčinu a tak dále. Arabština se píše zprava doleva a otočí se s ní celá stránka: postranní panel i nabídka si vymění strany.
+Hlavní jazyk blogu je přímo na jeho adrese. Každý další jazyk dostane vlastní cestu: `/fr/` pro francouzštinu, `/de/` pro němčinu a tak dále. Arabština a hebrejština se píší zprava doleva a otočí se s nimi celá stránka: postranní panel i nabídka si vymění strany.
 
 <!--more-->
 

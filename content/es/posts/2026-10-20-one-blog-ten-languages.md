@@ -1,7 +1,7 @@
 ---
 postId: 104
-title: "Un blog, once idiomas"
-description: "Este blog existe en once idiomas. Cada uno tiene su carpeta, sus direcciones y su propio menú."
+title: "Un blog, quince idiomas"
+description: "Este blog existe en quince idiomas. Cada uno tiene su carpeta, sus direcciones y su propio menú."
 date: "2026-10-20"
 slug: un-blog-diez-idiomas
 image: /images/routes.svg
@@ -12,9 +12,9 @@ categories: ["Conceptos básicos"]
 tags: ["Idiomas", "Direcciones"]
 ---
 
-Estás leyendo la versión en español de esta entrada. La misma entrada existe en otros diez idiomas, y la línea que hay bajo el texto lleva a cada uno de ellos.
+Estás leyendo la versión en español de esta entrada. La misma entrada existe en otros catorce idiomas, y la línea que hay bajo el texto lleva a cada uno de ellos.
 
-El idioma principal de un blog cuelga directamente de su dirección. Cada idioma adicional recibe una ruta propia: `/fr/` para el francés, `/de/` para el alemán, y así sucesivamente. El árabe se escribe de derecha a izquierda, y toda la página gira con él: la barra lateral y el menú cambian de lado.
+El idioma principal de un blog cuelga directamente de su dirección. Cada idioma adicional recibe una ruta propia: `/fr/` para el francés, `/de/` para el alemán, y así sucesivamente. El árabe y el hebreo se escriben de derecha a izquierda, y toda la página gira con ellos: la barra lateral y el menú cambian de lado.
 
 <!--more-->
 

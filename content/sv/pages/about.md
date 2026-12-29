@@ -3,7 +3,7 @@ title: "Om bloggen"
 description: "Vad den här bloggen är till för."
 ---
 
-Den här bloggen visar [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) i praktiken. Den är byggd med programvaran den beskriver, använder ett av dess teman och finns på elva språk.
+Den här bloggen visar [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) i praktiken. Den är byggd med programvaran den beskriver, använder ett av dess teman och finns på femton språk.
 
 ## Vad den inte är
 
