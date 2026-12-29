@@ -22,7 +22,7 @@ Per un blog significa questo: le pagine sono componenti Vue, e Nuxt le trasforma
 - **Nuxt** genera le pagine, una volta per ogni indirizzo, e le scrive su disco.
 - **Nuxt Content** legge i file Markdown e li passa alle pagine sotto forma di dati.
 - **Nuxt UI** fornisce i componenti, dall’intestazione all’editor, e con essi la loro accessibilità.
-- **Nuxt I18n** gestisce le undici lingue dell’interfaccia.
+- **Nuxt I18n** gestisce le sedici lingue dell’interfaccia.
 
 ## I layer
 
