@@ -1,7 +1,7 @@
 ---
 postId: 104
-title: "Eén blog, vijftien talen"
-description: "Dit blog bestaat in vijftien talen. Elke taal heeft een eigen map, eigen adressen en een eigen menu."
+title: "Eén blog, negentien talen"
+description: "Dit blog bestaat in negentien talen. Elke taal heeft een eigen map, eigen adressen en een eigen menu."
 date: "2026-10-20"
 slug: een-blog-tien-talen
 image: /images/routes.svg
@@ -12,7 +12,7 @@ categories: ["Basis"]
 tags: ["Talen", "Adressen"]
 ---
 
-Je leest de Nederlandse versie van dit bericht. Hetzelfde bericht bestaat in nog veertien talen, en de regel onder de tekst verwijst naar elk van die versies.
+Je leest de Nederlandse versie van dit bericht. Hetzelfde bericht bestaat in nog achttien talen, en de regel onder de tekst verwijst naar elk van die versies.
 
 De hoofdtaal van een blog staat direct onder het adres van het blog. Elke andere taal krijgt een eigen pad: `/fr/` voor het Frans, `/de/` voor het Duits, enzovoort. Arabisch en Hebreeuws worden van rechts naar links geschreven, en de hele pagina draait mee: de zijbalk en het menu wisselen van kant.
 

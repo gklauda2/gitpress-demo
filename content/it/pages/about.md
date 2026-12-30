@@ -3,7 +3,7 @@ title: "Informazioni"
 description: "A che cosa serve questo blog."
 ---
 
-Questo blog mostra [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) all’opera. È realizzato con il software che descrive, usa uno dei suoi temi ed esiste in quindici lingue.
+Questo blog mostra [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) all’opera. È realizzato con il software che descrive, usa uno dei suoi temi ed esiste in diciannove lingue.
 
 ## Che cosa non è
 

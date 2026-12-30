@@ -3,7 +3,7 @@ title: "À propos"
 description: "À quoi sert ce blog."
 ---
 
-Ce blog montre [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) à l’œuvre. Il est construit avec le logiciel qu’il décrit, utilise l’un de ses thèmes et existe en quinze langues.
+Ce blog montre [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) à l’œuvre. Il est construit avec le logiciel qu’il décrit, utilise l’un de ses thèmes et existe en dix-neuf langues.
 
 ## Ce qu’il n’est pas
 

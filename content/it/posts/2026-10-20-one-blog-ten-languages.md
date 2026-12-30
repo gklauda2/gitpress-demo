@@ -1,7 +1,7 @@
 ---
 postId: 104
-title: "Un blog, quindici lingue"
-description: "Questo blog esiste in quindici lingue. Ciascuna ha la sua cartella, i suoi indirizzi e il suo menu."
+title: "Un blog, diciannove lingue"
+description: "Questo blog esiste in diciannove lingue. Ciascuna ha la sua cartella, i suoi indirizzi e il suo menu."
 date: "2026-10-20"
 slug: un-blog-dieci-lingue
 image: /images/routes.svg
@@ -12,7 +12,7 @@ categories: ["Nozioni di base"]
 tags: ["Lingue", "Indirizzi"]
 ---
 
-Stai leggendo la versione italiana di questo articolo. Lo stesso articolo esiste in altre quattordici lingue, e la riga sotto il testo conduce a ciascuna di esse.
+Stai leggendo la versione italiana di questo articolo. Lo stesso articolo esiste in altre diciotto lingue, e la riga sotto il testo conduce a ciascuna di esse.
 
 La lingua principale di un blog si trova direttamente all’indirizzo del blog. Ogni altra lingua riceve un percorso proprio: `/fr/` per il francese, `/de/` per il tedesco, e così via. L’arabo e l’ebraico si scrivono da destra a sinistra e tutta la pagina si gira con loro: la barra laterale e il menu cambiano lato.
 

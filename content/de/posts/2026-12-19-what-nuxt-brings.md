@@ -22,7 +22,7 @@ Für ein Blog heißt das: Die Seiten sind Vue-Komponenten, und Nuxt macht daraus
 - **Nuxt** baut die Seiten, einmal für jede Adresse, und schreibt sie auf die Platte.
 - **Nuxt Content** liest die Markdown-Dateien und reicht sie als Daten an die Seiten weiter.
 - **Nuxt UI** liefert die Komponenten, von der Kopfzeile bis zum Editor, und mit ihnen die Barrierefreiheit.
-- **Nuxt I18n** trägt die sechzehn Sprachen der Oberfläche.
+- **Nuxt I18n** trägt die zwanzig Sprachen der Oberfläche.
 
 ## Layer
 

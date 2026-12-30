@@ -3,7 +3,7 @@ title: "Over dit blog"
 description: "Waar dit blog voor is."
 ---
 
-Dit blog laat [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) aan het werk zien. Het is gebouwd met de software die het beschrijft, gebruikt een van de bijbehorende thema’s en bestaat in vijftien talen.
+Dit blog laat [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) aan het werk zien. Het is gebouwd met de software die het beschrijft, gebruikt een van de bijbehorende thema’s en bestaat in negentien talen.
 
 ## Wat het niet is
 

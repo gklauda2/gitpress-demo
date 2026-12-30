@@ -3,7 +3,7 @@ title: "Bu blog hakkında"
 description: "Bu blog ne işe yarıyor."
 ---
 
-Bu blog, [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) yazılımını iş başında gösteriyor. Anlattığı yazılımla kuruldu, onun temalarından birini kullanıyor ve on beş dilde yayında.
+Bu blog, [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) yazılımını iş başında gösteriyor. Anlattığı yazılımla kuruldu, onun temalarından birini kullanıyor ve on dokuz dilde yayında.
 
 ## Ne değildir
 

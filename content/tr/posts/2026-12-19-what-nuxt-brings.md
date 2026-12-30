@@ -21,7 +21,7 @@ Bir blog için bu şu demek: sayfalar Vue bileşenleridir ve Nuxt, site derlenir
 - **Nuxt** sayfaları her adres için bir kez oluşturur ve diske yazar.
 - **Nuxt Content** Markdown dosyalarını okur ve sayfalara veri olarak iletir.
 - **Nuxt UI** üst bölümden düzenleyiciye kadar bileşenleri ve onlarla birlikte erişilebilirliklerini sağlar.
-- **Nuxt I18n** arayüzün on altı dilini taşır.
+- **Nuxt I18n** arayüzün yirmi dilini taşır.
 
 ## Katmanlar
 

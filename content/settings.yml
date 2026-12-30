@@ -20,7 +20,7 @@ channels:
   - label: npm
     icon: i-simple-icons-npm
     to: https://www.npmjs.com/package/nuxt-gitpress
-languages: [en, de, fr, es, it, nl, pl, pt, cs, sv, tr, ro, ar, he, ja]
+languages: [en, de, fr, es, it, nl, pl, pt, cs, sv, tr, ro, ru, uk, ar, he, ja, zh, ko]
 translations:
   de:
     title: "nuxt-gitpress"
@@ -175,4 +175,48 @@ translations:
       - label: "このブログについて"
         to: /about
       - label: "はじめに"
+        to: /start
+  zh:
+    title: "nuxt-gitpress"
+    tagline: "一个演示博客，介绍它自身所用的软件"
+    footer: "nuxt-gitpress · 一个演示博客，介绍它自身所用的软件"
+    menu:
+      - label: "首页"
+        to: /
+      - label: "关于"
+        to: /about
+      - label: "快速上手"
+        to: /start
+  ko:
+    title: "nuxt-gitpress"
+    tagline: "이 블로그를 움직이는 소프트웨어에 관한 데모 블로그"
+    footer: "nuxt-gitpress · 이 블로그를 움직이는 소프트웨어에 관한 데모 블로그"
+    menu:
+      - label: "홈"
+        to: /
+      - label: "소개"
+        to: /about
+      - label: "시작하기"
+        to: /start
+  ru:
+    title: "nuxt-gitpress"
+    tagline: "Демонстрационный блог о программе, на которой он работает"
+    footer: "nuxt-gitpress · Демонстрационный блог о программе, на которой он работает"
+    menu:
+      - label: "Главная"
+        to: /
+      - label: "О блоге"
+        to: /about
+      - label: "Первые шаги"
+        to: /start
+  uk:
+    title: "nuxt-gitpress"
+    tagline: "Демонстраційний блог про програму, на якій він працює"
+    footer: "nuxt-gitpress · Демонстраційний блог про програму, на якій він працює"
+    menu:
+      - label: "Головна"
+        to: /
+      - label: "Про блог"
+        to: /about
+      - label: "Перші кроки"
         to: /start
