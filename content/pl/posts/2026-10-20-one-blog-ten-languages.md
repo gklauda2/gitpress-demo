@@ -1,7 +1,7 @@
 ---
 postId: 104
-title: "Jeden blog, dziewiętnaście języków"
-description: "Ten blog jest dostępny w dziewiętnastu językach. Każdy z nich ma swój folder, swoje adresy i własne menu."
+title: "Jeden blog, dwadzieścia języków"
+description: "Ten blog jest dostępny w dwudziestu językach. Każdy z nich ma swój folder, swoje adresy i własne menu."
 date: "2026-10-20"
 slug: jeden-blog-dziesiec-jezykow
 image: /images/routes.svg
@@ -12,7 +12,7 @@ categories: ["Podstawy"]
 tags: ["Języki", "Adresy"]
 ---
 
-To polska wersja tego wpisu. Ten sam wpis jest dostępny w osiemnastu innych językach, a wiersz pod tekstem prowadzi do każdego z nich.
+To polska wersja tego wpisu. Ten sam wpis jest dostępny w dziewiętnastu innych językach, a wiersz pod tekstem prowadzi do każdego z nich.
 
 Wersja w języku głównym znajduje się bezpośrednio pod adresem bloga. Każdy kolejny język otrzymuje własną ścieżkę: `/fr/` dla francuskiego, `/de/` dla niemieckiego i tak dalej. Po arabsku i hebrajsku pisze się od prawej do lewej, a razem z pismem odwraca się cała strona: pasek boczny i menu zamieniają się stronami.
 

@@ -22,7 +22,7 @@ För en blogg innebär det att sidorna är Vue-komponenter, som Nuxt omvandlar t
 - **Nuxt** bygger sidorna, en gång för varje adress, och skriver dem till disk.
 - **Nuxt Content** läser Markdown-filerna och lämnar över dem till sidorna som data.
 - **Nuxt UI** står för komponenterna, från sidhuvudet till redigeraren, och därmed också för deras tillgänglighet.
-- **Nuxt I18n** hanterar gränssnittets tjugo språk.
+- **Nuxt I18n** hanterar gränssnittets tjugoett språk.
 
 ## Lager
 

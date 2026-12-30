@@ -21,7 +21,7 @@ For a blog that means: the pages are Vue components, and Nuxt turns them into st
 - **Nuxt** builds the pages, once for every address, and writes them to disk.
 - **Nuxt Content** reads the Markdown files and hands them to the pages as data.
 - **Nuxt UI** supplies the components, from the header to the editor, and with them their accessibility.
-- **Nuxt I18n** carries the twenty languages of the interface.
+- **Nuxt I18n** carries the twenty-one languages of the interface.
 
 ## Layers
 

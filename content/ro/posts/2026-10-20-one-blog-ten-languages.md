@@ -1,7 +1,7 @@
 ---
 postId: 104
-title: "Un blog, nouăsprezece limbi"
-description: "Acest blog există în nouăsprezece limbi. Fiecare are dosarul ei, adresele ei și meniul ei."
+title: "Un blog, douăzeci de limbi"
+description: "Acest blog există în douăzeci de limbi. Fiecare are dosarul ei, adresele ei și meniul ei."
 date: "2026-10-20"
 image: /images/routes.svg
 featured: true
@@ -11,7 +11,7 @@ categories: ["Noțiuni de bază"]
 tags: ["Limbi", "Adrese"]
 ---
 
-Citești versiunea în română a acestui articol. Același articol există în încă optsprezece limbi, iar rândul de sub text duce la fiecare dintre ele.
+Citești versiunea în română a acestui articol. Același articol există în încă nouăsprezece limbi, iar rândul de sub text duce la fiecare dintre ele.
 
 Limba principală a unui blog se află direct sub adresa lui. Fiecare limbă în plus primește o cale proprie: `/fr/` pentru franceză, `/de/` pentru germană și așa mai departe. Araba și ebraica se scriu de la dreapta la stânga, iar toată pagina se inversează odată cu ele: bara laterală și meniul își schimbă locul.
 

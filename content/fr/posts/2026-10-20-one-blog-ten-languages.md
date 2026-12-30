@@ -1,7 +1,7 @@
 ---
 postId: 104
-title: "Un blog, dix-neuf langues"
-description: "Ce blog existe en dix-neuf langues. Chacune a son dossier, ses adresses et son propre menu."
+title: "Un blog, vingt langues"
+description: "Ce blog existe en vingt langues. Chacune a son dossier, ses adresses et son propre menu."
 date: "2026-10-20"
 slug: un-blog-dix-langues
 image: /images/routes.svg
@@ -12,7 +12,7 @@ categories: ["Bases"]
 tags: ["Langues", "Adresses"]
 ---
 
-Vous lisez la version française de cet article. Le même article existe dans dix-huit autres langues, et la ligne sous le texte mène à chacune d’elles.
+Vous lisez la version française de cet article. Le même article existe dans dix-neuf autres langues, et la ligne sous le texte mène à chacune d’elles.
 
 La langue principale d’un blog se trouve directement à son adresse. Chaque autre langue reçoit son propre chemin : `/fr/` pour le français, `/de/` pour l’allemand, et ainsi de suite. L’arabe et l’hébreu s’écrivent de droite à gauche, et toute la page se retourne avec eux : la barre latérale et le menu changent de côté.
 

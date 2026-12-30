@@ -1,7 +1,7 @@
 ---
 postId: 104
-title: "Tek blog, on dokuz dil"
-description: "Bu blog on dokuz dilde yayında. Her dilin kendi klasörü, kendi adresleri ve kendi menüsü var."
+title: "Tek blog, yirmi dil"
+description: "Bu blog yirmi dilde yayında. Her dilin kendi klasörü, kendi adresleri ve kendi menüsü var."
 date: "2026-10-20"
 image: /images/routes.svg
 featured: true
@@ -11,7 +11,7 @@ categories: ["Temel bilgiler"]
 tags: ["Diller", "Adresler"]
 ---
 
-Bu yazının Türkçe sürümünü okuyorsunuz. Aynı yazı on sekiz dilde daha var; metnin altındaki satır her birine götürür.
+Bu yazının Türkçe sürümünü okuyorsunuz. Aynı yazı on dokuz dilde daha var; metnin altındaki satır her birine götürür.
 
 Blogun ana dili doğrudan blogun adresinde durur. Diğer her dilin kendi yolu vardır: Fransızca için `/fr/`, Almanca için `/de/` ve böyle devam eder. Arapça ve İbranice sağdan sola yazılır; bütün sayfa da buna göre döner: kenar çubuğu ile menü taraf değiştirir.
 

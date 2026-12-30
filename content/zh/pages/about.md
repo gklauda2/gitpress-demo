@@ -3,7 +3,7 @@ title: "关于本博客"
 description: "这个博客是做什么用的。"
 ---
 
-这个博客展示 [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) 实际运行的样子。它用自己所介绍的软件搭建，使用它自带的一个主题，并提供十九种语言版本。
+这个博客展示 [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) 实际运行的样子。它用自己所介绍的软件搭建，使用它自带的一个主题，并提供二十种语言版本。
 
 ## 它不是什么
 

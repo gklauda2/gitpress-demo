@@ -22,7 +22,7 @@ channels:
   - label: npm
     icon: i-simple-icons-npm
     to: https://www.npmjs.com/package/nuxt-gitpress
-languages: [en, de, fr, es, it, nl, pl, pt, cs, sv, tr, ro, ru, uk, ar, he, ja, zh, ko]
+languages: [en, de, fr, es, it, nl, pl, pt, cs, sv, tr, ro, ru, uk, ar, he, ja, zh, zh-hant, ko]
 translations:
   de:
     title: "nuxt-gitpress"
@@ -218,6 +218,19 @@ translations:
       - label: "快速上手"
         to: /start
       - label: "更新日志"
+        to: /release-notes
+  zh-hant:
+    title: "nuxt-gitpress"
+    tagline: "一個示範網誌，介紹它本身所使用的軟體"
+    footer: "nuxt-gitpress · 一個示範網誌，介紹它本身所使用的軟體"
+    menu:
+      - label: "首頁"
+        to: /
+      - label: "關於"
+        to: /about
+      - label: "快速上手"
+        to: /start
+      - label: "更新紀錄"
         to: /release-notes
   ko:
     title: "nuxt-gitpress"

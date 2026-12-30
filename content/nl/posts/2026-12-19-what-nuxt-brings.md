@@ -22,7 +22,7 @@ Voor een blog betekent dat: de pagina’s zijn Vue-componenten, en Nuxt maakt er
 - **Nuxt** bouwt de pagina’s, één keer voor elk adres, en schrijft ze naar schijf.
 - **Nuxt Content** leest de Markdown-bestanden en geeft ze als gegevens door aan de pagina’s.
 - **Nuxt UI** levert de componenten, van de header tot de editor, en daarmee ook hun toegankelijkheid.
-- **Nuxt I18n** verzorgt de twintig talen van de interface.
+- **Nuxt I18n** verzorgt de eenentwintig talen van de interface.
 
 ## Lagen
 

@@ -3,7 +3,7 @@ title: "このブログについて"
 description: "このブログの目的です。"
 ---
 
-このブログでは、[nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) が実際に動く様子をご覧いただけます。紹介しているソフトウェアそのもので作られ、そのテーマの 1 つを使い、19 の言語で公開しています。
+このブログでは、[nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) が実際に動く様子をご覧いただけます。紹介しているソフトウェアそのもので作られ、そのテーマの 1 つを使い、20 の言語で公開しています。
 
 ## このブログで扱わないこと
 

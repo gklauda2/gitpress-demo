@@ -21,7 +21,7 @@ Pentru un blog, asta înseamnă: paginile sunt componente Vue, iar Nuxt le trans
 - **Nuxt** construiește paginile, o dată pentru fiecare adresă, și le scrie pe disc.
 - **Nuxt Content** citește fișierele Markdown și le dă paginilor ca date.
 - **Nuxt UI** furnizează componentele, de la antet până la editor, și odată cu ele accesibilitatea lor.
-- **Nuxt I18n** gestionează cele douăzeci de limbi ale interfeței.
+- **Nuxt I18n** gestionează cele douăzeci și una de limbi ale interfeței.
 
 ## Layere
 
