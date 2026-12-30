@@ -12,6 +12,8 @@ menu:
     to: /about
   - label: "Getting started"
     to: /start
+  - label: "Release notes"
+    to: /release-notes
 footer: "nuxt-gitpress · A demo blog about the software it runs on"
 channels:
   - label: GitHub
@@ -33,6 +35,8 @@ translations:
         to: /about
       - label: "Erste Schritte"
         to: /start
+      - label: "Neuerungen"
+        to: /release-notes
   fr:
     title: "nuxt-gitpress"
     tagline: "Un blog de démonstration sur le logiciel qui le fait tourner"
@@ -44,6 +48,8 @@ translations:
         to: /about
       - label: "Premiers pas"
         to: /start
+      - label: "Nouveautés"
+        to: /release-notes
   es:
     title: "nuxt-gitpress"
     tagline: "Un blog de demostración sobre el software con el que funciona"
@@ -55,6 +61,8 @@ translations:
         to: /about
       - label: "Primeros pasos"
         to: /start
+      - label: "Novedades"
+        to: /release-notes
   it:
     title: "nuxt-gitpress"
     tagline: "Un blog dimostrativo sul software che lo fa funzionare"
@@ -66,6 +74,8 @@ translations:
         to: /about
       - label: "Primi passi"
         to: /start
+      - label: "Novità"
+        to: /release-notes
   nl:
     title: "nuxt-gitpress"
     tagline: "Een demoblog over de software waarop het draait"
@@ -77,6 +87,8 @@ translations:
         to: /about
       - label: "Aan de slag"
         to: /start
+      - label: "Wat is er nieuw"
+        to: /release-notes
   pl:
     title: "nuxt-gitpress"
     tagline: "Blog demonstracyjny o oprogramowaniu, na którym działa"
@@ -88,6 +100,8 @@ translations:
         to: /about
       - label: "Pierwsze kroki"
         to: /start
+      - label: "Nowości"
+        to: /release-notes
   pt:
     title: "nuxt-gitpress"
     tagline: "Um blog de demonstração sobre o software que o faz funcionar"
@@ -99,6 +113,8 @@ translations:
         to: /about
       - label: "Primeiros passos"
         to: /start
+      - label: "Novidades"
+        to: /release-notes
   cs:
     title: "nuxt-gitpress"
     tagline: "Ukázkový blog o softwaru, na kterém běží"
@@ -110,6 +126,8 @@ translations:
         to: /about
       - label: "Začínáme"
         to: /start
+      - label: "Novinky"
+        to: /release-notes
   sv:
     title: "nuxt-gitpress"
     tagline: "En demoblogg om programvaran den körs på"
@@ -121,6 +139,8 @@ translations:
         to: /about
       - label: "Kom igång"
         to: /start
+      - label: "Nyheter"
+        to: /release-notes
   ar:
     title: "nuxt-gitpress"
     tagline: "مدونة توضيحية عن البرنامج الذي تعمل به"
@@ -132,6 +152,8 @@ translations:
         to: /about
       - label: "الخطوات الأولى"
         to: /start
+      - label: "الجديد"
+        to: /release-notes
   tr:
     title: "nuxt-gitpress"
     tagline: "Kendisini çalıştıran yazılımı anlatan bir demo blog"
@@ -143,6 +165,8 @@ translations:
         to: /about
       - label: "İlk adımlar"
         to: /start
+      - label: "Yenilikler"
+        to: /release-notes
   ro:
     title: "nuxt-gitpress"
     tagline: "Un blog demonstrativ despre software-ul pe care rulează"
@@ -154,6 +178,8 @@ translations:
         to: /about
       - label: "Primii pași"
         to: /start
+      - label: "Noutăți"
+        to: /release-notes
   he:
     title: "nuxt-gitpress"
     tagline: "בלוג הדגמה על התוכנה שמריצה אותו"
@@ -165,6 +191,8 @@ translations:
         to: /about
       - label: "צעדים ראשונים"
         to: /start
+      - label: "מה חדש"
+        to: /release-notes
   ja:
     title: "nuxt-gitpress"
     tagline: "このブログを動かしているソフトウェアについてのデモブログ"
@@ -176,6 +204,8 @@ translations:
         to: /about
       - label: "はじめに"
         to: /start
+      - label: "更新情報"
+        to: /release-notes
   zh:
     title: "nuxt-gitpress"
     tagline: "一个演示博客，介绍它自身所用的软件"
@@ -187,6 +217,8 @@ translations:
         to: /about
       - label: "快速上手"
         to: /start
+      - label: "更新日志"
+        to: /release-notes
   ko:
     title: "nuxt-gitpress"
     tagline: "이 블로그를 움직이는 소프트웨어에 관한 데모 블로그"
@@ -198,6 +230,8 @@ translations:
         to: /about
       - label: "시작하기"
         to: /start
+      - label: "변경 사항"
+        to: /release-notes
   ru:
     title: "nuxt-gitpress"
     tagline: "Демонстрационный блог о программе, на которой он работает"
@@ -209,6 +243,8 @@ translations:
         to: /about
       - label: "Первые шаги"
         to: /start
+      - label: "Что нового"
+        to: /release-notes
   uk:
     title: "nuxt-gitpress"
     tagline: "Демонстраційний блог про програму, на якій він працює"
@@ -220,3 +256,5 @@ translations:
         to: /about
       - label: "Перші кроки"
         to: /start
+      - label: "Що нового"
+        to: /release-notes

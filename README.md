@@ -9,6 +9,6 @@ npm run dev:public   # the public site only
 npm run build        # the public site and the administration to try out, for Vercel
 ```
 
-The posts are the Markdown files under `content/posts`; the other languages have a folder each (`content/de`, `content/fr`, …). `content/settings.yml` names the languages, the menu and the theme.
+The posts are the Markdown files under `content/posts`; the other languages have a folder each (`content/de`, `content/fr`, …). `content/settings.yml` names the languages, the menu and the theme. The page of the release notes (`release-notes.md` in every language) needs no care: its component `app/components/content/ReleaseNotes.vue` reads them from the installed package while the blog is built.
 
 The texts and pictures of this blog are free to reuse.
