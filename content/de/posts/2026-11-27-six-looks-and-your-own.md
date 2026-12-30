@@ -1,7 +1,7 @@
 ---
 postId: 106
-title: "Fünf Gewänder, und das eigene"
-description: "Die Software bringt fünf Themes mit. Dieses Blog trägt Twenty Twenty-Four; gewechselt wird mit einer Auswahl in der Verwaltung."
+title: "Sechs Gewänder, und das eigene"
+description: "Die Software bringt sechs Themes mit. Dieses Blog trägt Twenty Twenty-Four; gewechselt wird mit einer Auswahl in der Verwaltung."
 date: "2026-11-27"
 slug: sechs-gewaender-und-das-eigene
 image: /images/sky.svg
@@ -14,7 +14,7 @@ tags: ["Themes", "Gestaltung"]
 
 Was du hier siehst, ist das Theme Twenty Twenty-Four: eine gebrochen weiße Seite, Überschriften in einer Serifenschrift, viel Raum und kaum ein Kasten. Es folgt dem gleichnamigen WordPress-Theme und ist für diese Software neu geschrieben.
 
-Vier weitere liegen dem Paket bei, vom ruhigen weißen Blatt bis zum dunklen Magazin. Und auf Wunsch erweitern wir diese Liste, oder du beauftragst einen KI-Agenten damit, ein WordPress-Theme in fünf Minuten zu portieren.
+Fünf weitere liegen dem Paket bei, vom ruhigen weißen Blatt bis zum dunklen Magazin. Und auf Wunsch erweitern wir diese Liste, oder du beauftragst einen KI-Agenten damit, ein WordPress-Theme in fünf Minuten zu portieren.
 
 <!--more-->
 
@@ -27,6 +27,7 @@ Vier weitere liegen dem Paket bei, vom ruhigen weißen Blatt bis zum dunklen Mag
 - **Graphene:** eine dunkle Menüleiste, Beiträge als Karten
 - **Hiero:** große schmale Überschriften in Versalien
 - **MH Magazine:** heller Text auf dunkler Seite
+- **Baskerville:** Beiträge als Kacheln in drei Spalten, das Kopfbild hinter dem Namen des Blogs
 
 ## Wechseln
 

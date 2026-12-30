@@ -1,7 +1,7 @@
 ---
 postId: 106
-title: "Cinci teme și una a ta"
-description: "Software-ul vine cu cinci teme. Acest blog poartă tema Twenty Twenty-Four; o schimbi printr-o singură alegere în administrare."
+title: "Șase teme și una a ta"
+description: "Software-ul vine cu șase teme. Acest blog poartă tema Twenty Twenty-Four; o schimbi printr-o singură alegere în administrare."
 date: "2026-11-27"
 image: /images/sky.svg
 featured: true
@@ -13,7 +13,7 @@ tags: ["Teme", "Design"]
 
 Ce vezi aici este tema Twenty Twenty-Four: o pagină în alb spart, titluri cu serife, mult spațiu și aproape nicio casetă. Are ca model tema WordPress cu același nume și este scrisă de la zero pentru acest software.
 
-Pachetul mai conține patru, de la o foaie albă și liniștită până la un aspect întunecat de revistă. Iar la cerere extindem lista; sau îi ceri tu unui agent AI să porteze o temă WordPress în cinci minute.
+Pachetul mai conține cinci, de la o foaie albă și liniștită până la un aspect întunecat de revistă. Iar la cerere extindem lista; sau îi ceri tu unui agent AI să porteze o temă WordPress în cinci minute.
 
 <!--more-->
 
@@ -26,6 +26,7 @@ Pachetul mai conține patru, de la o foaie albă și liniștită până la un as
 - **Graphene:** o bară de meniu întunecată, articole sub formă de carduri
 - **Hiero:** titluri mari, înguste, cu majuscule
 - **MH Magazine:** text deschis pe o pagină întunecată
+- **Baskerville:** articole sub formă de dale pe trei coloane, imaginea de antet în spatele numelui blogului
 
 ## Schimbarea temei
 

@@ -1,7 +1,7 @@
 ---
 postId: 106
-title: "Fem utseenden, och ditt eget"
-description: "Programvaran levereras med fem teman. Den här bloggen använder Twenty Twenty-Four; för att byta räcker det med ett enda val i administrationen."
+title: "Sex utseenden, och ditt eget"
+description: "Programvaran levereras med sex teman. Den här bloggen använder Twenty Twenty-Four; för att byta räcker det med ett enda val i administrationen."
 date: "2026-11-27"
 slug: sex-utseenden-och-ditt-eget
 image: /images/sky.svg
@@ -14,7 +14,7 @@ tags: ["Teman", "Design"]
 
 Det du ser här är temat Twenty Twenty-Four: en benvit sida, rubriker med seriffer, gott om luft och knappt några rutor. Det följer WordPress-temat med samma namn och är skrivet på nytt för den här programvaran.
 
-Ytterligare fyra följer med paketet, från ett stillsamt vitt ark till ett mörkt utseende i magasinsstil. Och på begäran utökar vi listan, eller så låter du en AI-agent portera ett WordPress-tema på fem minuter.
+Ytterligare fem följer med paketet, från ett stillsamt vitt ark till ett mörkt utseende i magasinsstil. Och på begäran utökar vi listan, eller så låter du en AI-agent portera ett WordPress-tema på fem minuter.
 
 <!--more-->
 
@@ -27,6 +27,7 @@ Ytterligare fyra följer med paketet, från ett stillsamt vitt ark till ett mör
 - **Graphene:** en mörk menyrad, inlägg som kort
 - **Hiero:** stora, smala rubriker i versaler
 - **MH Magazine:** ljus text på mörk sida
+- **Baskerville:** inlägg som plattor i tre kolumner, sidhuvudsbilden bakom bloggens namn
 
 ## Byta tema
 

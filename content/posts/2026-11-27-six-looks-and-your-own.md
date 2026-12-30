@@ -1,7 +1,7 @@
 ---
 postId: 106
-title: "Five looks, and your own"
-description: "The software ships five themes. This blog wears Twenty Twenty-Four; changing it is one choice in the administration."
+title: "Six looks, and your own"
+description: "The software ships six themes. This blog wears Twenty Twenty-Four; changing it is one choice in the administration."
 date: "2026-11-27"
 image: /images/sky.svg
 featured: true
@@ -13,7 +13,7 @@ tags: ["Themes", "Design"]
 
 What you see here is the theme Twenty Twenty-Four: an off-white page, headings in a serif, plenty of room and hardly a box. It follows the WordPress theme of the same name and is written anew for this software.
 
-Four more come with the package, from a quiet white sheet to a dark magazine look. And on request we extend this list, or you ask an AI agent to port a WordPress theme in five minutes.
+Five more come with the package, from a quiet white sheet to a dark magazine look. And on request we extend this list, or you ask an AI agent to port a WordPress theme in five minutes.
 
 <!--more-->
 
@@ -26,6 +26,7 @@ Four more come with the package, from a quiet white sheet to a dark magazine loo
 - **Graphene:** a dark menu bar, posts as cards
 - **Hiero:** large condensed headings in capitals
 - **MH Magazine:** light text on a dark page
+- **Baskerville:** posts as tiles in three columns, the header image behind the name of the blog
 
 ## Changing it
 

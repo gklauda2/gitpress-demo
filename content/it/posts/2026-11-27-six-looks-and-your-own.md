@@ -1,7 +1,7 @@
 ---
 postId: 106
-title: "Cinque stili, e il tuo"
-description: "Il software include cinque temi. Questo blog usa Twenty Twenty-Four; per cambiarlo basta sceglierne un altro nell’amministrazione."
+title: "Sei stili, e il tuo"
+description: "Il software include sei temi. Questo blog usa Twenty Twenty-Four; per cambiarlo basta sceglierne un altro nell’amministrazione."
 date: "2026-11-27"
 slug: sei-stili-e-il-tuo
 image: /images/sky.svg
@@ -14,7 +14,7 @@ tags: ["Temi", "Design"]
 
 Quello che vedi qui è il tema Twenty Twenty-Four: una pagina color bianco sporco, titoli in un carattere con grazie, molto spazio e quasi nessun riquadro. Si ispira al tema WordPress omonimo ed è stato riscritto da zero per questo software.
 
-Altri quattro sono inclusi nel pacchetto, da un sobrio foglio bianco a un aspetto da rivista a fondo scuro. E su richiesta ampliamo questo elenco, oppure incarichi un agente IA di portare un tema WordPress in cinque minuti.
+Altri cinque sono inclusi nel pacchetto, da un sobrio foglio bianco a un aspetto da rivista a fondo scuro. E su richiesta ampliamo questo elenco, oppure incarichi un agente IA di portare un tema WordPress in cinque minuti.
 
 <!--more-->
 
@@ -27,6 +27,7 @@ Altri quattro sono inclusi nel pacchetto, da un sobrio foglio bianco a un aspett
 - **Graphene:** una barra dei menu scura, gli articoli come schede
 - **Hiero:** grandi titoli in maiuscolo, in un carattere condensato
 - **MH Magazine:** testo chiaro su una pagina scura
+- **Baskerville:** gli articoli come riquadri su tre colonne, l’immagine di testata dietro il nome del blog
 
 ## Cambiare tema
 
