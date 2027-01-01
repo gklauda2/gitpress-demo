@@ -1,7 +1,7 @@
 ---
 postId: 104
-title: "Ein Blog, zwanzig Sprachen"
-description: "Dieses Blog gibt es in zwanzig Sprachen. Jede hat ihren Ordner, ihre Adressen und ihr eigenes Menü."
+title: "Ein Blog, einundzwanzig Sprachen"
+description: "Dieses Blog gibt es in einundzwanzig Sprachen. Jede hat ihren Ordner, ihre Adressen und ihr eigenes Menü."
 date: "2026-10-20"
 slug: ein-blog-zehn-sprachen
 image: /images/routes.svg
@@ -12,7 +12,7 @@ categories: ["Grundlagen"]
 tags: ["Sprachen", "Adressen"]
 ---
 
-Du liest die deutsche Fassung dieses Beitrags. Denselben Beitrag gibt es in neunzehn weiteren Sprachen, und die Zeile unter dem Text führt zu jeder von ihnen.
+Du liest die deutsche Fassung dieses Beitrags. Denselben Beitrag gibt es in zwanzig weiteren Sprachen, und die Zeile unter dem Text führt zu jeder von ihnen.
 
 Die Hauptsprache eines Blogs steht direkt unter seiner Adresse. Jede weitere Sprache bekommt einen eigenen Pfad: `/fr/` für Französisch, `/de/` für Deutsch und so weiter. Arabisch und Hebräisch werden von rechts nach links geschrieben, und die ganze Seite dreht sich mit: Seitenleiste und Menü wechseln die Seite.
 

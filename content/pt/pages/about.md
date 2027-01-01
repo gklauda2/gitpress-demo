@@ -3,7 +3,7 @@ title: "Sobre"
 description: "Para que serve este blog."
 ---
 
-Este blog mostra o [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) em funcionamento. É construído com o software que descreve, usa um dos seus temas e existe em vinte línguas.
+Este blog mostra o [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) em funcionamento. É construído com o software que descreve, usa um dos seus temas e existe em vinte e uma línguas.
 
 ## O que não é
 

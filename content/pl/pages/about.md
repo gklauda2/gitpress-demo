@@ -3,7 +3,7 @@ title: "O blogu"
 description: "Do czego służy ten blog."
 ---
 
-Ten blog pokazuje [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) w działaniu. Powstał przy użyciu oprogramowania, które opisuje, korzysta z jednego z jego motywów i jest dostępny w dwudziestu językach.
+Ten blog pokazuje [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) w działaniu. Powstał przy użyciu oprogramowania, które opisuje, korzysta z jednego z jego motywów i jest dostępny w dwudziestu jeden językach.
 
 ## Czym nie jest
 

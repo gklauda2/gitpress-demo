@@ -3,7 +3,7 @@ title: "Despre"
 description: "La ce folosește acest blog."
 ---
 
-Acest blog arată [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) la lucru. Este construit cu software-ul pe care îl descrie, poartă una dintre temele lui și există în douăzeci de limbi.
+Acest blog arată [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) la lucru. Este construit cu software-ul pe care îl descrie, poartă una dintre temele lui și există în douăzeci și una de limbi.
 
 ## Ce nu este
 

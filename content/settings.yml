@@ -22,7 +22,7 @@ channels:
   - label: npm
     icon: i-simple-icons-npm
     to: https://www.npmjs.com/package/nuxt-gitpress
-languages: [en, de, fr, es, it, nl, pl, pt, cs, sv, tr, ro, ru, uk, ar, he, ja, zh, zh-hant, ko]
+languages: [en, de, fr, es, it, nl, pl, pt, cs, sv, tr, ro, ru, uk, el, ar, he, ja, zh, zh-hant, ko]
 translations:
   de:
     title: "nuxt-gitpress"
@@ -270,4 +270,17 @@ translations:
       - label: "Перші кроки"
         to: /start
       - label: "Що нового"
+        to: /release-notes
+  el:
+    title: "nuxt-gitpress"
+    tagline: "Ένα δοκιμαστικό ιστολόγιο για το λογισμικό με το οποίο λειτουργεί"
+    footer: "nuxt-gitpress · Ένα δοκιμαστικό ιστολόγιο για το λογισμικό με το οποίο λειτουργεί"
+    menu:
+      - label: "Αρχική"
+        to: /
+      - label: "Σχετικά"
+        to: /about
+      - label: "Πρώτα βήματα"
+        to: /start
+      - label: "Σημειώσεις εκδόσεων"
         to: /release-notes

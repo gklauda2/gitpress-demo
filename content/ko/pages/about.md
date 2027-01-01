@@ -3,7 +3,7 @@ title: "소개"
 description: "이 블로그를 만든 이유입니다."
 ---
 
-이 블로그는 [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress)가 작동하는 모습을 보여 줍니다. 블로그가 설명하는 바로 그 소프트웨어로 만들었고, 그 테마 중 하나를 사용하며, 스무 개 언어로 제공됩니다.
+이 블로그는 [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress)가 작동하는 모습을 보여 줍니다. 블로그가 설명하는 바로 그 소프트웨어로 만들었고, 그 테마 중 하나를 사용하며, 스물한 개 언어로 제공됩니다.
 
 ## 이런 것은 아닙니다
 

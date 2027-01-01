@@ -3,7 +3,7 @@ title: "Über dieses Blog"
 description: "Wozu es dieses Blog gibt."
 ---
 
-Dieses Blog zeigt [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) bei der Arbeit. Es ist mit der Software gebaut, die es beschreibt, trägt eines ihrer Themes und liegt in zwanzig Sprachen vor.
+Dieses Blog zeigt [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) bei der Arbeit. Es ist mit der Software gebaut, die es beschreibt, trägt eines ihrer Themes und liegt in einundzwanzig Sprachen vor.
 
 ## Was es nicht ist
 

@@ -3,7 +3,7 @@ title: "關於本網誌"
 description: "這個網誌的用途。"
 ---
 
-這個網誌展示 [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) 實際運作的樣子。它以自己所介紹的軟體建置，套用其中一款佈景主題，並提供二十種語言版本。
+這個網誌展示 [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) 實際運作的樣子。它以自己所介紹的軟體建置，套用其中一款佈景主題，並提供二十一種語言版本。
 
 ## 它不是什麼
 

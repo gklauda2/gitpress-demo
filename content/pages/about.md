@@ -3,7 +3,7 @@ title: "About"
 description: "What this blog is for."
 ---
 
-This blog shows [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) at work. It is built with the software it describes, wears one of its themes and exists in twenty languages.
+This blog shows [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) at work. It is built with the software it describes, wears one of its themes and exists in twenty-one languages.
 
 ## What it is not
 
