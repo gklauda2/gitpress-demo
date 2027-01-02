@@ -13,7 +13,7 @@ tags: ["Motivație", "WordPress"]
 
 O mare parte a web-ului rulează pe WordPress, cu un server, o bază de date și un program care asamblează fiecare pagină atunci când o cere cineva. Toate trei cer îngrijire: actualizări, copii de siguranță și cineva care observă când se strică ceva.
 
-Multe site-uri nu au un asemenea om. Un proiect se încheie, un grup trece la altceva, iar site-ul care le spunea povestea este primul care dispare de pe internet. Pentru asemenea site-uri a fost scris nuxt-gitpress.
+Multe site-uri nu au un asemenea om. Un proiect se încheie, un grup trece la altceva, iar site-ul care le spunea povestea este primul care dispare de pe internet. Pentru asemenea site-uri a fost scris PlainPress.
 
 <!--more-->
 

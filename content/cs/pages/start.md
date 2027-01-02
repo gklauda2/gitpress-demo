@@ -46,11 +46,11 @@ Teď si můžeš vybrat vzhled, dát blogu název a napsat první příspěvek. 
 - **Aktualizace:** nové verze softwaru si blog stahuje sám.
 - **Záloha:** všechny texty a obrázky si můžeš stáhnout v administraci pod položkou „Nástroje“.
 
-[Podrobný průvodce](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.cs.md) popisuje také, jak používat vlastní doménu, převést blog z WordPressu a psát ve více lidech.
+[Podrobný průvodce](https://github.com/plainpress/plainpress/blob/main/docs/setup.cs.md) popisuje také, jak používat vlastní doménu, převést blog z WordPressu a psát ve více lidech.
 
 ## Pro vývojáře
 
-`npx nuxt-gitpress new my-blog` vytvoří blog na tvém počítači a `npm run dev` ho spustí. Veřejný web tvoří statické soubory a poběží na jakémkoli hostingu; administrace potřebuje hosting s Node.js. Podrobnosti najdeš v [readme](https://github.com/gklauda2/nuxt-gitpress#readme).
+`npx plainpress new my-blog` vytvoří blog na tvém počítači a `npm run dev` ho spustí. Veřejný web tvoří statické soubory a poběží na jakémkoli hostingu; administrace potřebuje hosting s Node.js. Podrobnosti najdeš v [readme](https://github.com/plainpress/plainpress#readme).
 
 ## Upřímně řečeno
 

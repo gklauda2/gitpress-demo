@@ -46,11 +46,11 @@ Artık bir görünüm seçebilir, bloga adını verebilir ve ilk yazınızı yaz
 - **Güncellemeler:** blogunuz yazılımın yeni sürümlerini kendiliğinden alır.
 - **Yedek:** tüm metinleri ve görselleri yönetim panelinde “Araçlar” altından indirebilirsiniz.
 
-[Ayrıntılı kılavuz](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.tr.md) kendi alan adınızı kullanmayı, bir WordPress blogunu devralmayı ve birkaç kişiyle birlikte yazmayı da anlatır.
+[Ayrıntılı kılavuz](https://github.com/plainpress/plainpress/blob/main/docs/setup.tr.md) kendi alan adınızı kullanmayı, bir WordPress blogunu devralmayı ve birkaç kişiyle birlikte yazmayı da anlatır.
 
 ## Geliştiriciler için
 
-`npx nuxt-gitpress new my-blog` kendi bilgisayarınızda bir blog oluşturur, `npm run dev` de onu çalıştırır. Herkese açık site statik dosyalardan oluşur ve her barındırma sağlayıcısında çalışır; yönetim paneli ise Node.js çalıştıran bir sağlayıcı ister. Ayrıntılar [README](https://github.com/gklauda2/nuxt-gitpress#readme) dosyasında.
+`npx plainpress new my-blog` kendi bilgisayarınızda bir blog oluşturur, `npm run dev` de onu çalıştırır. Herkese açık site statik dosyalardan oluşur ve her barındırma sağlayıcısında çalışır; yönetim paneli ise Node.js çalıştıran bir sağlayıcı ister. Ayrıntılar [README](https://github.com/plainpress/plainpress#readme) dosyasında.
 
 ## Açık konuşmak gerekirse
 

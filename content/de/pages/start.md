@@ -46,11 +46,11 @@ Jetzt kannst du ein Aussehen wählen, dem Blog seinen Namen geben und deinen ers
 - **Updates:** Neue Versionen der Software holt sich dein Blog von selbst.
 - **Sicherung:** Alle Texte und Bilder kannst du in der Verwaltung unter „Werkzeuge“ herunterladen.
 
-Die [ausführliche Anleitung](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.de.md) beschreibt auch, wie du eine eigene Domain nutzt, ein WordPress-Blog übernimmst und mit mehreren Personen schreibst.
+Die [ausführliche Anleitung](https://github.com/plainpress/plainpress/blob/main/docs/setup.de.md) beschreibt auch, wie du eine eigene Domain nutzt, ein WordPress-Blog übernimmst und mit mehreren Personen schreibst.
 
 ## Für Entwickler
 
-`npx nuxt-gitpress new my-blog` legt ein Blog auf dem eigenen Rechner an, `npm run dev` startet es. Die öffentliche Seite besteht aus statischen Dateien und läuft bei jedem Anbieter; die Verwaltung braucht einen mit Node.js. Näheres steht in der [README](https://github.com/gklauda2/nuxt-gitpress#readme).
+`npx plainpress new my-blog` legt ein Blog auf dem eigenen Rechner an, `npm run dev` startet es. Die öffentliche Seite besteht aus statischen Dateien und läuft bei jedem Anbieter; die Verwaltung braucht einen mit Node.js. Näheres steht in der [README](https://github.com/plainpress/plainpress#readme).
 
 ## Ehrlich gesagt
 

@@ -1,7 +1,7 @@
 ---
 postId: 108
 title: "מה Nuxt מביאה איתה"
-description: "התוכנה nuxt-gitpress בנויה על Nuxt. הבנייה הסטטית, קובצי התוכן, הרכיבים והשפות באים כולם מ-Nuxt ומהמודולים שלה."
+description: "התוכנה PlainPress בנויה על Nuxt. הבנייה הסטטית, קובצי התוכן, הרכיבים והשפות באים כולם מ-Nuxt ומהמודולים שלה."
 date: "2026-12-19"
 image: /images/layers.svg
 featured: false
@@ -10,7 +10,7 @@ categories: ["יסודות"]
 tags: ["Nuxt", "טכנולוגיה"]
 ---
 
-התוכנה nuxt-gitpress לא נכתבה מאפס. היא עומדת על [Nuxt](https://nuxt.com), ה-framework של Vue, ומשאירה לה את מה שהיא עושה היטב.
+התוכנה PlainPress לא נכתבה מאפס. היא עומדת על [Nuxt](https://nuxt.com), ה-framework של Vue, ומשאירה לה את מה שהיא עושה היטב.
 
 בבלוג זה אומר: העמודים הם רכיבי Vue, ו-Nuxt הופכת אותם לקבצים סטטיים כשהאתר נבנה.
 

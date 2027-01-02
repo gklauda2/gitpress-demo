@@ -13,7 +13,7 @@ tags: ["Motive", "WordPress"]
 
 WordPress runs a large part of the web, and it does so with a server, a database and a program that puts every page together when somebody asks for it. All three want care: updates, backups, somebody who notices when something breaks.
 
-Many sites have nobody like that. A project ends, a group moves on, and the site that told its story is the first thing to go offline. nuxt-gitpress was written for those sites.
+Many sites have nobody like that. A project ends, a group moves on, and the site that told its story is the first thing to go offline. PlainPress was written for those sites.
 
 <!--more-->
 

@@ -3,7 +3,7 @@ title: "About"
 description: "What this blog is for."
 ---
 
-This blog shows [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) at work. It is built with the software it describes, wears one of its themes and exists in twenty-one languages.
+This blog shows [PlainPress](https://www.npmjs.com/package/plainpress) at work. It is built with the software it describes, wears one of its themes and exists in twenty-one languages.
 
 ## What it is not
 
@@ -11,7 +11,7 @@ It is not a manual. The posts are short and leave out much; the documentation of
 
 ## Who makes it
 
-nuxt-gitpress is a private project, published as free software under the GNU General Public License: it may be used and changed freely, and it has to stay free. Nobody earns money with it, and nobody counts who reads here.
+PlainPress is a private project, published as free software under the GNU General Public License: it may be used and changed freely, and it has to stay free. Nobody earns money with it, and nobody counts who reads here.
 
 ## What comes next
 

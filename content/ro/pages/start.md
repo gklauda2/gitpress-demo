@@ -46,11 +46,11 @@ Acum poți alege un aspect, poți da blogului un nume și poți scrie primul art
 - **Actualizări:** blogul tău preia singur versiunile noi ale software-ului.
 - **Copie de siguranță:** poți descărca toate textele și imaginile din administrare, la „Unelte”.
 
-[Ghidul detaliat](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.ro.md) descrie și cum folosești un domeniu propriu, cum preiei un blog WordPress și cum scrii în echipă.
+[Ghidul detaliat](https://github.com/plainpress/plainpress/blob/main/docs/setup.ro.md) descrie și cum folosești un domeniu propriu, cum preiei un blog WordPress și cum scrii în echipă.
 
 ## Pentru dezvoltatori
 
-`npx nuxt-gitpress new my-blog` creează un blog pe calculatorul tău, iar `npm run dev` îl pornește. Site-ul public este format din fișiere statice și rulează la orice serviciu de găzduire; administrarea are nevoie de unul cu Node.js. Detaliile sunt în [README](https://github.com/gklauda2/nuxt-gitpress#readme).
+`npx plainpress new my-blog` creează un blog pe calculatorul tău, iar `npm run dev` îl pornește. Site-ul public este format din fișiere statice și rulează la orice serviciu de găzduire; administrarea are nevoie de unul cu Node.js. Detaliile sunt în [README](https://github.com/plainpress/plainpress#readme).
 
 ## Sincer vorbind
 

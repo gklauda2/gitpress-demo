@@ -1,7 +1,7 @@
 ---
 postId: 105
 title: "Un blog care trăiește într-un repository"
-description: "Ce este nuxt-gitpress: un software de blog care funcționează ca WordPress și păstrează totul într-un repository Git."
+description: "Ce este PlainPress: un software de blog care funcționează ca WordPress și păstrează totul într-un repository Git."
 date: "2026-11-08"
 image: /images/frames.svg
 featured: false
@@ -10,9 +10,9 @@ categories: ["Noțiuni de bază"]
 tags: ["Introducere", "Git"]
 ---
 
-**Acest blog este o demonstrație.** Rulează pe nuxt-gitpress, iar articolele lui explică software-ul cu care sunt scrise.
+**Acest blog este o demonstrație.** Rulează pe PlainPress, iar articolele lui explică software-ul cu care sunt scrise.
 
-nuxt-gitpress funcționează ca WordPress: articole și pagini, categorii și etichete, un meniu, o bară laterală, o bibliotecă media, teme. Diferă locul în care se află toate acestea: sunt fișiere într-un repository Git.
+PlainPress funcționează ca WordPress: articole și pagini, categorii și etichete, un meniu, o bară laterală, o bibliotecă media, teme. Diferă locul în care se află toate acestea: sunt fișiere într-un repository Git.
 
 <!--more-->
 
@@ -26,7 +26,7 @@ nuxt-gitpress funcționează ca WordPress: articole și pagini, categorii și et
 O singură comandă creează dosarul unui blog nou:
 
 ```bash
-npx nuxt-gitpress new my-blog
+npx plainpress new my-blog
 ```
 
 Un blog WordPress existent poate fi preluat cu articolele, paginile și imaginile lui. Software-ul este liber, sub licența GPL, iar ce scrii cu el îți aparține.

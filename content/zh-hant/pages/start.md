@@ -46,11 +46,11 @@ Vercel 負責讓你的網誌上線。[建立帳號](https://vercel.com/signup)�
 - **更新**：你的網誌會自行取得軟體的新版本。
 - **備份**：你可以在管理後台的「工具」中下載所有文字和圖片。
 
-[詳細指南](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.zh-hant.md)還說明了如何使用自己的網域、搬移 WordPress 網誌，以及多人一起寫作。
+[詳細指南](https://github.com/plainpress/plainpress/blob/main/docs/setup.zh-hant.md)還說明了如何使用自己的網域、搬移 WordPress 網誌，以及多人一起寫作。
 
 ## 給開發人員
 
-`npx nuxt-gitpress new my-blog` 會在你自己的電腦上建立網誌，`npm run dev` 則啟動它。公開網站由靜態檔案組成，任何主機都能執行；管理後台需要支援 Node.js 的主機。詳情請見 [README](https://github.com/gklauda2/nuxt-gitpress#readme)。
+`npx plainpress new my-blog` 會在你自己的電腦上建立網誌，`npm run dev` 則啟動它。公開網站由靜態檔案組成，任何主機都能執行；管理後台需要支援 Node.js 的主機。詳情請見 [README](https://github.com/plainpress/plainpress#readme)。
 
 ## 老實說
 

@@ -3,7 +3,7 @@ title: "O blogu"
 description: "K čemu tento blog slouží."
 ---
 
-Tento blog ukazuje [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) v praxi. Je postavený na softwaru, který popisuje, používá jeden z jeho motivů a existuje v jednadvaceti jazycích.
+Tento blog ukazuje [PlainPress](https://www.npmjs.com/package/plainpress) v praxi. Je postavený na softwaru, který popisuje, používá jeden z jeho motivů a existuje v jednadvaceti jazycích.
 
 ## Čím není
 
@@ -11,7 +11,7 @@ Není to příručka. Příspěvky jsou krátké a hodně toho vynechávají; zb
 
 ## Kdo za tím stojí
 
-nuxt-gitpress je soukromý projekt vydaný jako svobodný software pod licencí GNU General Public License: smí se volně používat i upravovat a svobodný musí zůstat. Nikdo na něm nevydělává a nikdo nepočítá, kolik lidí to tu čte.
+PlainPress je soukromý projekt vydaný jako svobodný software pod licencí GNU General Public License: smí se volně používat i upravovat a svobodný musí zůstat. Nikdo na něm nevydělává a nikdo nepočítá, kolik lidí to tu čte.
 
 ## Co bude dál
 

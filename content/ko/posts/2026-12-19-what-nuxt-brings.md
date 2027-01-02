@@ -1,7 +1,7 @@
 ---
 postId: 108
 title: "Nuxt가 가져다주는 것"
-description: "nuxt-gitpress는 Nuxt를 기반으로 합니다. 정적 빌드, 콘텐츠 파일, 컴포넌트, 언어 지원은 모두 Nuxt와 그 모듈이 제공합니다."
+description: "PlainPress는 Nuxt를 기반으로 합니다. 정적 빌드, 콘텐츠 파일, 컴포넌트, 언어 지원은 모두 Nuxt와 그 모듈이 제공합니다."
 date: "2026-12-19"
 image: /images/layers.svg
 featured: false
@@ -10,7 +10,7 @@ categories: ["기초"]
 tags: ["Nuxt", "기술"]
 ---
 
-nuxt-gitpress는 처음부터 전부 새로 만든 것이 아닙니다. Vue용 프레임워크인 [Nuxt](https://nuxt.com)를 토대로 하며, Nuxt가 잘하는 일은 Nuxt에 맡깁니다.
+PlainPress는 처음부터 전부 새로 만든 것이 아닙니다. Vue용 프레임워크인 [Nuxt](https://nuxt.com)를 토대로 하며, Nuxt가 잘하는 일은 Nuxt에 맡깁니다.
 
 블로그로 보면 이렇습니다. 페이지는 Vue 컴포넌트이고, 사이트를 빌드할 때 Nuxt가 이를 정적 파일로 만듭니다.
 

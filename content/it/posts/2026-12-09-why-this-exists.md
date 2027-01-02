@@ -14,7 +14,7 @@ tags: ["Motivazioni", "WordPress"]
 
 Una buona parte del web funziona con WordPress, cioè con un server, un database e un programma che compone ogni pagina nel momento in cui qualcuno la richiede. Tutti e tre hanno bisogno di cure: aggiornamenti, backup, qualcuno che si accorga quando qualcosa smette di funzionare.
 
-Molti siti non hanno nessuno che se ne occupi. Un progetto finisce, un gruppo passa ad altro, e il sito che ne raccontava la storia è la prima cosa a sparire dalla rete. nuxt-gitpress è stato scritto per quei siti.
+Molti siti non hanno nessuno che se ne occupi. Un progetto finisce, un gruppo passa ad altro, e il sito che ne raccontava la storia è la prima cosa a sparire dalla rete. PlainPress è stato scritto per quei siti.
 
 <!--more-->
 

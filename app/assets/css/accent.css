@@ -1,0 +1,19 @@
+/* The vermilion of the logo as the accent of this blog; a little darker than
+   there, so that it can be read on the page and white can be read on it. */
+:root {
+  --color-accent: #c7301a;
+}
+
+:root,
+.dark {
+  --ui-primary: var(--color-accent);
+}
+
+/* A link in a text keeps the colour of the ink and has its line in the accent. */
+.prose-body a {
+  text-decoration-color: var(--color-accent);
+}
+
+.prose-body a:hover {
+  color: var(--color-accent);
+}

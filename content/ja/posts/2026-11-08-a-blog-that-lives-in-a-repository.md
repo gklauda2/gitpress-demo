@@ -1,7 +1,7 @@
 ---
 postId: 105
 title: "リポジトリの中にあるブログ"
-description: "nuxt-gitpress とは、WordPress のように使えて、すべてを Git リポジトリに保管するブログソフトウェアです。"
+description: "PlainPress とは、WordPress のように使えて、すべてを Git リポジトリに保管するブログソフトウェアです。"
 date: "2026-11-08"
 image: /images/frames.svg
 featured: false
@@ -10,9 +10,9 @@ categories: ["基本"]
 tags: ["紹介", "Git"]
 ---
 
-**このブログはデモです**。nuxt-gitpress で動いていて、投稿では、その投稿を書くのに使っているソフトウェアを説明しています。
+**このブログはデモです**。PlainPress で動いていて、投稿では、その投稿を書くのに使っているソフトウェアを説明しています。
 
-nuxt-gitpress の使い方は WordPress と同じです。投稿と固定ページ、カテゴリーとタグ、メニュー、サイドバー、メディアライブラリ、テーマがあります。違うのは、そのすべての置き場所です。Git リポジトリ内のファイルとして保管されます。
+PlainPress の使い方は WordPress と同じです。投稿と固定ページ、カテゴリーとタグ、メニュー、サイドバー、メディアライブラリ、テーマがあります。違うのは、そのすべての置き場所です。Git リポジトリ内のファイルとして保管されます。
 
 <!--more-->
 
@@ -26,7 +26,7 @@ nuxt-gitpress の使い方は WordPress と同じです。投稿と固定ペー�
 コマンド 1 つで、新しいブログのフォルダーが作成されます。
 
 ```bash
-npx nuxt-gitpress new my-blog
+npx plainpress new my-blog
 ```
 
 既存の WordPress ブログは、投稿、固定ページ、画像ごと移行できます。ソフトウェアは GPL ライセンスのフリーソフトウェアで、これを使って書いたものはあなたのものです。

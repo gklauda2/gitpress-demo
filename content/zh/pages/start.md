@@ -46,11 +46,11 @@ Vercel 负责把你的博客发布到网上。[创建账户](https://vercel.com/
 - **更新**：你的博客会自动获取软件的新版本。
 - **备份**：你可以在管理后台的“工具”中下载所有文字和图片。
 
-[详细指南](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.zh.md)还介绍了如何使用自己的域名、迁移 WordPress 博客以及多人写作。
+[详细指南](https://github.com/plainpress/plainpress/blob/main/docs/setup.zh.md)还介绍了如何使用自己的域名、迁移 WordPress 博客以及多人写作。
 
 ## 给开发者
 
-`npx nuxt-gitpress new my-blog` 在你自己的电脑上创建博客，`npm run dev` 启动它。公开网站由静态文件组成，可以放在任何托管服务上；管理后台则需要支持 Node.js 的托管服务。详情见 [README](https://github.com/gklauda2/nuxt-gitpress#readme)。
+`npx plainpress new my-blog` 在你自己的电脑上创建博客，`npm run dev` 启动它。公开网站由静态文件组成，可以放在任何托管服务上；管理后台则需要支持 Node.js 的托管服务。详情见 [README](https://github.com/plainpress/plainpress#readme)。
 
 ## 实话实说
 

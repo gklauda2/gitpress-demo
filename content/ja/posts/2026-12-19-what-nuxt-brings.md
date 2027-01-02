@@ -1,7 +1,7 @@
 ---
 postId: 108
 title: "Nuxt がもたらすもの"
-description: "nuxt-gitpress は Nuxt を土台にしています。静的ビルド、コンテンツファイル、コンポーネント、多言語対応は、すべて Nuxt とそのモジュールによるものです。"
+description: "PlainPress は Nuxt を土台にしています。静的ビルド、コンテンツファイル、コンポーネント、多言語対応は、すべて Nuxt とそのモジュールによるものです。"
 date: "2026-12-19"
 image: /images/layers.svg
 featured: false
@@ -10,7 +10,7 @@ categories: ["基本"]
 tags: ["Nuxt", "技術"]
 ---
 
-nuxt-gitpress は、ゼロから書いたものではありません。Vue 向けのフレームワークである [Nuxt](https://nuxt.com) を土台にし、Nuxt が得意なことは Nuxt に任せています。
+PlainPress は、ゼロから書いたものではありません。Vue 向けのフレームワークである [Nuxt](https://nuxt.com) を土台にし、Nuxt が得意なことは Nuxt に任せています。
 
 ブログでいえば、ページは Vue コンポーネントで、サイトをビルドするときに Nuxt がそれを静的ファイルに変換します。
 

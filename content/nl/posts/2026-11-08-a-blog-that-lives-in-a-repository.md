@@ -1,7 +1,7 @@
 ---
 postId: 105
 title: "Een blog in een repository"
-description: "Wat nuxt-gitpress is: blogsoftware die werkt als WordPress en alles in een Git-repository bewaart."
+description: "Wat PlainPress is: blogsoftware die werkt als WordPress en alles in een Git-repository bewaart."
 date: "2026-11-08"
 slug: een-blog-in-een-repository
 image: /images/frames.svg
@@ -11,9 +11,9 @@ categories: ["Basis"]
 tags: ["Introductie", "Git"]
 ---
 
-**Dit blog is een demonstratie.** Het draait op nuxt-gitpress, en de berichten leggen de software uit waarmee ze zijn geschreven.
+**Dit blog is een demonstratie.** Het draait op PlainPress, en de berichten leggen de software uit waarmee ze zijn geschreven.
 
-nuxt-gitpress werkt zoals WordPress: berichten en pagina’s, categorieën en tags, een menu, een zijbalk, een mediabibliotheek, thema’s. Het verschil is waar dat alles staat, namelijk als bestanden in een Git-repository.
+PlainPress werkt zoals WordPress: berichten en pagina’s, categorieën en tags, een menu, een zijbalk, een mediabibliotheek, thema’s. Het verschil is waar dat alles staat, namelijk als bestanden in een Git-repository.
 
 <!--more-->
 
@@ -27,7 +27,7 @@ nuxt-gitpress werkt zoals WordPress: berichten en pagina’s, categorieën en ta
 Met één opdracht maak je de map voor een nieuw blog aan:
 
 ```bash
-npx nuxt-gitpress new my-blog
+npx plainpress new my-blog
 ```
 
 Een bestaand WordPress-blog kan worden overgenomen, met berichten, pagina’s en afbeeldingen. De software is vrij, valt onder de GPL, en wat je ermee schrijft, is van jou.

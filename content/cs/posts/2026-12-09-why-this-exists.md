@@ -14,7 +14,7 @@ tags: ["Motivace", "WordPress"]
 
 Na WordPressu běží velká část webu. Potřebuje k tomu server, databázi a program, který každou stránku složí ve chvíli, kdy si ji někdo vyžádá. Všechno troje vyžaduje péči: aktualizace, zálohy a někoho, kdo si všimne, když se něco rozbije.
 
-U mnoha webů nikdo takový není. Projekt skončí, skupina se rozejde a web, který o nich vyprávěl, zmizí jako první. Právě pro takové weby nuxt-gitpress vznikl.
+U mnoha webů nikdo takový není. Projekt skončí, skupina se rozejde a web, který o nich vyprávěl, zmizí jako první. Právě pro takové weby PlainPress vznikl.
 
 <!--more-->
 

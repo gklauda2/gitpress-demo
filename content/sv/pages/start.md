@@ -46,11 +46,11 @@ Nu kan du välja utseende, ge bloggen ett namn och skriva ditt första inlägg. 
 - **Uppdateringar:** din blogg hämtar nya versioner av programvaran av sig själv.
 - **Säkerhetskopia:** du kan ladda ner alla texter och bilder i administrationen under ”Verktyg”.
 
-Den [utförliga guiden](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.sv.md) tar också upp hur du använder en egen domän, flyttar över en WordPress-blogg och skriver tillsammans med andra.
+Den [utförliga guiden](https://github.com/plainpress/plainpress/blob/main/docs/setup.sv.md) tar också upp hur du använder en egen domän, flyttar över en WordPress-blogg och skriver tillsammans med andra.
 
 ## För utvecklare
 
-`npx nuxt-gitpress new my-blog` skapar en blogg på din egen dator, och `npm run dev` startar den. Den publika webbplatsen består av statiska filer och fungerar hos vilken värdtjänst som helst; administrationen behöver en med Node.js. Mer finns att läsa i [readme](https://github.com/gklauda2/nuxt-gitpress#readme).
+`npx plainpress new my-blog` skapar en blogg på din egen dator, och `npm run dev` startar den. Den publika webbplatsen består av statiska filer och fungerar hos vilken värdtjänst som helst; administrationen behöver en med Node.js. Mer finns att läsa i [readme](https://github.com/plainpress/plainpress#readme).
 
 ## Ärligt talat
 

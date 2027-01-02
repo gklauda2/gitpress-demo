@@ -1,16 +1,16 @@
 {
-  "name": "gitpress-demo",
+  "name": "plainpress-demo",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "gitpress dev --admin",
-    "dev:public": "gitpress dev",
-    "build": "gitpress build --one-project --demo",
-    "build:admin": "gitpress build --admin",
-    "typecheck": "gitpress typecheck --admin",
-    "import": "gitpress import"
+    "dev": "plainpress dev --admin",
+    "dev:public": "plainpress dev",
+    "build": "plainpress build --one-project --demo",
+    "build:admin": "plainpress build --admin",
+    "typecheck": "plainpress typecheck --admin",
+    "import": "plainpress import"
   },
   "dependencies": {
-    "nuxt-gitpress": "^0.22.0"
+    "plainpress": "^0.23.0"
   }
 }

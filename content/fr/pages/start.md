@@ -46,11 +46,11 @@ Vous pouvez maintenant choisir une apparence, donner un nom à votre blog et éc
 - **Mises à jour :** votre blog récupère tout seul les nouvelles versions du logiciel.
 - **Sauvegarde :** vous pouvez télécharger tous les textes et toutes les images dans l’administration, sous « Outils ».
 
-Le [guide détaillé](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.fr.md) explique aussi comment utiliser votre propre domaine, reprendre un blog WordPress et écrire à plusieurs.
+Le [guide détaillé](https://github.com/plainpress/plainpress/blob/main/docs/setup.fr.md) explique aussi comment utiliser votre propre domaine, reprendre un blog WordPress et écrire à plusieurs.
 
 ## Pour les développeurs
 
-`npx nuxt-gitpress new my-blog` crée un blog sur votre propre ordinateur, et `npm run dev` le démarre. Le site public se compose de fichiers statiques et fonctionne chez n’importe quel hébergeur ; l’administration en demande un avec Node.js. Le [readme](https://github.com/gklauda2/nuxt-gitpress#readme) donne les détails.
+`npx plainpress new my-blog` crée un blog sur votre propre ordinateur, et `npm run dev` le démarre. Le site public se compose de fichiers statiques et fonctionne chez n’importe quel hébergeur ; l’administration en demande un avec Node.js. Le [readme](https://github.com/plainpress/plainpress#readme) donne les détails.
 
 ## En toute franchise
 

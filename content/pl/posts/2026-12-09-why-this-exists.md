@@ -14,7 +14,7 @@ tags: ["Motywacja", "WordPress"]
 
 Na WordPressie działa duża część internetu. Potrzebuje on do tego serwera, bazy danych i programu, który składa każdą stronę w chwili, gdy ktoś ją otwiera. Wszystko to wymaga opieki: aktualizacji, kopii zapasowych i kogoś, kto zauważy, że coś przestało działać.
 
-Wiele witryn nie ma nikogo takiego. Projekt się kończy, grupa zajmuje się czymś innym, a witryna, która o nich opowiadała, znika z sieci jako pierwsza. nuxt-gitpress powstał z myślą o takich witrynach.
+Wiele witryn nie ma nikogo takiego. Projekt się kończy, grupa zajmuje się czymś innym, a witryna, która o nich opowiadała, znika z sieci jako pierwsza. PlainPress powstał z myślą o takich witrynach.
 
 <!--more-->
 

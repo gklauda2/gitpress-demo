@@ -46,11 +46,11 @@ Vercel이 어느 저장소를 가져올지 묻는다면, 계정을 만드는 동
 - **업데이트:** 소프트웨어의 새 버전은 블로그가 알아서 가져옵니다.
 - **백업:** 모든 글과 이미지는 관리 화면의 “도구”에서 내려받을 수 있습니다.
 
-[자세한 안내](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.ko.md)에서는 자체 도메인, WordPress 블로그 이전, 여러 사람이 함께 쓰는 방법도 다룹니다.
+[자세한 안내](https://github.com/plainpress/plainpress/blob/main/docs/setup.ko.md)에서는 자체 도메인, WordPress 블로그 이전, 여러 사람이 함께 쓰는 방법도 다룹니다.
 
 ## 개발자를 위해
 
-`npx nuxt-gitpress new my-blog`는 내 컴퓨터에 블로그를 만들고, `npm run dev`는 블로그를 실행합니다. 공개 사이트는 정적 파일이라 어떤 호스팅에서도 운영할 수 있습니다. 관리 화면에는 Node.js를 지원하는 호스팅이 필요합니다. 자세한 내용은 [README](https://github.com/gklauda2/nuxt-gitpress#readme)에 있습니다.
+`npx plainpress new my-blog`는 내 컴퓨터에 블로그를 만들고, `npm run dev`는 블로그를 실행합니다. 공개 사이트는 정적 파일이라 어떤 호스팅에서도 운영할 수 있습니다. 관리 화면에는 Node.js를 지원하는 호스팅이 필요합니다. 자세한 내용은 [README](https://github.com/plainpress/plainpress#readme)에 있습니다.
 
 ## 솔직히 말하면
 

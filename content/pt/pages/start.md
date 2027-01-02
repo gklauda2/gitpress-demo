@@ -46,11 +46,11 @@ Agora podes escolher um aspeto, dar um nome ao blogue e escrever o teu primeiro 
 - **Atualizações:** o teu blogue vai buscar sozinho as novas versões do software.
 - **Cópia de segurança:** podes descarregar todos os textos e imagens na administração, em «Ferramentas».
 
-O [guia detalhado](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.pt.md) explica também como usar um domínio teu, trazer um blogue WordPress e escrever com várias pessoas.
+O [guia detalhado](https://github.com/plainpress/plainpress/blob/main/docs/setup.pt.md) explica também como usar um domínio teu, trazer um blogue WordPress e escrever com várias pessoas.
 
 ## Para programadores
 
-`npx nuxt-gitpress new my-blog` cria um blogue no teu próprio computador, e `npm run dev` inicia-o. O site público é feito de ficheiros estáticos e funciona em qualquer alojamento; a administração precisa de um com Node.js. Os pormenores estão no [readme](https://github.com/gklauda2/nuxt-gitpress#readme).
+`npx plainpress new my-blog` cria um blogue no teu próprio computador, e `npm run dev` inicia-o. O site público é feito de ficheiros estáticos e funciona em qualquer alojamento; a administração precisa de um com Node.js. Os pormenores estão no [readme](https://github.com/plainpress/plainpress#readme).
 
 ## Para sermos francos
 

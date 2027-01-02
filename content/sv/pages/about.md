@@ -3,7 +3,7 @@ title: "Om bloggen"
 description: "Vad den här bloggen är till för."
 ---
 
-Den här bloggen visar [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) i praktiken. Den är byggd med programvaran den beskriver, använder ett av dess teman och finns på tjugoett språk.
+Den här bloggen visar [PlainPress](https://www.npmjs.com/package/plainpress) i praktiken. Den är byggd med programvaran den beskriver, använder ett av dess teman och finns på tjugoett språk.
 
 ## Vad den inte är
 
@@ -11,7 +11,7 @@ Det är ingen handbok. Inläggen är korta och utelämnar mycket; resten står i
 
 ## Vem som ligger bakom
 
-nuxt-gitpress är ett privat projekt, publicerat som fri programvara under GNU General Public License: den får användas och ändras fritt, och den måste förbli fri. Ingen tjänar pengar på det, och ingen räknar vem som läser här.
+PlainPress är ett privat projekt, publicerat som fri programvara under GNU General Public License: den får användas och ändras fritt, och den måste förbli fri. Ingen tjänar pengar på det, och ingen räknar vem som läser här.
 
 ## Vad som är på gång
 

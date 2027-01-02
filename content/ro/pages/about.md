@@ -3,7 +3,7 @@ title: "Despre"
 description: "La ce folosește acest blog."
 ---
 
-Acest blog arată [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) la lucru. Este construit cu software-ul pe care îl descrie, poartă una dintre temele lui și există în douăzeci și una de limbi.
+Acest blog arată [PlainPress](https://www.npmjs.com/package/plainpress) la lucru. Este construit cu software-ul pe care îl descrie, poartă una dintre temele lui și există în douăzeci și una de limbi.
 
 ## Ce nu este
 
@@ -11,7 +11,7 @@ Nu este un manual. Articolele sunt scurte și lasă multe deoparte; restul se g�
 
 ## Cine îl face
 
-nuxt-gitpress este un proiect privat, publicat ca software liber sub GNU General Public License: oricine îl poate folosi și modifica după voie, dar trebuie să rămână liber. Nimeni nu câștigă bani din el și nimeni nu numără cine citește aici.
+PlainPress este un proiect privat, publicat ca software liber sub GNU General Public License: oricine îl poate folosi și modifica după voie, dar trebuie să rămână liber. Nimeni nu câștigă bani din el și nimeni nu numără cine citește aici.
 
 ## Ce urmează
 

@@ -1,7 +1,7 @@
 ---
 postId: 108
 title: "Ce aduce Nuxt"
-description: "nuxt-gitpress este construit pe Nuxt. Build-ul static, fișierele de conținut, componentele și limbile vin toate de la Nuxt și de la modulele lui."
+description: "PlainPress este construit pe Nuxt. Build-ul static, fișierele de conținut, componentele și limbile vin toate de la Nuxt și de la modulele lui."
 date: "2026-12-19"
 image: /images/layers.svg
 featured: false
@@ -10,7 +10,7 @@ categories: ["Noțiuni de bază"]
 tags: ["Nuxt", "Tehnologie"]
 ---
 
-nuxt-gitpress nu a fost scris de la zero. Se sprijină pe [Nuxt](https://nuxt.com), framework-ul pentru Vue, și îi lasă acestuia ceea ce știe să facă bine.
+PlainPress nu a fost scris de la zero. Se sprijină pe [Nuxt](https://nuxt.com), framework-ul pentru Vue, și îi lasă acestuia ceea ce știe să facă bine.
 
 Pentru un blog, asta înseamnă: paginile sunt componente Vue, iar Nuxt le transformă în fișiere statice când este construit site-ul.
 

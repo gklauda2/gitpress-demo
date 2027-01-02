@@ -3,7 +3,7 @@ title: "Acerca de"
 description: "Para qué sirve este blog."
 ---
 
-Este blog muestra [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) en funcionamiento. Está hecho con el software que describe, usa uno de sus temas y existe en veintiún idiomas.
+Este blog muestra [PlainPress](https://www.npmjs.com/package/plainpress) en funcionamiento. Está hecho con el software que describe, usa uno de sus temas y existe en veintiún idiomas.
 
 ## Lo que no es
 
@@ -11,7 +11,7 @@ No es un manual. Las entradas son breves y dejan mucho fuera; la documentación 
 
 ## Quién lo hace
 
-nuxt-gitpress es un proyecto personal, publicado como software libre bajo la GNU General Public License: se puede usar y modificar libremente, y tiene que seguir siendo libre. Nadie gana dinero con él y nadie lleva la cuenta de quién lee este blog.
+PlainPress es un proyecto personal, publicado como software libre bajo la GNU General Public License: se puede usar y modificar libremente, y tiene que seguir siendo libre. Nadie gana dinero con él y nadie lleva la cuenta de quién lee este blog.
 
 ## Lo que viene
 

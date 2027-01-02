@@ -3,7 +3,7 @@ title: "Bu blog hakkında"
 description: "Bu blog ne işe yarıyor."
 ---
 
-Bu blog, [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) yazılımını iş başında gösteriyor. Anlattığı yazılımla kuruldu, onun temalarından birini kullanıyor ve yirmi bir dilde yayında.
+Bu blog, [PlainPress](https://www.npmjs.com/package/plainpress) yazılımını iş başında gösteriyor. Anlattığı yazılımla kuruldu, onun temalarından birini kullanıyor ve yirmi bir dilde yayında.
 
 ## Ne değildir
 
@@ -11,7 +11,7 @@ Bir el kitabı değildir. Yazılar kısadır ve pek çok şeyi atlar; gerisini p
 
 ## Kim yapıyor
 
-nuxt-gitpress, GNU Genel Kamu Lisansı altında özgür yazılım olarak yayımlanan kişisel bir projedir: serbestçe kullanılabilir ve değiştirilebilir, ama özgür kalmak zorundadır. Kimse bundan para kazanmıyor, kimse de burayı okuyanları saymıyor.
+PlainPress, GNU Genel Kamu Lisansı altında özgür yazılım olarak yayımlanan kişisel bir projedir: serbestçe kullanılabilir ve değiştirilebilir, ama özgür kalmak zorundadır. Kimse bundan para kazanmıyor, kimse de burayı okuyanları saymıyor.
 
 ## Sırada ne var
 

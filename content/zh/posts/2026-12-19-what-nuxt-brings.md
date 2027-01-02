@@ -1,7 +1,7 @@
 ---
 postId: 108
 title: "Nuxt 带来了什么"
-description: "nuxt-gitpress 基于 Nuxt 构建。静态构建、内容文件、组件和多语言都来自 Nuxt 及其模块。"
+description: "PlainPress 基于 Nuxt 构建。静态构建、内容文件、组件和多语言都来自 Nuxt 及其模块。"
 date: "2026-12-19"
 image: /images/layers.svg
 featured: false
@@ -10,7 +10,7 @@ categories: ["基础"]
 tags: ["Nuxt", "技术"]
 ---
 
-nuxt-gitpress 并不是从零写起的。它建立在基于 Vue 的框架 [Nuxt](https://nuxt.com) 之上，Nuxt 擅长的事就交给它做。
+PlainPress 并不是从零写起的。它建立在基于 Vue 的框架 [Nuxt](https://nuxt.com) 之上，Nuxt 擅长的事就交给它做。
 
 对博客来说，这意味着页面是 Vue 组件，构建网站时 Nuxt 把它们变成静态文件。
 

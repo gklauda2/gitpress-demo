@@ -1,7 +1,7 @@
 ---
 postId: 108
 title: "O que o Nuxt traz"
-description: "O nuxt-gitpress assenta no Nuxt. A compilação estática, os ficheiros de conteúdo, os componentes e as línguas vêm todos do Nuxt e dos seus módulos."
+description: "O PlainPress assenta no Nuxt. A compilação estática, os ficheiros de conteúdo, os componentes e as línguas vêm todos do Nuxt e dos seus módulos."
 date: "2026-12-19"
 slug: o-que-o-nuxt-traz
 image: /images/layers.svg
@@ -11,7 +11,7 @@ categories: ["Noções básicas"]
 tags: ["Nuxt", "Tecnologia"]
 ---
 
-O nuxt-gitpress não foi escrito a partir do zero. Assenta no [Nuxt](https://nuxt.com), a framework para Vue, e deixa a seu cargo aquilo que ele faz bem.
+O PlainPress não foi escrito a partir do zero. Assenta no [Nuxt](https://nuxt.com), a framework para Vue, e deixa a seu cargo aquilo que ele faz bem.
 
 Para um blog, isso significa que as páginas são componentes Vue e que o Nuxt as transforma em ficheiros estáticos quando o site é construído.
 

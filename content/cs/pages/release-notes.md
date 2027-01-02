@@ -1,6 +1,6 @@
 ---
 title: "Novinky"
-description: "Co přináší každá verze nuxt-gitpress."
+description: "Co přináší každá verze PlainPress."
 ---
 
 Co přináší každá verze softwaru, od nejnovější. Tato stránka se při každé aktualizaci tohoto blogu vytváří znovu. Samotné položky jsou v angličtině.

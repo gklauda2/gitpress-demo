@@ -1,7 +1,7 @@
 ---
 postId: 108
 title: "Ce qu’apporte Nuxt"
-description: "nuxt-gitpress repose sur Nuxt. La construction statique, les fichiers de contenu, les composants et les langues viennent tous de Nuxt et de ses modules."
+description: "PlainPress repose sur Nuxt. La construction statique, les fichiers de contenu, les composants et les langues viennent tous de Nuxt et de ses modules."
 date: "2026-12-19"
 slug: ce-qu-apporte-nuxt
 image: /images/layers.svg
@@ -11,7 +11,7 @@ categories: ["Bases"]
 tags: ["Nuxt", "Technique"]
 ---
 
-nuxt-gitpress n’a pas été écrit en partant de zéro. Il s’appuie sur [Nuxt](https://nuxt.com), le framework pour Vue, et lui laisse ce qu’il sait bien faire.
+PlainPress n’a pas été écrit en partant de zéro. Il s’appuie sur [Nuxt](https://nuxt.com), le framework pour Vue, et lui laisse ce qu’il sait bien faire.
 
 Pour un blog, cela signifie que les pages sont des composants Vue et que Nuxt en fait des fichiers statiques lors de la construction du site.
 

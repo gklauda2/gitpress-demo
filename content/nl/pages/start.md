@@ -46,11 +46,11 @@ Nu kun je een uiterlijk kiezen, het blog een naam geven en je eerste bericht sch
 - **Updates:** nieuwe versies van de software haalt je blog vanzelf op.
 - **Back-up:** alle teksten en afbeeldingen kun je downloaden in de beheeromgeving onder ‘Gereedschap’.
 
-In de [uitgebreide handleiding](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.nl.md) lees je ook hoe je een eigen domein gebruikt, een WordPress-blog overneemt en met meerdere mensen schrijft.
+In de [uitgebreide handleiding](https://github.com/plainpress/plainpress/blob/main/docs/setup.nl.md) lees je ook hoe je een eigen domein gebruikt, een WordPress-blog overneemt en met meerdere mensen schrijft.
 
 ## Voor ontwikkelaars
 
-`npx nuxt-gitpress new my-blog` maakt een blog aan op je eigen computer, en `npm run dev` start het. De openbare site bestaat uit statische bestanden en draait bij elke hostingdienst; de beheeromgeving heeft er een met Node.js nodig. De details staan in de [readme](https://github.com/gklauda2/nuxt-gitpress#readme).
+`npx plainpress new my-blog` maakt een blog aan op je eigen computer, en `npm run dev` start het. De openbare site bestaat uit statische bestanden en draait bij elke hostingdienst; de beheeromgeving heeft er een met Node.js nodig. De details staan in de [readme](https://github.com/plainpress/plainpress#readme).
 
 ## Eerlijk gezegd
 

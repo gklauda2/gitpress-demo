@@ -3,7 +3,7 @@
 // GitHub account of whoever presses it, and puts it online.
 defineProps<{ label: string }>()
 
-const address = 'https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fgklauda2%2Fgitpress-starter&project-name=my-blog&repository-name=my-blog'
+const address = 'https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fplainpress%2Fstarter&project-name=my-blog&repository-name=my-blog'
 </script>
 
 <template>
@@ -13,7 +13,7 @@ const address = 'https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithu
       :to="address"
       target="_blank"
       size="xl"
-      color="neutral"
+      color="primary"
       icon="i-lucide-rocket"
       class="create-blog"
     />
@@ -22,7 +22,7 @@ const address = 'https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithu
 
 <style scoped>
 /* A link within a text takes the colour and the underline of the theme; on
-   the dark button it would not be readable. */
+   the filled button it would not be readable. */
 .create-blog {
   color: var(--ui-text-inverted) !important;
   text-decoration: none !important;

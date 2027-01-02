@@ -1,7 +1,7 @@
 ---
 postId: 108
 title: "Che cosa offre Nuxt"
-description: "nuxt-gitpress si basa su Nuxt. La generazione statica, i file dei contenuti, i componenti e le lingue provengono tutti da Nuxt e dai suoi moduli."
+description: "PlainPress si basa su Nuxt. La generazione statica, i file dei contenuti, i componenti e le lingue provengono tutti da Nuxt e dai suoi moduli."
 date: "2026-12-19"
 slug: che-cosa-offre-nuxt
 image: /images/layers.svg
@@ -11,7 +11,7 @@ categories: ["Nozioni di base"]
 tags: ["Nuxt", "Tecnologia"]
 ---
 
-nuxt-gitpress non è stato scritto partendo da zero. Si appoggia a [Nuxt](https://nuxt.com), il framework per Vue, e gli lascia fare ciò che sa fare bene.
+PlainPress non è stato scritto partendo da zero. Si appoggia a [Nuxt](https://nuxt.com), il framework per Vue, e gli lascia fare ciò che sa fare bene.
 
 Per un blog significa questo: le pagine sono componenti Vue, e Nuxt le trasforma in file statici quando il sito viene compilato.
 

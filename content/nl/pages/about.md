@@ -3,7 +3,7 @@ title: "Over dit blog"
 description: "Waar dit blog voor is."
 ---
 
-Dit blog laat [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) aan het werk zien. Het is gebouwd met de software die het beschrijft, gebruikt een van de bijbehorende thema’s en bestaat in eenentwintig talen.
+Dit blog laat [PlainPress](https://www.npmjs.com/package/plainpress) aan het werk zien. Het is gebouwd met de software die het beschrijft, gebruikt een van de bijbehorende thema’s en bestaat in eenentwintig talen.
 
 ## Wat het niet is
 
@@ -11,7 +11,7 @@ Het is geen handleiding. De berichten zijn kort en laten veel weg; de rest staat
 
 ## Wie het maakt
 
-nuxt-gitpress is een privéproject, gepubliceerd als vrije software onder de GNU General Public License: je mag de software vrij gebruiken en aanpassen, en ze moet vrij blijven. Niemand verdient er geld mee, en niemand telt wie hier leest.
+PlainPress is een privéproject, gepubliceerd als vrije software onder de GNU General Public License: je mag de software vrij gebruiken en aanpassen, en ze moet vrij blijven. Niemand verdient er geld mee, en niemand telt wie hier leest.
 
 ## Wat er nog komt
 

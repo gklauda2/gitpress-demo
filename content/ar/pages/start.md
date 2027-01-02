@@ -46,11 +46,11 @@ description: "مدونة خاصة بك في ثلاث خطوات، دون تثب�
 - **التحديثات:** تجلب مدونتك الإصدارات الجديدة من البرنامج من تلقاء نفسها.
 - **النسخ الاحتياطي:** يمكنك تنزيل جميع النصوص والصور من «أدوات» في لوحة التحكم.
 
-ويتناول [الدليل المفصّل](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.ar.md) أيضًا استخدام نطاقك الخاص، ونقل مدونة WordPress، والكتابة بمشاركة عدة أشخاص.
+ويتناول [الدليل المفصّل](https://github.com/plainpress/plainpress/blob/main/docs/setup.ar.md) أيضًا استخدام نطاقك الخاص، ونقل مدونة WordPress، والكتابة بمشاركة عدة أشخاص.
 
 ## للمطوّرين
 
-يُنشئ الأمر `npx nuxt-gitpress new my-blog` مدونة على حاسوبك، ويشغّلها الأمر `npm run dev`. يتكون الموقع العام من ملفات ثابتة ويعمل على أي استضافة، أما لوحة التحكم فتحتاج إلى استضافة تدعم Node.js. تجد التفاصيل في [ملف readme](https://github.com/gklauda2/nuxt-gitpress#readme).
+يُنشئ الأمر `npx plainpress new my-blog` مدونة على حاسوبك، ويشغّلها الأمر `npm run dev`. يتكون الموقع العام من ملفات ثابتة ويعمل على أي استضافة، أما لوحة التحكم فتحتاج إلى استضافة تدعم Node.js. تجد التفاصيل في [ملف readme](https://github.com/plainpress/plainpress#readme).
 
 ## بصراحة
 

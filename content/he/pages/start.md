@@ -46,11 +46,11 @@ Vercel מעלה את הבלוג לאוויר. [יוצרים את החשבון](h
 - **עדכונים:** הבלוג שלך מושך בעצמו גרסאות חדשות של התוכנה.
 - **גיבוי:** אפשר להוריד את כל הטקסטים והתמונות בממשק הניהול, תחת ״כלים״.
 
-[המדריך המפורט](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.he.md) מסביר גם איך משתמשים בדומיין משלך, מעבירים בלוג WordPress וכותבים יחד עם אחרים.
+[המדריך המפורט](https://github.com/plainpress/plainpress/blob/main/docs/setup.he.md) מסביר גם איך משתמשים בדומיין משלך, מעבירים בלוג WordPress וכותבים יחד עם אחרים.
 
 ## למפתחים
 
-הפקודה `npx nuxt-gitpress new my-blog` יוצרת בלוג במחשב שלך, ו-`npm run dev` מפעילה אותו. האתר הציבורי מורכב מקבצים סטטיים ופועל אצל כל ספק אחסון; ממשק הניהול צריך ספק עם Node.js. הפרטים נמצאים בקובץ [README](https://github.com/gklauda2/nuxt-gitpress#readme).
+הפקודה `npx plainpress new my-blog` יוצרת בלוג במחשב שלך, ו-`npm run dev` מפעילה אותו. האתר הציבורי מורכב מקבצים סטטיים ופועל אצל כל ספק אחסון; ממשק הניהול צריך ספק עם Node.js. הפרטים נמצאים בקובץ [README](https://github.com/plainpress/plainpress#readme).
 
 ## ובכנות
 

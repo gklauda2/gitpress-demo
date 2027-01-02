@@ -1,7 +1,7 @@
 ---
 postId: 108
 title: "What Nuxt brings"
-description: "nuxt-gitpress is built on Nuxt. The static build, the content files, the components and the languages all come from Nuxt and its modules."
+description: "PlainPress is built on Nuxt. The static build, the content files, the components and the languages all come from Nuxt and its modules."
 date: "2026-12-19"
 image: /images/layers.svg
 featured: false
@@ -10,7 +10,7 @@ categories: ["Basics"]
 tags: ["Nuxt", "Technology"]
 ---
 
-nuxt-gitpress was not written from the ground up. It stands on [Nuxt](https://nuxt.com), the framework for Vue, and leaves to it what it does well.
+PlainPress was not written from the ground up. It stands on [Nuxt](https://nuxt.com), the framework for Vue, and leaves to it what it does well.
 
 For a blog that means: the pages are Vue components, and Nuxt turns them into static files when the site is built.
 

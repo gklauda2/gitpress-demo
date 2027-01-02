@@ -3,7 +3,7 @@
 // installed package while the blog is built, so the page never lags behind
 // the version it describes. The notes are written in English: they say so to
 // screen readers, and run from left to right in every language of the blog.
-import changelog from 'nuxt-gitpress/CHANGELOG.md?raw'
+import changelog from 'plainpress/CHANGELOG.md?raw'
 
 const versions = changelog.split(/^## /m).slice(1).map((section) => {
   const [head = '', ...lines] = section.split('\n')

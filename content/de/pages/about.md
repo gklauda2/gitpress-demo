@@ -3,7 +3,7 @@ title: "Über dieses Blog"
 description: "Wozu es dieses Blog gibt."
 ---
 
-Dieses Blog zeigt [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) bei der Arbeit. Es ist mit der Software gebaut, die es beschreibt, trägt eines ihrer Themes und liegt in einundzwanzig Sprachen vor.
+Dieses Blog zeigt [PlainPress](https://www.npmjs.com/package/plainpress) bei der Arbeit. Es ist mit der Software gebaut, die es beschreibt, trägt eines ihrer Themes und liegt in einundzwanzig Sprachen vor.
 
 ## Was es nicht ist
 
@@ -11,7 +11,7 @@ Es ist kein Handbuch. Die Beiträge sind kurz und lassen vieles weg; den Rest sa
 
 ## Wer es macht
 
-nuxt-gitpress ist ein privates Projekt, veröffentlicht als freie Software unter der GNU General Public License: Sie darf beliebig eingesetzt und verändert werden, muss aber frei bleiben. Niemand verdient damit Geld, und niemand zählt, wer hier liest.
+PlainPress ist ein privates Projekt, veröffentlicht als freie Software unter der GNU General Public License: Sie darf beliebig eingesetzt und verändert werden, muss aber frei bleiben. Niemand verdient damit Geld, und niemand zählt, wer hier liest.
 
 ## Was noch kommt
 

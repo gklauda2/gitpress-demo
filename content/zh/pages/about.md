@@ -3,7 +3,7 @@ title: "关于本博客"
 description: "这个博客是做什么用的。"
 ---
 
-这个博客展示 [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) 实际运行的样子。它用自己所介绍的软件搭建，使用它自带的一个主题，并提供二十一种语言版本。
+这个博客展示 [PlainPress](https://www.npmjs.com/package/plainpress) 实际运行的样子。它用自己所介绍的软件搭建，使用它自带的一个主题，并提供二十一种语言版本。
 
 ## 它不是什么
 
@@ -11,7 +11,7 @@ description: "这个博客是做什么用的。"
 
 ## 谁在做
 
-nuxt-gitpress 是一个个人项目，依据 GNU General Public License 作为自由软件发布：可以随意使用和修改，但必须保持自由。没有人靠它赚钱，也没有人统计谁在这里阅读。
+PlainPress 是一个个人项目，依据 GNU General Public License 作为自由软件发布：可以随意使用和修改，但必须保持自由。没有人靠它赚钱，也没有人统计谁在这里阅读。
 
 ## 接下来的计划
 

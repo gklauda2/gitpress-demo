@@ -14,5 +14,5 @@ const { blog } = useAppConfig()
     height="32"
     :class="blog.ui.bannerIcon"
   >
-  <span><span class="font-normal text-muted">nuxt-</span>gitpress</span>
+  <span>PlainPress</span>
 </template>

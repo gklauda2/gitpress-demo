@@ -1,7 +1,7 @@
 ---
 postId: 108
 title: "Nuxt neler getiriyor"
-description: "nuxt-gitpress, Nuxt üzerine kuruludur. Statik derleme, içerik dosyaları, bileşenler ve diller Nuxt’tan ve modüllerinden gelir."
+description: "PlainPress, Nuxt üzerine kuruludur. Statik derleme, içerik dosyaları, bileşenler ve diller Nuxt’tan ve modüllerinden gelir."
 date: "2026-12-19"
 image: /images/layers.svg
 featured: false
@@ -10,7 +10,7 @@ categories: ["Temel bilgiler"]
 tags: ["Nuxt", "Teknoloji"]
 ---
 
-nuxt-gitpress sıfırdan yazılmadı. Vue çatısı [Nuxt](https://nuxt.com) üzerinde durur ve iyi yaptığı işleri ona bırakır.
+PlainPress sıfırdan yazılmadı. Vue çatısı [Nuxt](https://nuxt.com) üzerinde durur ve iyi yaptığı işleri ona bırakır.
 
 Bir blog için bu şu demek: sayfalar Vue bileşenleridir ve Nuxt, site derlenirken onları statik dosyalara dönüştürür.
 

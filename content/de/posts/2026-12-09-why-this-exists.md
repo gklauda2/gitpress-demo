@@ -14,7 +14,7 @@ tags: ["Motiv", "WordPress"]
 
 Ein großer Teil des Webs läuft mit WordPress, und dazu gehören ein Server, eine Datenbank und ein Programm, das jede Seite erst zusammensetzt, wenn jemand sie aufruft. Alle drei wollen gepflegt sein: mit Updates, mit Backups und von jemandem, der merkt, wenn etwas kaputtgeht.
 
-Viele Seiten haben so jemanden nicht. Ein Projekt endet, eine Gruppe zieht weiter, und die Seite, die davon erzählt hat, geht als Erstes offline. Für solche Seiten ist nuxt-gitpress geschrieben.
+Viele Seiten haben so jemanden nicht. Ein Projekt endet, eine Gruppe zieht weiter, und die Seite, die davon erzählt hat, geht als Erstes offline. Für solche Seiten ist PlainPress geschrieben.
 
 <!--more-->
 

@@ -4,4 +4,4 @@ order: 5
 heading: "عن هذه المدونة"
 ---
 
-عرض توضيحي لبرنامج [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress): برنامج تدوين يحفظ المقالات على هيئة ملفات Markdown في مستودع Git.
+عرض توضيحي لبرنامج [PlainPress](https://www.npmjs.com/package/plainpress): برنامج تدوين يحفظ المقالات على هيئة ملفات Markdown في مستودع Git.

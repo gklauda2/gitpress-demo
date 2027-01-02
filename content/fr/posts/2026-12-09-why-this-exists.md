@@ -14,7 +14,7 @@ tags: ["Motivation", "WordPress"]
 
 WordPress fait tourner une grande partie du web, et il le fait avec un serveur, une base de données et un programme qui assemble chaque page au moment où quelqu’un la demande. Tous trois réclament de l’entretien : des mises à jour, des sauvegardes, quelqu’un qui remarque les pannes.
 
-Beaucoup de sites n’ont personne pour cela. Un projet se termine, un groupe passe à autre chose, et le site qui racontait leur histoire est le premier à disparaître du web. C’est pour ces sites que nuxt-gitpress a été écrit.
+Beaucoup de sites n’ont personne pour cela. Un projet se termine, un groupe passe à autre chose, et le site qui racontait leur histoire est le premier à disparaître du web. C’est pour ces sites que PlainPress a été écrit.
 
 <!--more-->
 

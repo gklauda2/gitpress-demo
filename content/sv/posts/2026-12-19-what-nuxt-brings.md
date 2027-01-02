@@ -1,7 +1,7 @@
 ---
 postId: 108
 title: "Vad Nuxt bidrar med"
-description: "nuxt-gitpress bygger på Nuxt. Det statiska bygget, innehållsfilerna, komponenterna och språken kommer alla från Nuxt och dess moduler."
+description: "PlainPress bygger på Nuxt. Det statiska bygget, innehållsfilerna, komponenterna och språken kommer alla från Nuxt och dess moduler."
 date: "2026-12-19"
 slug: vad-nuxt-bidrar-med
 image: /images/layers.svg
@@ -11,7 +11,7 @@ categories: ["Grunder"]
 tags: ["Nuxt", "Teknik"]
 ---
 
-nuxt-gitpress är inte skrivet från grunden. Det bygger på [Nuxt](https://nuxt.com), ramverket för Vue, och överlåter åt det sådant som det gör bra.
+PlainPress är inte skrivet från grunden. Det bygger på [Nuxt](https://nuxt.com), ramverket för Vue, och överlåter åt det sådant som det gör bra.
 
 För en blogg innebär det att sidorna är Vue-komponenter, som Nuxt omvandlar till statiska filer när webbplatsen byggs.
 

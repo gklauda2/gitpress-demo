@@ -46,11 +46,11 @@ Vercel がブログをインターネットに公開します。個人ブログ�
 - **更新:** ソフトウェアの新しいバージョンは、ブログが自動で取り込みます。
 - **バックアップ:** すべての文章と画像は、管理画面の「ツール」からダウンロードできます。
 
-[詳しい手順](https://github.com/gklauda2/nuxt-gitpress/blob/main/docs/setup.ja.md)では、独自ドメイン、WordPress ブログの移行、複数人での執筆も説明しています。
+[詳しい手順](https://github.com/plainpress/plainpress/blob/main/docs/setup.ja.md)では、独自ドメイン、WordPress ブログの移行、複数人での執筆も説明しています。
 
 ## 開発者の方へ
 
-`npx nuxt-gitpress new my-blog` を実行すると自分のコンピューターにブログが作成され、`npm run dev` で起動します。公開サイトは静的ファイルでできていて、どのホスティングサービスでも動きます。管理画面には Node.js が動くホスティングが必要です。詳しくは [README](https://github.com/gklauda2/nuxt-gitpress#readme) をご覧ください。
+`npx plainpress new my-blog` を実行すると自分のコンピューターにブログが作成され、`npm run dev` で起動します。公開サイトは静的ファイルでできていて、どのホスティングサービスでも動きます。管理画面には Node.js が動くホスティングが必要です。詳しくは [README](https://github.com/plainpress/plainpress#readme) をご覧ください。
 
 ## 正直なところ
 

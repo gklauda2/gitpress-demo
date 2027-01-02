@@ -3,7 +3,7 @@ title: "關於本網誌"
 description: "這個網誌的用途。"
 ---
 
-這個網誌展示 [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress) 實際運作的樣子。它以自己所介紹的軟體建置，套用其中一款佈景主題，並提供二十一種語言版本。
+這個網誌展示 [PlainPress](https://www.npmjs.com/package/plainpress) 實際運作的樣子。它以自己所介紹的軟體建置，套用其中一款佈景主題，並提供二十一種語言版本。
 
 ## 它不是什麼
 
@@ -11,7 +11,7 @@ description: "這個網誌的用途。"
 
 ## 由誰製作
 
-nuxt-gitpress 是一個個人專案，依據 GNU General Public License 以自由軟體形式發佈：可以自由使用與修改，而且必須保持自由。沒有人靠它賺錢，也沒有人統計誰在這裡閱讀。
+PlainPress 是一個個人專案，依據 GNU General Public License 以自由軟體形式發佈：可以自由使用與修改，而且必須保持自由。沒有人靠它賺錢，也沒有人統計誰在這裡閱讀。
 
 ## 接下來的計畫
 

@@ -14,7 +14,7 @@ tags: ["Motief", "WordPress"]
 
 Een groot deel van het web draait op WordPress, met een server, een database en een programma dat elke pagina samenstelt op het moment dat iemand erom vraagt. Alle drie vragen ze onderhoud: updates, back-ups, iemand die merkt dat er iets stuk is.
 
-Veel sites hebben zo iemand niet. Een project loopt af, een groep gaat verder met iets anders, en de site die hun verhaal vertelde, verdwijnt als eerste van het web. Voor die sites is nuxt-gitpress geschreven.
+Veel sites hebben zo iemand niet. Een project loopt af, een groep gaat verder met iets anders, en de site die hun verhaal vertelde, verdwijnt als eerste van het web. Voor die sites is PlainPress geschreven.
 
 <!--more-->
 

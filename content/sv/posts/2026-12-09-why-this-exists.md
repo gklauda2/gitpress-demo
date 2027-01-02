@@ -14,7 +14,7 @@ tags: ["Motiv", "WordPress"]
 
 WordPress driver en stor del av webben, och gör det med en server, en databas och ett program som sätter ihop varje sida när någon ber om den. Alla tre kräver skötsel: uppdateringar, säkerhetskopior och någon som märker när något går sönder.
 
-Många webbplatser har ingen sådan person. Ett projekt tar slut, en grupp går vidare, och webbplatsen som berättade om dem är det första som försvinner från nätet. Det är för de webbplatserna nuxt-gitpress har skrivits.
+Många webbplatser har ingen sådan person. Ett projekt tar slut, en grupp går vidare, och webbplatsen som berättade om dem är det första som försvinner från nätet. Det är för de webbplatserna PlainPress har skrivits.
 
 <!--more-->
 

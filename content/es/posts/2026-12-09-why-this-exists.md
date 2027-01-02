@@ -14,7 +14,7 @@ tags: ["Motivo", "WordPress"]
 
 WordPress mueve una gran parte de la web, y lo hace con un servidor, una base de datos y un programa que compone cada página cuando alguien la pide. Los tres requieren atención: actualizaciones, copias de seguridad, alguien que se dé cuenta cuando algo falla.
 
-Muchos sitios no tienen a nadie así. Un proyecto termina, un grupo pasa a otra cosa, y el sitio que contaba su historia es lo primero que desaparece de la red. nuxt-gitpress se escribió para esos sitios.
+Muchos sitios no tienen a nadie así. Un proyecto termina, un grupo pasa a otra cosa, y el sitio que contaba su historia es lo primero que desaparece de la red. PlainPress se escribió para esos sitios.
 
 <!--more-->
 

@@ -1,7 +1,7 @@
 ---
 postId: 108
 title: "Co přináší Nuxt"
-description: "nuxt-gitpress je postavený na Nuxtu. Statické sestavení, soubory s obsahem, komponenty i jazyky zajišťuje Nuxt a jeho moduly."
+description: "PlainPress je postavený na Nuxtu. Statické sestavení, soubory s obsahem, komponenty i jazyky zajišťuje Nuxt a jeho moduly."
 date: "2026-12-19"
 slug: co-prinasi-nuxt
 image: /images/layers.svg
@@ -11,7 +11,7 @@ categories: ["Základy"]
 tags: ["Nuxt", "Technologie"]
 ---
 
-nuxt-gitpress nevznikl od nuly. Stojí na frameworku [Nuxt](https://nuxt.com) pro Vue a přenechává mu to, co Nuxt umí dobře.
+PlainPress nevznikl od nuly. Stojí na frameworku [Nuxt](https://nuxt.com) pro Vue a přenechává mu to, co Nuxt umí dobře.
 
 Pro blog to znamená, že stránky jsou komponenty Vue a Nuxt z nich při sestavení webu vytvoří statické soubory.
 

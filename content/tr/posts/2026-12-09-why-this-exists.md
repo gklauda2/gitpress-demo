@@ -13,7 +13,7 @@ tags: ["Amaç", "WordPress"]
 
 Web’in büyük bir bölümü WordPress ile çalışır. Bunun için bir sunucu, bir veritabanı ve her sayfayı ancak biri istediğinde birleştiren bir program gerekir. Üçü de bakım ister: güncellemeler, yedekler ve bir şey bozulduğunda bunu fark edecek biri.
 
-Pek çok sitede böyle biri yoktur. Bir proje biter, bir grup yoluna devam eder ve onun hikâyesini anlatan site ilk kapanan şey olur. nuxt-gitpress bu siteler için yazıldı.
+Pek çok sitede böyle biri yoktur. Bir proje biter, bir grup yoluna devam eder ve onun hikâyesini anlatan site ilk kapanan şey olur. PlainPress bu siteler için yazıldı.
 
 <!--more-->
 

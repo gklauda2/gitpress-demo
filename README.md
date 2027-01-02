@@ -1,6 +1,6 @@
-# nuxt-gitpress demo
+# PlainPress demo
 
-A demo blog for [nuxt-gitpress](https://www.npmjs.com/package/nuxt-gitpress): eight short posts about the software it is built with, in twenty-one languages, in the look of the theme Twenty Twenty-Four. It is online at [plainpress.vercel.app](https://plainpress.vercel.app). The administration is there to [try out](https://plainpress.vercel.app/admin/): it is open to everyone and saves nothing.
+A demo blog for [PlainPress](https://www.npmjs.com/package/plainpress): eight short posts about the software it is built with, in twenty-one languages, in the look of the theme Twenty Twenty-Four. It is online at [plainpress.vercel.app](https://plainpress.vercel.app). The administration is there to [try out](https://plainpress.vercel.app/admin/): it is open to everyone and saves nothing.
 
 ```bash
 npm install
