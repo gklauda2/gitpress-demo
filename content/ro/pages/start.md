@@ -37,7 +37,7 @@ Deschide adresa blogului tău cu `/admin/` la final. Aceasta este administrarea.
 
 ![Primul ecran al administrării, cu care începe configurarea](/uploads/2026/12/setup-ro.avif)
 
-Acum poți alege un aspect, poți da blogului un nume și poți scrie primul articol. Poți [încerca toate acestea](https://nuxt-gitpress.vercel.app/admin/) înainte, fără cont. Acolo nu se salvează nimic.
+Acum poți alege un aspect, poți da blogului un nume și poți scrie primul articol. Poți [încerca toate acestea](https://plainpress.vercel.app/admin/) înainte, fără cont. Acolo nu se salvează nimic.
 
 ## Bine de știut
 

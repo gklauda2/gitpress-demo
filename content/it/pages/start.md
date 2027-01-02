@@ -37,7 +37,7 @@ Apri l’indirizzo del tuo blog con `/admin/` in fondo. Quella è l’amministra
 
 ![La prima schermata dell’amministrazione, da cui parte la configurazione](/uploads/2026/12/setup-it.avif)
 
-Ora puoi scegliere un aspetto, dare un nome al blog e scrivere il tuo primo articolo. Puoi [provare tutto questo](https://nuxt-gitpress.vercel.app/admin/) prima, senza account. Lì non viene salvato nulla.
+Ora puoi scegliere un aspetto, dare un nome al blog e scrivere il tuo primo articolo. Puoi [provare tutto questo](https://plainpress.vercel.app/admin/) prima, senza account. Lì non viene salvato nulla.
 
 ## Buono a sapersi
 

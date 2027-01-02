@@ -37,7 +37,7 @@ Abre o endereço do teu blogue com `/admin/` no fim. É a administração. Da pr
 
 ![O primeiro ecrã da administração, com o qual começa a configuração](/uploads/2026/12/setup-pt.avif)
 
-Agora podes escolher um aspeto, dar um nome ao blogue e escrever o teu primeiro artigo. Podes [experimentar tudo isto](https://nuxt-gitpress.vercel.app/admin/) antes, sem conta. Lá nada fica guardado.
+Agora podes escolher um aspeto, dar um nome ao blogue e escrever o teu primeiro artigo. Podes [experimentar tudo isto](https://plainpress.vercel.app/admin/) antes, sem conta. Lá nada fica guardado.
 
 ## Convém saber
 

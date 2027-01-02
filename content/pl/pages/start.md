@@ -37,7 +37,7 @@ Otwórz adres swojego bloga z `/admin/` na końcu. To panel administracyjny. Za 
 
 ![Pierwszy ekran panelu administracyjnego, od którego zaczyna się konfiguracja](/uploads/2026/12/setup-pl.avif)
 
-Teraz możesz wybrać wygląd, nadać blogowi nazwę i napisać pierwszy wpis. Wszystko to możesz wcześniej [wypróbować](https://nuxt-gitpress.vercel.app/admin/), bez konta. Nic się tam nie zapisuje.
+Teraz możesz wybrać wygląd, nadać blogowi nazwę i napisać pierwszy wpis. Wszystko to możesz wcześniej [wypróbować](https://plainpress.vercel.app/admin/), bez konta. Nic się tam nie zapisuje.
 
 ## Warto wiedzieć
 

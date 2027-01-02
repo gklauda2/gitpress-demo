@@ -37,7 +37,7 @@ Open het adres van je blog met `/admin/` erachter. Dat is de beheeromgeving. De 
 
 ![Het eerste scherm van de beheeromgeving, waarmee het instellen begint](/uploads/2026/12/setup-nl.avif)
 
-Nu kun je een uiterlijk kiezen, het blog een naam geven en je eerste bericht schrijven. Je kunt dit allemaal vooraf [uitproberen](https://nuxt-gitpress.vercel.app/admin/), zonder account. Daar wordt niets opgeslagen.
+Nu kun je een uiterlijk kiezen, het blog een naam geven en je eerste bericht schrijven. Je kunt dit allemaal vooraf [uitproberen](https://plainpress.vercel.app/admin/), zonder account. Daar wordt niets opgeslagen.
 
 ## Goed om te weten
 

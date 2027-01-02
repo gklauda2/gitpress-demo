@@ -37,7 +37,7 @@ Om Vercel frågar vilket repo du vill importera har det tappat bort knappen meda
 
 ![Administrationens första skärm, där konfigurationen börjar](/uploads/2026/12/setup-sv.avif)
 
-Nu kan du välja utseende, ge bloggen ett namn och skriva ditt första inlägg. Du kan [prova allt detta](https://nuxt-gitpress.vercel.app/admin/) i förväg, utan konto. Ingenting sparas där.
+Nu kan du välja utseende, ge bloggen ett namn och skriva ditt första inlägg. Du kan [prova allt detta](https://plainpress.vercel.app/admin/) i förväg, utan konto. Ingenting sparas där.
 
 ## Bra att veta
 

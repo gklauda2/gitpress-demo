@@ -37,7 +37,7 @@ Otevři adresu svého blogu s `/admin/` na konci. To je administrace. Poprvé t�
 
 ![První obrazovka administrace, kterou začíná nastavení](/uploads/2026/12/setup-cs.avif)
 
-Teď si můžeš vybrat vzhled, dát blogu název a napsat první příspěvek. To všechno si můžeš předem [vyzkoušet](https://nuxt-gitpress.vercel.app/admin/), bez účtu. Nic se tam neukládá.
+Teď si můžeš vybrat vzhled, dát blogu název a napsat první příspěvek. To všechno si můžeš předem [vyzkoušet](https://plainpress.vercel.app/admin/), bez účtu. Nic se tam neukládá.
 
 ## Dobré vědět
 

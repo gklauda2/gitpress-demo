@@ -37,7 +37,7 @@ Vercel 負責讓你的網誌上線。[建立帳號](https://vercel.com/signup)�
 
 ![管理後台的第一個畫面，設定從這裡開始](/uploads/2026/12/setup-zh.avif)
 
-現在你可以挑選外觀、為網誌命名，並寫下第一篇文章。在此之前，你也可以不註冊帳號，先[把這些功能全部試用一遍](https://nuxt-gitpress.vercel.app/admin/)。在那裡不會儲存任何內容。
+現在你可以挑選外觀、為網誌命名，並寫下第一篇文章。在此之前，你也可以不註冊帳號，先[把這些功能全部試用一遍](https://plainpress.vercel.app/admin/)。在那裡不會儲存任何內容。
 
 ## 注意事項
 

@@ -37,7 +37,7 @@ Vercel 负责把你的博客发布到网上。[创建账户](https://vercel.com/
 
 ![管理后台的第一个界面，设置从这里开始](/uploads/2026/12/setup-zh.avif)
 
-现在你可以挑选外观、给博客起名，并写下第一篇文章。在此之前，你可以不用账户就先把这些都[试用一下](https://nuxt-gitpress.vercel.app/admin/)。那里不会保存任何内容。
+现在你可以挑选外观、给博客起名，并写下第一篇文章。在此之前，你可以不用账户就先把这些都[试用一下](https://plainpress.vercel.app/admin/)。那里不会保存任何内容。
 
 ## 须知
 

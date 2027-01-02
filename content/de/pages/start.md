@@ -37,7 +37,7 @@ Fragt Vercel, welches Repository du importieren willst, hat es beim Anlegen dein
 
 ![Der erste Bildschirm der Verwaltung, mit dem die Einrichtung beginnt](/uploads/2026/12/setup-de.avif)
 
-Jetzt kannst du ein Aussehen wählen, dem Blog seinen Namen geben und deinen ersten Beitrag schreiben. Das alles kannst du vorher [ausprobieren](https://nuxt-gitpress.vercel.app/admin/), ganz ohne Konto. Gespeichert wird dort nichts.
+Jetzt kannst du ein Aussehen wählen, dem Blog seinen Namen geben und deinen ersten Beitrag schreiben. Das alles kannst du vorher [ausprobieren](https://plainpress.vercel.app/admin/), ganz ohne Konto. Gespeichert wird dort nichts.
 
 ## Gut zu wissen
 

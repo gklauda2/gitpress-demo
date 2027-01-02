@@ -37,7 +37,7 @@ Blogunuzun adresini sonuna `/admin/` ekleyerek açın. Burası yönetim panelidi
 
 ![Yönetim panelinin kurulumu başlatan ilk ekranı](/uploads/2026/12/setup-tr.avif)
 
-Artık bir görünüm seçebilir, bloga adını verebilir ve ilk yazınızı yazabilirsiniz. Bunların hepsini önceden, hesap açmadan [deneyebilirsiniz](https://nuxt-gitpress.vercel.app/admin/). Orada hiçbir şey kaydedilmez.
+Artık bir görünüm seçebilir, bloga adını verebilir ve ilk yazınızı yazabilirsiniz. Bunların hepsini önceden, hesap açmadan [deneyebilirsiniz](https://plainpress.vercel.app/admin/). Orada hiçbir şey kaydedilmez.
 
 ## Bilmeniz iyi olur
 
